@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
@@ -331,21 +332,37 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
     discovered: list[dict] = []
     cited_domains: set[str] = set()
     schema_dict = DailyBatchResponse.model_json_schema()
+    candidate_models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-4-hydrogen"]
 
-    for label, prompt in regional_prompts:
-        print(f"[gemini-agent] Querying Gemini 4 Hydrogen + Google Search Grounding for {label}...")
+    for idx, (label, prompt) in enumerate(regional_prompts):
+        if idx > 0:
+            time.sleep(6)
+        interaction = None
+        used_model = ""
+        for model_id in candidate_models:
+            print(f"[gemini-agent] Querying {model_id} + Google Search Grounding for {label}...")
+            try:
+                interaction = client.interactions.create(
+                    model=model_id,
+                    input=prompt,
+                    tools=[{"type": "google_search"}],
+                    response_format={
+                        "type": "text",
+                        "mime_type": "application/json",
+                        "schema": schema_dict,
+                    },
+                    store=False,
+                )
+                used_model = model_id
+                break
+            except Exception as exc:
+                print(f"[gemini-agent] {model_id} skipped ({exc})")
+                time.sleep(2)
+
+        if interaction is None or not getattr(interaction, "output_text", None):
+            continue
+
         try:
-            interaction = client.interactions.create(
-                model="gemini-4-hydrogen",
-                input=prompt,
-                tools=[{"type": "google_search"}],
-                response_format={
-                    "type": "text",
-                    "mime_type": "application/json",
-                    "schema": schema_dict,
-                },
-                store=False,
-            )
             batch = DailyBatchResponse.model_validate_json(interaction.output_text)
             added_count = 0
             for item in batch.items:
@@ -360,7 +377,7 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
                 record["id"] = slugify(code, item.title)
                 discovered.append(record)
                 added_count += 1
-            print(f"[gemini-agent] Discovered {added_count} verified items for {label}.")
+            print(f"[gemini-agent] Discovered {added_count} verified items via {used_model} for {label}.")
 
             for step in getattr(interaction, "steps", None) or []:
                 if getattr(step, "type", None) == "model_output":
@@ -370,7 +387,7 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
                             if title:
                                 cited_domains.add(title)
         except Exception as exc:
-            print(f"[gemini-agent] Warning on {label}: {exc}")
+            print(f"[gemini-agent] Parse warning on {label}: {exc}")
 
     return discovered, sorted(cited_domains)
 
