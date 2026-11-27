@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-28T00:40:20+01:00",
+    "last_updated": "2026-11-28T00:48:09+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions (06:15 CET) · 33 Swiss Portals + Gemini Search Grounding",
     "schedule": "Daily at 06:15 CET",
