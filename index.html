@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helvetia Pulse — Interactive Swiss Canton Atlas for Art, Academia, Networking &amp; Museums</title>
+  <meta name="description" content="Daily AI-curated interactive map of Switzerland's 26 cantons tracking artistic events, academic conferences, networking meetups, and museums with general entrance details." />
+  <meta property="og:title" content="Helvetia Pulse — Live Swiss Cultural, Academic &amp; Networking Map" />
+  <meta property="og:description" content="Explore all 26 Swiss cantons across Artistic Events, Academic Colloquia, Networking Meetups &amp; Museums — updated daily by an autonomous web agent." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Top Navigation & Agent Status Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="swiss-emblem" aria-hidden="true">
+        <span class="cross-h"></span>
+        <span class="cross-v"></span>
+      </div>
+      <div>
+        <div class="brand-row">
+          <h1>Helvetia Pulse</h1>
+          <span class="canton-pill-head">26 CANTONS</span>
+        </div>
+        <p class="brand-subtitle">Daily Agentic Atlas · Artistic · Academic · Networking · Museums</p>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="open-agent-modal" class="agent-badge" type="button" title="Inspect how the autonomous daily web agent works">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span id="last-updated-text">Daily Web Agent · Loading…</span>
+        <span class="agent-badge-cta">Architecture ↗</span>
+      </button>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Switch theme">
+        <span id="theme-icon">☀</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Filter & Search Control Bar -->
+  <section class="controls-bar" aria-label="Filters and search">
+    <div class="category-group" id="category-filters" role="tablist" aria-label="Event categories">
+      <button class="cat-btn active" data-category="all" type="button">
+        <span class="cat-dot cat-all"></span>
+        All Exploring
+        <span class="cat-count" id="count-all">0</span>
+      </button>
+      <button class="cat-btn" data-category="artistic" type="button">
+        <span class="cat-dot cat-artistic"></span>
+        i. Artistic Events
+        <span class="cat-count" id="count-artistic">0</span>
+      </button>
+      <button class="cat-btn" data-category="academic" type="button">
+        <span class="cat-dot cat-academic"></span>
+        ii. Academic Events
+        <span class="cat-count" id="count-academic">0</span>
+      </button>
+      <button class="cat-btn" data-category="networking" type="button">
+        <span class="cat-dot cat-networking"></span>
+        iii. Networking
+        <span class="cat-count" id="count-networking">0</span>
+      </button>
+      <button class="cat-btn" data-category="museum" type="button">
+        <span class="cat-dot cat-museum"></span>
+        iv. Museums (Events &amp; Entrances)
+        <span class="cat-count" id="count-museum">0</span>
+      </button>
+    </div>
+
+    <div class="secondary-controls">
+      <div class="timeframe-group" id="timeframe-filters" role="group" aria-label="Timeframe and price filter">
+        <button class="sub-pill active" data-timeframe="all" type="button">All Dates</button>
+        <button class="sub-pill" data-timeframe="soon" type="button">Next 14 Days</button>
+        <button class="sub-pill" data-timeframe="free" type="button">Free Entry / RSVP</button>
+      </div>
+
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input id="search-input" type="search" placeholder="Search canton, city, ETH, museum, free…" autocomplete="off" />
+        <button id="reset-filters-btn" class="reset-link hidden" type="button">Reset</button>
+      </div>
+    </div>
+
+    <!-- 26-Canton Quick Selector Strip -->
+    <div class="canton-strip-wrapper">
+      <span class="strip-label">Cantons:</span>
+      <div class="canton-strip" id="canton-strip" role="navigation" aria-label="Quick select Swiss canton"></div>
+    </div>
+  </section>
+
+  <!-- Main Split Workspace: Interactive Switzerland Map + Live Inspector Feed -->
+  <main class="workspace">
+    <!-- Left Column: Interactive Canton Map -->
+    <section class="map-panel" aria-label="Interactive map of Switzerland by cantons">
+      <div class="map-panel-header">
+        <div id="active-canton-banner" class="canton-selection-info">
+          <span class="selection-kicker">SWITZERLAND · ALL 26 CANTONS</span>
+          <h2 id="map-selection-title">Click any canton to explore local events &amp; museums</h2>
+        </div>
+        <button id="clear-canton-btn" class="clear-canton-btn hidden" type="button">
+          ← All 26 Cantons
+        </button>
+      </div>
+
+      <div class="map-stage" id="map-container">
+        <svg id="swiss-map" role="img" aria-label="Map of Switzerland divided into 26 cantons"></svg>
+
+        <!-- Floating Zoom Controls -->
+        <div class="map-controls" aria-label="Map zoom controls">
+          <button id="zoom-in" type="button" title="Zoom in">+</button>
+          <button id="zoom-out" type="button" title="Zoom out">−</button>
+          <button id="zoom-reset" type="button" title="Reset view">⟲</button>
+        </div>
+
+        <!-- Floating Legend -->
+        <div class="map-legend">
+          <div class="legend-title">Activity Density &amp; Categories</div>
+          <div class="legend-items">
+            <span><i class="dot cat-artistic"></i>Artistic</span>
+            <span><i class="dot cat-academic"></i>Academic</span>
+            <span><i class="dot cat-networking"></i>Networking</span>
+            <span><i class="dot cat-museum"></i>Museums</span>
+          </div>
+          <div class="legend-scale">
+            <span>1</span>
+            <div class="scale-bar"></div>
+            <span>7+ entries</span>
+          </div>
+        </div>
+
+        <!-- Hover Tooltip -->
+        <div id="map-tooltip" class="map-tooltip hidden" role="tooltip"></div>
+      </div>
+
+      <!-- Bottom KPI Summary Strip under Map -->
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <span class="kpi-value" id="stat-total">0</span>
+          <span class="kpi-label">Active Listings</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value kpi-artistic" id="stat-artistic">0</span>
+          <span class="kpi-label">Artistic</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value kpi-academic" id="stat-academic">0</span>
+          <span class="kpi-label">Academic</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value kpi-networking" id="stat-networking">0</span>
+          <span class="kpi-label">Networking</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value kpi-museum" id="stat-museum">0</span>
+          <span class="kpi-label">Museums</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Curated Feed & Museum Entrance Inspector -->
+    <section class="feed-panel" aria-label="Events and Museums Directory">
+      <div class="feed-header">
+        <div>
+          <h2 id="feed-title">All Switzerland</h2>
+          <p id="feed-subtitle" class="feed-subtitle">Showing curated daily listings across 26 cantons</p>
+        </div>
+      </div>
+
+      <div id="events-list" class="events-list">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Agent Architecture Modal -->
+  <div id="agent-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="selection-kicker">AUTONOMOUS GITHUB ACTIONS + GEMINI AGENT</span>
+          <h3 id="modal-heading">How Helvetia Pulse Updates Daily</h3>
+        </div>
+        <button id="close-agent-modal" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-lead">
+          Helvetia Pulse is a self-updating static web app hosted on <strong>GitHub Pages</strong> and powered by a scheduled daily AI research agent.
+        </p>
+
+        <div class="pipeline-steps">
+          <div class="pipe-step">
+            <span class="pipe-num">01</span>
+            <div>
+              <h4>06:15 CET Scheduled Trigger</h4>
+              <p>A GitHub Actions cron workflow (<code>.github/workflows/daily-agent.yml</code>) wakes up every morning in the cloud.</p>
+            </div>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-num">02</span>
+            <div>
+              <h4>Public Feeds + Gemini Search Grounding</h4>
+              <p><code>agent/fetch_daily_events.py</code> pulls open Swiss university feeds (e.g. EPFL Memento) and runs <strong>Gemini 2.5 Flash</strong> with <strong>Google Search Grounding</strong> + Pydantic structured schemas to discover new artistic, academic, networking, and museum events across all 26 cantons.</p>
+            </div>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-num">03</span>
+            <div>
+              <h4>Validation, Pruning &amp; Museum Entrance Preservation</h4>
+              <p>Expired dates are pruned automatically, museum general admission fees &amp; opening hours are preserved alongside fresh temporary exhibitions, and changes commit directly to <code>data/events.json</code>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-meta-box">
+          <div>
+            <strong>Last Agent Sync:</strong>
+            <span id="agent-meta-updated">—</span>
+          </div>
+          <div class="sources-wrap">
+            <strong>Monitored Swiss Domains:</strong>
+            <div id="agent-sources-list" class="tags-row"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
