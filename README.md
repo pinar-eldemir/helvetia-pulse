@@ -5,7 +5,8 @@
 
 **Autonomous Daily Interactive Atlas of Switzerland's 26 Cantons — Tracking Artistic Events, Academic Colloquia, Networking Meetups & Museums.**
 
-🌐 **Live Interactive Map:** [https://pinar-eldemir.github.io/helvetia-pulse/](https://pinar-eldemir.github.io/helvetia-pulse/)
+🌐 **Live Interactive Map:** [https://pinar-eldemir.github.io/helvetia-pulse/](https://pinar-eldemir.github.io/helvetia-pulse/)  
+👩‍💻 **Made by:** [Pinar Eldemir](https://www.linkedin.com/in/p%C4%B1nar-eldemir-008362143/)
 
 Helvetia Pulse combines a zero-build **D3 + TopoJSON interactive Swiss canton map** on **GitHub Pages** with an autonomous **GitHub Actions + Gemini 2.5 Flash Search-Grounded Agent** that refreshes `data/events.json` every morning.
 
