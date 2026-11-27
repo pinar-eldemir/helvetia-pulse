@@ -292,14 +292,13 @@ def fetch_startupticker_rss(today: date) -> list[dict]:
 
 
 def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, float]]) -> tuple[list[dict], list[str]]:
-    """Queries Gemini 2.5 Flash with Google Search Grounding for all 4 Swiss categories."""
+    """Queries Gemini 4 Hydrogen via the Interactions API with Google Search Grounding + Structured Output."""
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         print("[gemini-agent] GEMINI_API_KEY not set — using zero-key live Swiss feeds + curated dataset.")
         return [], []
 
     from google import genai
-    from google.genai import types
 
     DailyBatchResponse = _build_schemas()
     client = genai.Client(api_key=api_key)
@@ -317,7 +316,7 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
             f"({art_sites}, {mus_sites}) for real, verified upcoming events between {today.isoformat()} and {end_window.isoformat()}:\n"
             "- 'artistic': exhibitions, vernissages, concerts, theater & light festivals across Swiss cantons.\n"
             "- 'museum': Swiss museums with BOTH general entrance fees in CHF / Swiss Museum Pass info / opening hours AND current special exhibitions.\n"
-            "Return 10 to 14 diverse items across German, French, and Italian Switzerland with accurate WGS84 lat/lng coordinates and official https:// URLs.",
+            "Return 8 to 12 diverse items across German, French, and Italian Switzerland with accurate WGS84 lat/lng coordinates and official https:// URLs.",
         ),
         (
             "Swiss Universities, Science & Innovation Network",
@@ -325,29 +324,30 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
             f"({uni_sites}, {net_sites}) for real, verified upcoming events between {today.isoformat()} and {end_window.isoformat()}:\n"
             "- 'academic': public lectures, symposia, colloquia & conferences across USI, ETH, EPFL, UZH, UNIGE, UNIL, UniBern, UniBasel, HSG, IHEID, SNSF & SAGW.\n"
             "- 'networking': startup pitches, Venture Kick / Innosuisse briefings, Impact Hub mixers, foraus policy salons & Eventfrog professional meetups.\n"
-            "Return 10 to 14 diverse items across Switzerland with accurate WGS84 lat/lng coordinates and official https:// URLs.",
+            "Return 8 to 12 diverse items across Switzerland with accurate WGS84 lat/lng coordinates and official https:// URLs.",
         ),
     ]
 
     discovered: list[dict] = []
     cited_domains: set[str] = set()
-
-    config = types.GenerateContentConfig(
-        tools=[types.Tool(google_search=types.GoogleSearch())],
-        response_mime_type="application/json",
-        response_schema=DailyBatchResponse,
-        temperature=0.15,
-    )
+    schema_dict = DailyBatchResponse.model_json_schema()
 
     for label, prompt in regional_prompts:
-        print(f"[gemini-agent] Querying Google Search Grounding for {label}...")
+        print(f"[gemini-agent] Querying Gemini 4 Hydrogen + Google Search Grounding for {label}...")
         try:
-            response = client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt,
-                config=config,
+            interaction = client.interactions.create(
+                model="gemini-4-hydrogen",
+                input=prompt,
+                tools=[{"type": "google_search"}],
+                response_format={
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": schema_dict,
+                },
+                store=False,
             )
-            batch = DailyBatchResponse.model_validate_json(response.text)
+            batch = DailyBatchResponse.model_validate_json(interaction.output_text)
+            added_count = 0
             for item in batch.items:
                 code = item.canton.upper().strip()
                 if code not in VALID_CANTONS or not item.url.startswith("http"):
@@ -359,12 +359,16 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
                     record["lat"], record["lng"] = clat, clng
                 record["id"] = slugify(code, item.title)
                 discovered.append(record)
+                added_count += 1
+            print(f"[gemini-agent] Discovered {added_count} verified items for {label}.")
 
-            if response.candidates and response.candidates[0].grounding_metadata:
-                gm = response.candidates[0].grounding_metadata
-                for chunk in gm.grounding_chunks or []:
-                    if chunk.web and chunk.web.title:
-                        cited_domains.add(chunk.web.title)
+            for step in getattr(interaction, "steps", None) or []:
+                if getattr(step, "type", None) == "model_output":
+                    for part in getattr(step, "content", None) or []:
+                        for ann in getattr(part, "annotations", None) or []:
+                            title = getattr(ann, "title", None)
+                            if title:
+                                cited_domains.add(title)
         except Exception as exc:
             print(f"[gemini-agent] Warning on {label}: {exc}")
 
@@ -410,7 +414,7 @@ def merge_and_prune(existing_payload: dict, fresh_items: list[dict], today: date
             "project": "Helvetia Pulse",
             "last_updated": now_cet,
             "agent_name": "Helvetia Pulse Daily Web Agent",
-            "agent_mode": "Daily GitHub Actions (06:15 CET) · 33 Swiss Portals + Gemini Search Grounding",
+            "agent_mode": "Daily GitHub Actions (06:15 CET) · 33 Swiss Portals + Gemini 4 Hydrogen Search Grounding",
             "schedule": "Daily at 06:15 CET",
             "total_cantons": len({c["code"] for c in existing_payload.get("cantons", [])}),
             "total_items": len(merged_list),
