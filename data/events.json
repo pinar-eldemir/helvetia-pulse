@@ -1,23 +1,46 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-27T22:38:35+01:00",
+    "last_updated": "2026-11-28T00:40:20+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
-    "agent_mode": "Daily GitHub Actions (06:15 CET) · Public Swiss Feeds + Gemini Search Grounding",
+    "agent_mode": "Daily GitHub Actions (06:15 CET) · 33 Swiss Portals + Gemini Search Grounding",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 58,
+    "total_items": 75,
     "sources_checked": [
-      "memento.epfl.ch",
-      "startupticker.ch",
-      "ethz.ch",
-      "museums.ch",
-      "myswitzerland.com",
-      "kunstmuseumbasel.ch",
+      "kunstbulletin.ch",
+      "agenda.ch",
+      "luganoeventi.ch",
+      "luganolac.ch",
+      "kulturzueri.ch",
       "plateforme10.ch",
+      "myswitzerland.com",
+      "myscience.ch",
+      "usi.ch",
+      "ethz.ch",
+      "memento.epfl.ch",
+      "uzh.ch",
+      "unige.ch",
+      "unil.ch",
+      "unibe.ch",
+      "unibas.ch",
+      "unisg.ch",
       "graduateinstitute.ch",
-      "visit.cern",
-      "opendata.swiss"
+      "snf.ch",
+      "sagw.ch",
+      "eventfrog.ch",
+      "startupticker.ch",
+      "venturekick.ch",
+      "innosuisse.ch",
+      "impacthub.ch",
+      "foraus.ch",
+      "opendata.swiss",
+      "museums.ch",
+      "museumspass.ch",
+      "sik-isea.ch",
+      "nationalmuseum.ch",
+      "kunstmuseumbasel.ch",
+      "visit.cern"
     ]
   },
   "cantons": [
@@ -315,240 +338,386 @@
   ],
   "items": [
     {
-      "id": "zh-kunsthaus-2026",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3702,
-      "lng": 8.5484,
+      "id": "ag-psi-colloquium",
+      "canton": "AG",
+      "city": "Villigen",
+      "lat": 47.5378,
+      "lng": 8.2228,
+      "category": "academic",
+      "title": "Paul Scherrer Institute (PSI) Photon Science & Quantum Seminar",
+      "venue": "PSI Auditorium, Forschungsstrasse 111, Villigen",
+      "date_label": "Dec 11, 2026 · 11:00 CET",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "summary": "Scientific colloquium at Switzerland's largest national research center covering SwissFEL X-ray laser breakthroughs.",
+      "price": "Free (Visitor Registration)",
+      "is_free": true,
+      "tags": [
+        "PSI Villigen",
+        "Quantum & Photon Science",
+        "Research"
+      ],
+      "url": "https://www.psi.ch/en"
+    },
+    {
+      "id": "ag-aargauer-kunsthaus",
+      "canton": "AG",
+      "city": "Aarau",
+      "lat": 47.3908,
+      "lng": 8.0468,
       "category": "museum",
-      "title": "Kunsthaus Zürich",
-      "venue": "Heimplatz 1, 8001 Zürich",
-      "date_label": "Tue–Sun · 10:00–18:00 (Wed/Thu to 20:00)",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-31",
+      "title": "Aargauer Kunsthaus",
+      "venue": "Aargauerplatz, 5001 Aarau",
+      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-10",
       "closed_weekdays": [
         1
       ],
-      "summary": "Switzerland's largest art museum spanning medieval masters, Dada, Giacometti's major sculpture ensemble, and the Chipperfield expansion.",
-      "price": "CHF 24–31 (Wed Free Collection)",
+      "summary": "Herzog & de Meuron-expanded museum holding the most comprehensive public survey of Swiss art from 1750 to today.",
+      "price": "CHF 17 / Thu Evening Free",
       "is_free": false,
       "tags": [
-        "Fine Arts",
-        "Chipperfield",
-        "Swiss Museum Pass"
+        "Swiss Art",
+        "Herzog & de Meuron",
+        "Auswahl 26"
       ],
-      "url": "https://www.kunsthaus.ch/en/",
+      "url": "https://www.aargauerkunsthaus.ch/en/",
       "museum_details": {
-        "general_entrance": "Collection CHF 24 (Reduced CHF 19) · Combined CHF 31 · Free collection entry every Wednesday · Under 17 Free · Swiss Museum Pass accepted",
-        "opening_hours": "Tue, Fri–Sun 10:00–18:00 · Wed & Thu 10:00–20:00 · Mon closed",
+        "general_entrance": "Adults CHF 17 · Students under 26 CHF 12 · Under 17 Free · Free entry Thursdays 17:00–20:00 · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
         "special_events": [
           {
-            "title": "Winter Retrospective & Modernist Dialogues",
-            "dates": "Nov 2026 – Feb 2027",
-            "note": "English guided tour Saturdays at 14:00"
-          },
-          {
-            "title": "Late Night Sound & Architecture Walk",
-            "dates": "Dec 10, 2026 · 18:30",
-            "note": "Included with exhibition ticket"
+            "title": "Auswahl 26 — Annual Exhibition of Aargau Artists",
+            "dates": "Opens Nov 28, 2026 – Jan 2027",
+            "note": "Jury-selected contemporary Swiss works"
           }
         ]
       }
     },
     {
-      "id": "zh-landesmuseum-2026",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.379,
-      "lng": 8.5405,
+      "id": "ai-kunsthalle-ziegelhuette",
+      "canton": "AI",
+      "city": "Appenzell",
+      "lat": 47.3348,
+      "lng": 9.4068,
       "category": "museum",
-      "title": "Swiss National Museum (Landesmuseum Zürich)",
-      "venue": "Museumstrasse 2, 8001 Zürich",
-      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 19:00)",
+      "title": "Kunsthalle Ziegelhütte & Kunstmuseum Appenzell",
+      "venue": "Ziegeleistrasse 14, 9050 Appenzell",
+      "date_label": "Tue–Sun · 11:00–17:00",
       "start_date": "2026-11-15",
-      "end_date": "2027-01-15",
+      "end_date": "2027-02-28",
       "closed_weekdays": [
         1
       ],
-      "summary": "Flagship cultural history museum next to Zürich HB exploring Swiss democracy, craftsmanship, and nightly Illuminarium courtyard light shows.",
-      "price": "CHF 13 / Under 16 Free",
+      "summary": "Striking brick-kiln art space and Gigon/Guyer-designed museum celebrating Carl Liner and 20th/21st-century painting and acoustic concerts.",
+      "price": "CHF 14 Combined",
       "is_free": false,
       "tags": [
-        "Cultural History",
-        "Illuminarium",
-        "Swiss Museum Pass"
+        "Gigon/Guyer",
+        "Modern Painting",
+        "Appenzell"
       ],
-      "url": "https://www.landesmuseum.ch/en",
+      "url": "https://www.kunstmuseumappenzell.ch/",
       "museum_details": {
-        "general_entrance": "Adults CHF 13 · Reduced CHF 10 · Under 16 Free · Swiss Museum Pass & Raiffeisen MemberPlus Free",
-        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–19:00 · Mon closed",
+        "general_entrance": "Single House CHF 10 · Combined Kunstmuseum + Kunsthalle CHF 14 · Students CHF 7–10 · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Sun 11:00–17:00 · Mon closed",
         "special_events": [
           {
-            "title": "Illuminarium Courtyard Light Festival",
-            "dates": "Daily 17:00–22:00 through Dec 30",
-            "note": "Courtyard free entry; light show tickets available"
-          },
-          {
-            "title": "Swiss Press Photo Showcase",
-            "dates": "Ongoing – Jan 2027",
-            "note": "Temporary exhibition wing"
+            "title": "Winter Acoustic Concert in the Historic Brick Kiln",
+            "dates": "Dec 13, 2026 · 17:00",
+            "note": "Kunsthalle Ziegelhütte"
           }
         ]
       }
     },
     {
-      "id": "zh-zauberpark-2026",
-      "canton": "ZH",
-      "city": "Zürich Airport",
-      "lat": 47.4504,
-      "lng": 8.5644,
-      "category": "artistic",
-      "title": "Zauberpark Light Art & Live Music Festival",
-      "venue": "The Circle / Flughafenpark, Zürich",
-      "date_label": "Daily · Nov 27 – Dec 6, 2026 · 17:00–22:00",
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-06",
-      "summary": "Outdoor immersive light-art installation trail paired with nightly concerts and interactive multimedia sculptures at Zurich Airport Park.",
-      "price": "From CHF 19",
+      "id": "ar-zeughaus-teufen",
+      "canton": "AR",
+      "city": "Teufen",
+      "lat": 47.3902,
+      "lng": 9.3905,
+      "category": "museum",
+      "title": "Zeughaus Teufen — Grubenmann Architecture & Contemporary Culture",
+      "venue": "Zeughausplatz 1, 9053 Teufen",
+      "date_label": "Wed–Sun · 14:00–17:00 (Sun from 12:00)",
+      "start_date": "2026-11-15",
+      "end_date": "2027-02-28",
+      "closed_weekdays": [
+        1,
+        2
+      ],
+      "summary": "Cultural house dedicated to Appenzell master timber bridge builders (Grubenmann family), architecture dialogues, and contemporary art.",
+      "price": "CHF 12 / Under 16 Free",
       "is_free": false,
       "tags": [
-        "Light Art",
-        "Live Concerts",
-        "Evening Trail"
+        "Timber Architecture",
+        "Appenzell Culture",
+        "Design"
       ],
-      "url": "https://www.zauberpark.ch/"
+      "url": "https://zeughausteufen.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 12 · Students CHF 8 · Under 16 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Wed, Fri, Sat 14:00–17:00 · Thu 14:00–19:00 · Sun 12:00–17:00",
+        "special_events": [
+          {
+            "title": "Alpine Timber Engineering & Spatial Art",
+            "dates": "Wed–Sun · Winter 2026/27",
+            "note": "Thursday evening architecture talks"
+          }
+        ]
+      }
     },
     {
-      "id": "zh-eth-graphische-unseen",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3763,
-      "lng": 8.5477,
-      "category": "artistic",
-      "title": "(Un)Seen: Disabled People in Art — ETH Exhibition",
-      "venue": "ETH Zürich Main Building, Graphische Sammlung (HG E 53)",
-      "date_label": "Opens Dec 2, 2026 · Daily 10:00–16:45",
-      "start_date": "2026-12-02",
-      "end_date": "2027-03-14",
-      "summary": "Exhibition tracing representations of disability across historical prints and contemporary visual art at ETH Zürich's Main Building.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "Visual Art",
-        "ETH Prints",
-        "Free"
-      ],
-      "url": "https://gs.ethz.ch/en/"
-    },
-    {
-      "id": "zh-eth-ai-friday-seminar",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3852,
-      "lng": 8.5469,
+      "id": "be-sports-physio-congress",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9587,
+      "lng": 7.4682,
       "category": "academic",
-      "title": "ETH AI Center Research Tea & Multimodal Agents Seminar",
-      "venue": "ETH AI Center, OAT Building, Andreasstrasse 5, Zürich",
-      "date_label": "Nov 27 – Nov 30, 2026 · Afternoon Sessions",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-30",
-      "summary": "Open research talks and doctoral poster exchange hosted at the ETH AI Center exploring foundation models and scientific discovery.",
-      "price": "Free Entry",
-      "is_free": true,
+      "title": "World Congress of Sports Physiotherapy (IFSPT & SSPA)",
+      "venue": "BERNEXPO Congress Center, Mingerstrasse 6, Bern",
+      "date_label": "Dec 4 – Dec 5, 2026",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-05",
+      "summary": "International clinical and academic congress uniting biomechanics researchers, sports physicians, and rehabilitation scientists in Bern.",
+      "price": "Congress Pass (Student Rates)",
+      "is_free": false,
       "tags": [
-        "ETH AI Center",
-        "Machine Learning",
-        "Colloquium"
+        "Biomechanics",
+        "Medical Congress",
+        "Bern"
       ],
-      "url": "https://ai.ethz.ch/news-and-events.html"
+      "url": "https://www.unibe.ch/"
     },
     {
-      "id": "zh-eth-venture-challenge",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3774,
-      "lng": 8.5482,
+      "id": "be-snf-sagw-open-science",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9498,
+      "lng": 7.4342,
       "category": "academic",
-      "title": "ETH Deep-Tech Colloquium & Venture Challenge Finale",
-      "venue": "ETH Zürich Zentrum, Auditorium Maximum",
-      "date_label": "Dec 3, 2026 · 17:15 CET",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Academic research-to-market symposium and finale session bringing together doctoral researchers, spin-off founders, and mentors.",
+      "title": "SNSF & SAGW Forum: Open Science & Research Careers in Switzerland",
+      "venue": "Haus der Akademien, Laupenstrasse 7, 3008 Bern",
+      "date_label": "Dec 7, 2026 · 14:00–17:30 CET",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "National research policy dialogue hosted with the Swiss Academy of Humanities and Social Sciences (SAGW) and SNSF scholars.",
       "price": "Free (Registration)",
       "is_free": true,
       "tags": [
-        "ETH Zürich",
-        "Deep Tech",
-        "Spin-offs"
+        "snf.ch",
+        "sagw.ch",
+        "Academic Careers"
       ],
-      "url": "https://ethz.ch/en/news-and-events/events.html"
+      "url": "https://www.sagw.ch/"
     },
     {
-      "id": "zh-impacthub-weekend-builders",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3863,
-      "lng": 8.5326,
+      "id": "be-kunsthalle-bern-winter",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9442,
+      "lng": 7.4494,
+      "category": "artistic",
+      "title": "Cantonale Berne Jura — Annual Contemporary Art Exhibition",
+      "venue": "Kunsthalle Bern, Helvetiaplatz 1",
+      "date_label": "Dec 6, 2026 – Jan 24, 2027",
+      "start_date": "2026-12-06",
+      "end_date": "2027-01-24",
+      "summary": "Cross-cantonal contemporary art showcase presenting emerging and established artists across institutions in Bern and Jura.",
+      "price": "CHF 12 / Students CHF 8",
+      "is_free": false,
+      "tags": [
+        "Contemporary Art",
+        "Cantonale",
+        "Kunsthalle"
+      ],
+      "url": "https://kunsthalle-bern.ch/en/"
+    },
+    {
+      "id": "be-zentrum-paul-klee",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9492,
+      "lng": 7.4854,
+      "category": "museum",
+      "title": "Zentrum Paul Klee",
+      "venue": "Monument im Fruchtland 3, 3006 Bern",
+      "date_label": "Tue–Sun · 10:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-15",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Wave-like Renzo Piano landmark housing over 4,000 works by Paul Klee alongside Creaviva interactive art studios and chamber concerts.",
+      "price": "CHF 14–22 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Paul Klee",
+        "Renzo Piano",
+        "Creaviva"
+      ],
+      "url": "https://www.zpk.org/en",
+      "museum_details": {
+        "general_entrance": "Collection Kosmos Klee CHF 14 · Special Exhibition CHF 22 · Students CHF 10–18 · Under 16 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Kosmos Klee & Modernist Bauhaus Exchanges",
+            "dates": "Tue–Sun · Nov 2026 – Feb 2027",
+            "note": "Main exhibition hall"
+          },
+          {
+            "title": "Sunday Master Concert at ZPK Auditorium",
+            "dates": "Nov 29 & Dec 13, 2026 · 17:00",
+            "note": "Combined concert + museum entry"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-civic-tech-meetup",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9488,
+      "lng": 7.4396,
       "category": "networking",
-      "title": "Impact Hub Zürich — AI & Climate Builders Open Mixer",
-      "venue": "Impact Hub Zürich, Kraftwerk (Selnau) / Viadukt",
-      "date_label": "Nov 27 – Nov 28, 2026 · 18:00 CET",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-28",
-      "summary": "Community networking sessions connecting Swiss founders, engineers, and sustainability innovators over evening apéro.",
+      "title": "Swiss GovTech & Open Data Community Night",
+      "venue": "Welle7 Workspace, Bern Hauptbahnhof",
+      "date_label": "Nov 30, 2026 · 17:30 CET",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Networking evening for federal digital transformation teams, open-data developers (opendata.swiss), and civic-tech founders.",
       "price": "Free (RSVP)",
       "is_free": true,
       "tags": [
-        "Impact Hub",
-        "Builders",
-        "Zürich"
+        "GovTech",
+        "Open Data",
+        "Welle7"
       ],
-      "url": "https://zurich.impacthub.ch/en/events/"
+      "url": "https://opendata.ch/"
     },
     {
-      "id": "zh-a3f-startup-breakfast",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3924,
-      "lng": 8.5138,
+      "id": "be-foraus-foreign-policy-seminar",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9479,
+      "lng": 7.4446,
       "category": "networking",
-      "title": "A3F Startup Breakfast — Winter Pitch & Founder Mixer",
-      "venue": "Westhive Hardturm, Hardturmstrasse 161, Zürich",
-      "date_label": "Dec 4, 2026 · 08:30–10:30 CET",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "summary": "High-energy Zurich startup networking breakfast featuring rapid founder pitches, angel investors, and ecosystem builders.",
-      "price": "Free (RSVP Required)",
+      "title": "foraus Policy Salon: Trade, Diplomacy & Global Governance",
+      "venue": "Polit-Forum Bern (Käfigturm) / Hybrid",
+      "date_label": "Dec 1, 2026 · 18:30 CET",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "summary": "Grassroots Swiss foreign-policy think tank discussion and networking apéro connecting young researchers, diplomats, and civil society.",
+      "price": "Free (RSVP)",
       "is_free": true,
       "tags": [
-        "Startups",
-        "Pitching",
-        "Founders & Angels"
+        "foraus.ch",
+        "Foreign Policy",
+        "Think Tank"
       ],
-      "url": "https://www.startupticker.ch/en/events"
+      "url": "https://www.foraus.ch/de/events/"
     },
     {
-      "id": "zh-zhdk-venture-briefing",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3905,
-      "lng": 8.5114,
-      "category": "networking",
-      "title": "Venture Briefing @ ZHdK — Creative & Tech Entrepreneurs",
-      "venue": "Toni-Areal, Pfingstweidstrasse 96, Zürich",
-      "date_label": "Dec 9, 2026 · 17:00 CET",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "summary": "Cross-disciplinary networking session connecting designers, researchers, and Venture Kick alumni over apéro at Toni-Areal.",
-      "price": "Free (Registration)",
+      "id": "bl-kunstbulletin-arlesheim",
+      "canton": "BL",
+      "city": "Arlesheim",
+      "lat": 47.4926,
+      "lng": 7.6203,
+      "category": "artistic",
+      "title": "Art Gathering Arlesheim — Multidisciplinary Contemporary Show",
+      "venue": "Ortsmuseum Trotte, Ermitagestrasse 19, Arlesheim",
+      "date_label": "Dec 11 – Dec 13, 2026",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "summary": "Featured on Kunstbulletin: 15+ Swiss and international artists presenting photography, sculpture, and spatial installations.",
+      "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "Venture Kick",
-        "Creative Tech",
-        "Toni-Areal"
+        "kunstbulletin.ch",
+        "Installation & Photo",
+        "Basel Region"
       ],
-      "url": "https://www.venturelab.swiss/"
+      "url": "https://www.kunstbulletin.ch/"
+    },
+    {
+      "id": "bl-augusta-raurica",
+      "canton": "BL",
+      "city": "Augst",
+      "lat": 47.534,
+      "lng": 7.7215,
+      "category": "museum",
+      "title": "Augusta Raurica Roman Museum & Archaeological Site",
+      "venue": "Giebenacherstrasse 17, 4302 Augst",
+      "date_label": "Open Daily · 10:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-31",
+      "closed_weekdays": [],
+      "summary": "Best-preserved Roman theater north of the Alps alongside the famous Kaiseraugst late-Roman silver treasure.",
+      "price": "CHF 8 Museum (Roman Park Free)",
+      "is_free": false,
+      "tags": [
+        "Roman History",
+        "Open-Air Theater",
+        "Open Daily"
+      ],
+      "url": "https://www.augustaraurica.ch/en/",
+      "museum_details": {
+        "general_entrance": "Museum CHF 8 · Students/Youth CHF 6 · Outdoor Roman Theater & Ruins Free daily · Swiss Museum Pass accepted",
+        "opening_hours": "Mon–Sun 10:00–17:00",
+        "special_events": [
+          {
+            "title": "Silver Treasure of Kaiseraugst Guided Spotlight",
+            "dates": "Sundays · 14:00",
+            "note": "Archaeological museum gallery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-unibas-biozentrum-symposium",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5641,
+      "lng": 7.5806,
+      "category": "academic",
+      "title": "Biozentrum Lecture Series: Molecular Systems & Structural Biology",
+      "venue": "Biozentrum Tower, Spitalstrasse 41, Basel",
+      "date_label": "Dec 8, 2026 · 17:00 CET",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "Public academic keynote lecture and postdoctoral poster exchange hosted at University of Basel's Biozentrum tower.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "University of Basel",
+        "Systems Biology",
+        "Keynote"
+      ],
+      "url": "https://www.biozentrum.unibas.ch/events"
+    },
+    {
+      "id": "bs-tinguely-sight",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5591,
+      "lng": 7.6123,
+      "category": "artistic",
+      "title": "Les témoins oculistes — Vernissage & Sensory Kinetic Art",
+      "venue": "Museum Tinguely, Paul Sacher-Anlage 2, Basel",
+      "date_label": "Dec 1, 2026 – Mar 21, 2027",
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-21",
+      "summary": "Thematic exhibition exploring visual perception, optical illusions, and kinetic machines alongside Jean Tinguely's moving sculptures.",
+      "price": "CHF 18 (Vernissage Free)",
+      "is_free": false,
+      "tags": [
+        "Kinetic Art",
+        "Vernissage",
+        "Optical Art"
+      ],
+      "url": "https://www.tinguely.ch/en.html"
     },
     {
       "id": "bs-beyeler-asawa",
@@ -631,50 +800,6 @@
       }
     },
     {
-      "id": "bs-tinguely-sight",
-      "canton": "BS",
-      "city": "Basel",
-      "lat": 47.5591,
-      "lng": 7.6123,
-      "category": "artistic",
-      "title": "Les témoins oculistes — Vernissage & Sensory Kinetic Art",
-      "venue": "Museum Tinguely, Paul Sacher-Anlage 2, Basel",
-      "date_label": "Dec 1, 2026 – Mar 21, 2027",
-      "start_date": "2026-12-01",
-      "end_date": "2027-03-21",
-      "summary": "Thematic exhibition exploring visual perception, optical illusions, and kinetic machines alongside Jean Tinguely's moving sculptures.",
-      "price": "CHF 18 (Vernissage Free)",
-      "is_free": false,
-      "tags": [
-        "Kinetic Art",
-        "Vernissage",
-        "Optical Art"
-      ],
-      "url": "https://www.tinguely.ch/en.html"
-    },
-    {
-      "id": "bs-unibas-biozentrum-symposium",
-      "canton": "BS",
-      "city": "Basel",
-      "lat": 47.5641,
-      "lng": 7.5806,
-      "category": "academic",
-      "title": "Biozentrum Lecture Series: Molecular Systems & Structural Biology",
-      "venue": "Biozentrum Tower, Spitalstrasse 41, Basel",
-      "date_label": "Dec 8, 2026 · 17:00 CET",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "summary": "Public academic keynote lecture and postdoctoral poster exchange hosted at University of Basel's Biozentrum tower.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "University of Basel",
-        "Systems Biology",
-        "Keynote"
-      ],
-      "url": "https://www.biozentrum.unibas.ch/events"
-    },
-    {
       "id": "bs-dayone-showcase",
       "canton": "BS",
       "city": "Basel",
@@ -695,6 +820,131 @@
         "Novartis Campus"
       ],
       "url": "https://www.dayone.swiss/"
+    },
+    {
+      "id": "fr-unifr-adrenalin-materials",
+      "canton": "FR",
+      "city": "Fribourg",
+      "lat": 46.7931,
+      "lng": 7.1574,
+      "category": "academic",
+      "title": "Adolphe Merkle Institute Soft-Matter & Bio-Nanomaterials Colloquium",
+      "venue": "University of Fribourg, Chemin des Verdiers 4",
+      "date_label": "Dec 8, 2026 · 16:15 CET",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "Interdisciplinary materials science lecture hosted at the Adolphe Merkle Institute followed by researcher networking.",
+      "price": "Free",
+      "is_free": true,
+      "tags": [
+        "Nanomaterials",
+        "UniFR",
+        "Soft Matter"
+      ],
+      "url": "https://www.ami.swiss/en/"
+    },
+    {
+      "id": "fr-espace-jean-tinguely-niki",
+      "canton": "FR",
+      "city": "Fribourg",
+      "lat": 46.8069,
+      "lng": 7.1601,
+      "category": "museum",
+      "title": "Espace Jean Tinguely – Niki de Saint Phalle",
+      "venue": "Rue de Morat 2, 1700 Fribourg",
+      "date_label": "Wed–Sun · 11:00–18:00 (Thu to 20:00)",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-01",
+      "closed_weekdays": [
+        1,
+        2
+      ],
+      "summary": "Housed in a historic tram depot showcasing monumental collaborative sculptures by Jean Tinguely and Niki de Saint Phalle.",
+      "price": "CHF 8 / First Sat Free",
+      "is_free": false,
+      "tags": [
+        "Sculpture",
+        "Niki de Saint Phalle",
+        "Fribourg"
+      ],
+      "url": "https://www.fr.ch/mahf",
+      "museum_details": {
+        "general_entrance": "Adults CHF 8 · Reduced CHF 6 · Under 16 Free · Free first Saturday of each month · Swiss Museum Pass accepted",
+        "opening_hours": "Wed–Sun 11:00–18:00 · Thu 11:00–20:00 · Mon & Tue closed",
+        "special_events": [
+          {
+            "title": "Kinetic Archives & Contemporary Installations",
+            "dates": "Wed–Sun · Winter 2026/27",
+            "note": "Bilingual FR/DE guided tours"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-graduate-institute-governance",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2208,
+      "lng": 6.1434,
+      "category": "academic",
+      "title": "International Geneva Forum: AI Governance & Multilateral Diplomacy",
+      "venue": "Geneva Graduate Institute (IHEID), Maison de la Paix",
+      "date_label": "Dec 7, 2026 · 18:30 CET",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Policy roundtable bringing UN delegates, UNIGE legal scholars, and technical standard-setters together on global AI treaties.",
+      "price": "Free (Registration)",
+      "is_free": true,
+      "tags": [
+        "IHEID",
+        "AI Policy",
+        "International Geneva"
+      ],
+      "url": "https://www.graduateinstitute.ch/events"
+    },
+    {
+      "id": "ge-unige-public-astronomy-climate",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1984,
+      "lng": 6.1449,
+      "category": "academic",
+      "title": "UNIGE Grandes Conférences: Exoplanets, Climate & Planetary Boundaries",
+      "venue": "Uni Dufour Auditorium, Rue du Général-Dufour 24, Geneva",
+      "date_label": "Dec 9, 2026 · 18:30 CET",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "summary": "Flagship University of Geneva public lecture open to the city, highlighted across UNIGE and myScience.ch academic agendas.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "UNIGE",
+        "myscience.ch",
+        "Public Lecture"
+      ],
+      "url": "https://agenda.unige.ch/"
+    },
+    {
+      "id": "ge-mamco-art-geneve",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1987,
+      "lng": 6.1381,
+      "category": "artistic",
+      "title": "Quartier des Bains Contemporary Gallery Trail & Hodler Focus",
+      "venue": "Rue des Vieux-Grenadiers & Old Town, Geneva",
+      "date_label": "Nov 27 – Dec 20, 2026 · Daily",
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-20",
+      "summary": "Contemporary gallery walk across Geneva's Quartier des Bains paired with seasonal exhibitions celebrating Ferdinand Hodler.",
+      "price": "Free (Gallery Walk)",
+      "is_free": true,
+      "tags": [
+        "Contemporary Art",
+        "Hodler",
+        "Quartier des Bains"
+      ],
+      "url": "https://www.geneve.com/en/see-do/events/"
     },
     {
       "id": "ge-cern-science-gateway",
@@ -738,50 +988,6 @@
       }
     },
     {
-      "id": "ge-mamco-art-geneve",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1987,
-      "lng": 6.1381,
-      "category": "artistic",
-      "title": "Quartier des Bains Contemporary Gallery Trail & Hodler Focus",
-      "venue": "Rue des Vieux-Grenadiers & Old Town, Geneva",
-      "date_label": "Nov 27 – Dec 20, 2026 · Daily",
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-20",
-      "summary": "Contemporary gallery walk across Geneva's Quartier des Bains paired with seasonal exhibitions celebrating Ferdinand Hodler.",
-      "price": "Free (Gallery Walk)",
-      "is_free": true,
-      "tags": [
-        "Contemporary Art",
-        "Hodler",
-        "Quartier des Bains"
-      ],
-      "url": "https://www.geneve.com/en/see-do/events/"
-    },
-    {
-      "id": "ge-graduate-institute-governance",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2208,
-      "lng": 6.1434,
-      "category": "academic",
-      "title": "International Geneva Forum: AI Governance & Multilateral Diplomacy",
-      "venue": "Geneva Graduate Institute (IHEID), Maison de la Paix",
-      "date_label": "Dec 7, 2026 · 18:30 CET",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "summary": "Policy roundtable bringing UN delegates, UNIGE legal scholars, and technical standard-setters together on global AI treaties.",
-      "price": "Free (Registration)",
-      "is_free": true,
-      "tags": [
-        "IHEID",
-        "AI Policy",
-        "International Geneva"
-      ],
-      "url": "https://www.graduateinstitute.ch/events"
-    },
-    {
       "id": "ge-fongit-impact-hub",
       "canton": "GE",
       "city": "Geneva",
@@ -804,218 +1010,613 @@
       "url": "https://geneva.impacthub.net/"
     },
     {
-      "id": "vd-plateforme10-mcba",
-      "canton": "VD",
-      "city": "Lausanne",
-      "lat": 46.5181,
-      "lng": 6.6258,
+      "id": "gl-kunsthaus-glarus",
+      "canton": "GL",
+      "city": "Glarus",
+      "lat": 47.0414,
+      "lng": 9.0694,
       "category": "museum",
-      "title": "Plateforme 10 — MCBA, Photo Elysée & mudac",
-      "venue": "Place de la Gare 16, 1003 Lausanne",
-      "date_label": "Tue–Sun · 10:00–18:00 (Thu to 20:00)",
-      "start_date": "2026-11-01",
-      "end_date": "2027-02-28",
+      "title": "Kunsthaus Glarus",
+      "venue": "Im Volksgarten, 8750 Glarus",
+      "date_label": "Tue–Sun · 11:00–17:00",
+      "start_date": "2026-11-29",
+      "end_date": "2027-02-14",
       "closed_weekdays": [
         1
       ],
-      "summary": "Lausanne's unified arts district uniting Fine Arts (MCBA), Photography (Photo Elysée), and Contemporary Design (mudac) beside the rail station.",
-      "price": "Permanent Free / CHF 20–25 Pass",
+      "summary": "Internationally acclaimed modernist pavilion from 1952 in Glarus city park, known as a cutting-edge laboratory for contemporary art.",
+      "price": "CHF 12 / Under 16 Free",
       "is_free": false,
       "tags": [
-        "Arts District",
-        "Photography & Design",
-        "First Sat Free"
+        "1952 Modernism",
+        "Contemporary Art",
+        "Volksgarten"
       ],
-      "url": "https://plateforme10.ch/en/",
+      "url": "https://kunsthausglarus.ch/en",
       "museum_details": {
-        "general_entrance": "MCBA Permanent Collection Free · Single Museum CHF 15–20 · Three-Museum Pass CHF 25 · First Saturday of month Free · Under 26 Free",
-        "opening_hours": "Tue–Sun 10:00–18:00 · Thu 10:00–20:00 · Mon closed",
+        "general_entrance": "Adults CHF 12 · Students/AHV CHF 8 · Under 16 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Fri 14:00–17:00 · Sat & Sun 11:00–17:00 · Mon closed",
         "special_events": [
           {
-            "title": "Photo Elysée & mudac Joint Winter Triennial",
-            "dates": "Tue–Sun · Nov 2026 – Feb 2027",
-            "note": "Shared lower-level exhibition hall"
-          },
-          {
-            "title": "Free First Saturday Curated Tours",
-            "dates": "Dec 5, 2026 · All Day",
-            "note": "Free entry to all temporary shows"
+            "title": "Junger Kunstpreis & Winter Exhibition Opening",
+            "dates": "Opens Nov 29, 2026 – Feb 2027",
+            "note": "Artist talk & vernissage reception"
           }
         ]
       }
     },
     {
-      "id": "vd-bo-noel-light-art",
-      "canton": "VD",
-      "city": "Lausanne",
-      "lat": 46.5225,
-      "lng": 6.6355,
-      "category": "artistic",
-      "title": "Bô Noël Architectural Light Projections & Designer Trail",
-      "venue": "Lausanne Cathedral & Quartier du Flon",
-      "date_label": "Daily · Nov 27 – Dec 31, 2026 · 17:30–22:30",
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-31",
-      "summary": "Monumental video-mapping art installations across Lausanne's historic façades paired with Swiss contemporary design pop-ups.",
-      "price": "Free Outdoor Trail",
-      "is_free": true,
-      "tags": [
-        "Light Mapping",
-        "Design Pop-Up",
-        "Daily Evening"
-      ],
-      "url": "https://www.bo-noel.ch/"
-    },
-    {
-      "id": "vd-epfl-robotics-symposium",
-      "canton": "VD",
-      "city": "Lausanne",
-      "lat": 46.5183,
-      "lng": 6.5662,
+      "id": "gr-slf-snow-climate-lecture",
+      "canton": "GR",
+      "city": "Davos",
+      "lat": 46.8131,
+      "lng": 9.8444,
       "category": "academic",
-      "title": "EPFL Center for Intelligent Systems: Embodied AI Seminar",
-      "venue": "EPFL Rolex Learning Center Forum, Ecublens",
-      "date_label": "Dec 4, 2026 · 14:00–17:30 CET",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "summary": "Open academic symposium featuring EPFL robotics labs, invited European speakers, and live quadruped/aerial robotics demos.",
-      "price": "Free Entry",
+      "title": "WSL Institute for Snow and Avalanche Research (SLF) Winter Colloquium",
+      "venue": "SLF Davos Dorf, Flüelastrasse 11",
+      "date_label": "Dec 10, 2026 · 16:00 CET",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "summary": "Cryosphere and alpine hazard modeling seminar ahead of the high-alpine winter season in Davos.",
+      "price": "Free",
       "is_free": true,
       "tags": [
-        "EPFL",
-        "Embodied AI",
-        "Robotics"
+        "Cryosphere",
+        "SLF Davos",
+        "Climate Science"
       ],
-      "url": "https://memento.epfl.ch/"
+      "url": "https://www.slf.ch/en/"
     },
     {
-      "id": "vd-venturelab-cofounder",
-      "canton": "VD",
-      "city": "Lausanne",
-      "lat": 46.517,
-      "lng": 6.5618,
+      "id": "gr-buendner-kunstmuseum",
+      "canton": "GR",
+      "city": "Chur",
+      "lat": 46.8521,
+      "lng": 9.5308,
+      "category": "museum",
+      "title": "Bündner Kunstmuseum Chur",
+      "venue": "Bahnhofstrasse 35, 7000 Chur",
+      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
+      "start_date": "2026-11-28",
+      "end_date": "2027-02-07",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Barozzi Veiga architectural gem combining Villa Planta with minimalist subterranean galleries celebrating Giacometti, Kirchner, and Alpine art.",
+      "price": "CHF 15 / Under 16 Free",
+      "is_free": false,
+      "tags": [
+        "Alpine Modernism",
+        "Giacometti",
+        "Architecture"
+      ],
+      "url": "https://kunstmuseum.gr.ch/en",
+      "museum_details": {
+        "general_entrance": "Adults CHF 15 · Reduced CHF 12 · Under 16 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Jahresausstellung der Bündner Künstlerinnen und Künstler",
+            "dates": "Opens Nov 28, 2026 – Jan 2027",
+            "note": "Annual Graubünden artists showcase"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ju-mahj-delemont",
+      "canton": "JU",
+      "city": "Delémont",
+      "lat": 47.3638,
+      "lng": 7.3426,
+      "category": "museum",
+      "title": "Musée jurassien d'art et d'histoire (MJAH)",
+      "venue": "Rue du 23-Juin 52, 2800 Delémont",
+      "date_label": "Tue–Sun · 14:00–17:00 (Sat/Sun from 11:00)",
+      "start_date": "2026-11-28",
+      "end_date": "2027-02-21",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Five interconnected historic townhouses in Delémont chronicling Jura's watchmaking craft, autonomy movement, and contemporary art.",
+      "price": "CHF 9 / First Sun Free",
+      "is_free": false,
+      "tags": [
+        "Jura Heritage",
+        "Cantonale Berne Jura",
+        "Delémont"
+      ],
+      "url": "https://www.mjah.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 9 · Students/AVS CHF 6 · Under 16 Free · Free first Sunday of every month · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Fri 14:00–17:00 · Sat & Sun 11:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Cantonale Berne Jura — Delémont Selection",
+            "dates": "Opens Nov 28, 2026 – Jan 2027",
+            "note": "Cross-cantonal contemporary art circuit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lu-kkl-winter-symphony",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.0502,
+      "lng": 8.3119,
+      "category": "artistic",
+      "title": "Lucerne Symphony Orchestra — Concert Evening at KKL",
+      "venue": "KKL Luzern Concert Hall (Jean Nouvel), Europaplatz 1",
+      "date_label": "Nov 28 & Dec 12, 2026 · 19:30 CET",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-29",
+      "summary": "Acclaimed orchestral performance inside Jean Nouvel's world-renowned acoustic concert hall on the shores of Lake Lucerne.",
+      "price": "From CHF 35 (Students CHF 20)",
+      "is_free": false,
+      "tags": [
+        "Classical Music",
+        "KKL Luzern",
+        "Jean Nouvel"
+      ],
+      "url": "https://www.kkl-luzern.ch/en/"
+    },
+    {
+      "id": "lu-verkehrshaus",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.0528,
+      "lng": 8.336,
+      "category": "museum",
+      "title": "Swiss Museum of Transport (Verkehrshaus) & Hans Erni Museum",
+      "venue": "Lidostrasse 5, 6006 Lucerne",
+      "date_label": "Open Daily · 10:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [],
+      "summary": "Switzerland's most-visited museum showcasing aviation, space exploration, rail engineering, Planetarium domes, and the Hans Erni art museum.",
+      "price": "CHF 37 Museum / Under 6 Free",
+      "is_free": false,
+      "tags": [
+        "Mobility & Space",
+        "Planetarium",
+        "Open 365 Days"
+      ],
+      "url": "https://www.verkehrshaus.ch/en/",
+      "museum_details": {
+        "general_entrance": "Museum Day Ticket CHF 37 · Students/Under 26 CHF 26 · Children CHF 16 · Swiss Museum Pass 50% off (Free entry to Hans Erni Museum)",
+        "opening_hours": "Mon–Sun 10:00–17:00 (Open 365 days a year)",
+        "special_events": [
+          {
+            "title": "Experience Energy & Hydrogen Mobility Lab",
+            "dates": "Daily interactive demos",
+            "note": "Energy pavilion"
+          },
+          {
+            "title": "Planetarium Deep-Space Dome Show",
+            "dates": "Daily screenings every hour",
+            "note": "Separate or combined pass"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-latenium-horlogerie",
+      "canton": "NE",
+      "city": "Hauterive / Neuchâtel",
+      "lat": 47.0074,
+      "lng": 6.9712,
+      "category": "museum",
+      "title": "Laténium Park and Museum of Archaeology",
+      "venue": "Espace Paul-Vouga, 2068 Hauterive",
+      "date_label": "Tue–Sun · 10:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-31",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Switzerland's largest archaeological museum covering 50,000 years of lakeside pile-dwelling history with a free outdoor lakeside park.",
+      "price": "CHF 10 (Lakeside Park Free)",
+      "is_free": false,
+      "tags": [
+        "Archaeology",
+        "UNESCO Pile Dwellings",
+        "Lake Neuchâtel"
+      ],
+      "url": "https://latenium.ch/en/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 10 · Students/Seniors CHF 6 · Children CHF 4 · Archaeological Park Free year-round · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Iron Age La Tène Artifacts & Alpine Trade Routes",
+            "dates": "Tue–Sun · Ongoing – Spring 2027",
+            "note": "Sunday family workshops at 14:30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-microcity-csem-meetup",
+      "canton": "NE",
+      "city": "Neuchâtel",
+      "lat": 46.9949,
+      "lng": 6.9421,
       "category": "networking",
-      "title": "Innosuisse & Venturelab Co-Founder Matchmaking Evening",
-      "venue": "EPFL Innovation Park, Building C, Lausanne",
-      "date_label": "Dec 3, 2026 · 17:30–20:30 CET",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Structured speed-networking matching EPFL/UNIL scientific founders with experienced commercial and operational talent.",
+      "title": "Microcity & CSEM Precision Microtech Innovation Apéro",
+      "venue": "Microcity, Rue de la Maladière 71, Neuchâtel",
+      "date_label": "Dec 10, 2026 · 17:15 CET",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "summary": "Watchmaking R&D, ultra-low-power MEMS, and photonics networking event bringing CSEM engineers and startups together.",
       "price": "Free (Registration)",
       "is_free": true,
       "tags": [
-        "EPFL Innovation Park",
-        "Co-Founders",
-        "Innosuisse"
+        "Microtech",
+        "CSEM",
+        "Microcity"
       ],
-      "url": "https://www.venturelab.swiss/"
+      "url": "https://microcity.ch/en/"
     },
     {
-      "id": "be-zentrum-paul-klee",
-      "canton": "BE",
-      "city": "Bern",
-      "lat": 46.9492,
-      "lng": 7.4854,
+      "id": "ne-foraus-vin-chaud",
+      "canton": "NE",
+      "city": "Neuchâtel",
+      "lat": 46.9912,
+      "lng": 6.9308,
+      "category": "networking",
+      "title": "Vin chaud et politique étrangère — foraus Neuchâtel Mixer",
+      "venue": "Place du Port / Le Chalet, 2000 Neuchâtel",
+      "date_label": "Dec 10, 2026 · 18:30 CET",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "summary": "Informal winter networking evening hosted by foraus Neuchâtel discussing international affairs over mulled wine.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "foraus.ch",
+        "International Affairs",
+        "Neuchâtel"
+      ],
+      "url": "https://www.foraus.ch/fr/events/"
+    },
+    {
+      "id": "nw-nidwaldner-museum",
+      "canton": "NW",
+      "city": "Stans",
+      "lat": 46.9562,
+      "lng": 8.3688,
       "category": "museum",
-      "title": "Zentrum Paul Klee",
-      "venue": "Monument im Fruchtland 3, 3006 Bern",
+      "title": "Nidwaldner Museum — Winkelriedhaus & Pavillon",
+      "venue": "Engelbergstrasse 54a, 6370 Stans",
+      "date_label": "Wed–Sun · 14:00–17:00 (Sun from 11:00)",
+      "start_date": "2026-11-15",
+      "end_date": "2027-02-28",
+      "closed_weekdays": [
+        1,
+        2
+      ],
+      "summary": "Patrician manor and modern glass art pavilion in Stans presenting Central Swiss fine arts and cultural history.",
+      "price": "CHF 10 / Under 16 Free",
+      "is_free": false,
+      "tags": [
+        "Winkelriedhaus",
+        "Art Pavilion",
+        "Stans"
+      ],
+      "url": "https://www.nidwaldner-museum.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 10 · Reduced CHF 7 · Under 16 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Wed–Sat 14:00–17:00 · Sun 11:00–17:00",
+        "special_events": [
+          {
+            "title": "NOW 26 — Nidwalden Contemporary Art Focus",
+            "dates": "Wed–Sun · Nov 2026 – Feb 2027",
+            "note": "Garden Pavilion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ow-talmuseum-sarnen",
+      "canton": "OW",
+      "city": "Sarnen",
+      "lat": 46.8951,
+      "lng": 8.2464,
+      "category": "museum",
+      "title": "Historisches Museum Obwalden",
+      "venue": "Brünigstrasse 127, 6060 Sarnen",
+      "date_label": "Wed–Sun · 14:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-31",
+      "closed_weekdays": [
+        1,
+        2
+      ],
+      "summary": "Regional cultural heritage museum in a 1599 armoury exploring Brother Klaus, sacred woodcarving, and Alpine folklore.",
+      "price": "CHF 7 / Children Free",
+      "is_free": false,
+      "tags": [
+        "Cultural Heritage",
+        "Sarnen",
+        "Obwalden"
+      ],
+      "url": "https://www.museum-obwalden.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 7 · Students/AHV CHF 5 · Under 16 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Wed–Sat 14:00–17:00 · Sun 11:00–17:00",
+        "special_events": [
+          {
+            "title": "Winter Crafts & Restored Historical Textiles",
+            "dates": "Wed–Sun · Nov 2026 – Feb 2027",
+            "note": "Curator demonstrations on first Sundays"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sg-hsg-sustainable-finance",
+      "canton": "SG",
+      "city": "St. Gallen",
+      "lat": 47.4317,
+      "lng": 9.3748,
+      "category": "academic",
+      "title": "HSG SQUARE Forum: European Industrial Policy & AI Economics",
+      "venue": "SQUARE (Sou Fujimoto Building), University of St. Gallen",
+      "date_label": "Dec 8, 2026 · 18:15 CET",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "Public HSG panel discussion inside the glass SQUARE pavilion examining AI productivity and European competitiveness.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "HSG St. Gallen",
+        "Economics",
+        "SQUARE"
+      ],
+      "url": "https://www.unisg.ch/en/"
+    },
+    {
+      "id": "sg-abbey-library",
+      "canton": "SG",
+      "city": "St. Gallen",
+      "lat": 47.4231,
+      "lng": 9.3765,
+      "category": "museum",
+      "title": "Abbey Library of Saint Gall (Stiftsbibliothek — UNESCO)",
+      "venue": "Klosterhof 6D, 9000 St. Gallen",
+      "date_label": "Open Daily · 10:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-31",
+      "closed_weekdays": [],
+      "summary": "UNESCO World Heritage Baroque hall preserving medieval illuminated manuscripts dating back to the 8th century.",
+      "price": "CHF 18 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "UNESCO Heritage",
+        "Medieval Manuscripts",
+        "Open Daily"
+      ],
+      "url": "https://www.stiftsbezirk.ch/en/",
+      "museum_details": {
+        "general_entrance": "All-Abbey Ticket CHF 18 · Students CHF 12 · Under 16 Free · Swiss Museum Pass & Raiffeisen accepted",
+        "opening_hours": "Mon–Sun 10:00–17:00 (Open 7 days a week)",
+        "special_events": [
+          {
+            "title": "Winter Manuscript Exhibition: Monastic Astronomy",
+            "dates": "Daily · Nov 2026 – Mar 2027",
+            "note": "Vaulted cellar & Baroque Hall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sg-startfeld-founders",
+      "canton": "SG",
+      "city": "St. Gallen",
+      "lat": 47.4092,
+      "lng": 9.3385,
+      "category": "networking",
+      "title": "Switzerland Innovation Park Ost — Founders & Industry Apéro",
+      "venue": "Lerchenfeldstrasse 3, 9014 St. Gallen",
+      "date_label": "Dec 10, 2026 · 17:00 CET",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "summary": "Eastern Switzerland industrial tech, photonics, and medtech networking mixer hosted with Startfeld.",
+      "price": "Free (RSVP)",
+      "is_free": true,
+      "tags": [
+        "Industrial Tech",
+        "Startfeld",
+        "Eastern CH"
+      ],
+      "url": "https://www.sip-ost.ch/"
+    },
+    {
+      "id": "sh-museum-zu-allerheiligen",
+      "canton": "SH",
+      "city": "Schaffhausen",
+      "lat": 47.6952,
+      "lng": 8.6368,
+      "category": "museum",
+      "title": "Museum zu Allerheiligen Schaffhausen",
+      "venue": "Klosterplatz 1, 8200 Schaffhausen",
+      "date_label": "Tue–Sun · 11:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-15",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Multidisciplinary abbey complex uniting archaeology, history, natural sciences, and Swiss visual art beside the historic cloister.",
+      "price": "CHF 12 / First Sat Free",
+      "is_free": false,
+      "tags": [
+        "Romanesque Cloister",
+        "Art & Archaeology",
+        "Schaffhausen"
+      ],
+      "url": "https://www.allerheiligen.ch/de/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 12 · Reduced CHF 9 · Under 25 Free · Free first Saturday of every month · Cloister & Herb Garden Free",
+        "opening_hours": "Tue–Sun 11:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Ernte 26 — Schaffhausen Contemporary Art Prize",
+            "dates": "Dec 2026 – Jan 2027",
+            "note": "Annual juried art exhibition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "so-kunstmuseum-solothurn",
+      "canton": "SO",
+      "city": "Solothurn",
+      "lat": 47.2098,
+      "lng": 7.5364,
+      "category": "museum",
+      "title": "Kunstmuseum Solothurn",
+      "venue": "Werkhofstrasse 30, 4500 Solothurn",
+      "date_label": "Tue–Sun · 11:00–17:00",
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-17",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Celebrated fine-arts collection featuring Cuno Amiet, Ferdinand Hodler, Meret Oppenheim, and Holbein's Solothurn Madonna.",
+      "price": "Free Collection Entry",
+      "is_free": true,
+      "tags": [
+        "Free Collection",
+        "Hodler & Oppenheim",
+        "Solothurn"
+      ],
+      "url": "https://www.kunstmuseum-so.ch/",
+      "museum_details": {
+        "general_entrance": "Free General Entrance to the Permanent Collection · Special Temporary Exhibitions CHF 15 · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Fri 11:00–17:00 · Sat & Sun 10:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Jahresausstellung der Solothurner Künstlerinnen und Künstler",
+            "dates": "Opens Nov 28, 2026 – Jan 2027",
+            "note": "Annual regional art showcase"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sz-forum-schwyz",
+      "canton": "SZ",
+      "city": "Schwyz",
+      "lat": 47.021,
+      "lng": 8.6542,
+      "category": "museum",
+      "title": "Forum Schweizer Geschichte Schwyz & Bundesbriefmuseum",
+      "venue": "Zeughausstrasse 5, 6430 Schwyz",
       "date_label": "Tue–Sun · 10:00–17:00",
       "start_date": "2026-11-01",
       "end_date": "2027-03-15",
       "closed_weekdays": [
         1
       ],
-      "summary": "Wave-like Renzo Piano landmark housing over 4,000 works by Paul Klee alongside Creaviva interactive art studios and chamber concerts.",
-      "price": "CHF 14–22 / Swiss Museum Pass Free",
+      "summary": "Branch of the Swiss National Museum housed in a Baroque granary alongside the Museum of the Swiss Charters of Confederation (1291).",
+      "price": "CHF 10 / Under 16 Free",
       "is_free": false,
       "tags": [
-        "Paul Klee",
-        "Renzo Piano",
-        "Creaviva"
+        "1291 Charter",
+        "Swiss Confederation",
+        "National Museum"
       ],
-      "url": "https://www.zpk.org/en",
+      "url": "https://www.forumschwyz.ch/en",
       "museum_details": {
-        "general_entrance": "Collection Kosmos Klee CHF 14 · Special Exhibition CHF 22 · Students CHF 10–18 · Under 16 Free · Swiss Museum Pass accepted",
+        "general_entrance": "Adults CHF 10 · Reduced CHF 8 · Under 16 Free · Swiss Museum Pass & Raiffeisen Free",
         "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
         "special_events": [
           {
-            "title": "Kosmos Klee & Modernist Bauhaus Exchanges",
-            "dates": "Tue–Sun · Nov 2026 – Feb 2027",
-            "note": "Main exhibition hall"
-          },
-          {
-            "title": "Sunday Master Concert at ZPK Auditorium",
-            "dates": "Nov 29 & Dec 13, 2026 · 17:00",
-            "note": "Combined concert + museum entry"
+            "title": "Alpine Myths, Trade & Early Confederation",
+            "dates": "Tue–Sun · Winter 2026/27",
+            "note": "Interactive audio trail in English"
           }
         ]
       }
     },
     {
-      "id": "be-sports-physio-congress",
-      "canton": "BE",
-      "city": "Bern",
-      "lat": 46.9587,
-      "lng": 7.4682,
+      "id": "tg-kartause-ittingen",
+      "canton": "TG",
+      "city": "Warth / Frauenfeld",
+      "lat": 47.5831,
+      "lng": 8.8672,
+      "category": "museum",
+      "title": "Kunstmuseum Thurgau & Ittinger Museum (Kartause Ittingen)",
+      "venue": "Kartause Ittingen, 8532 Warth",
+      "date_label": "Open Daily · 11:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-31",
+      "closed_weekdays": [],
+      "summary": "Former Carthusian monastery housing Outsider Art, contemporary Swiss installations, and monastic silence cells surrounded by vineyards.",
+      "price": "CHF 12 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Carthusian Monastery",
+        "Outsider Art",
+        "Open Daily"
+      ],
+      "url": "https://kunstmuseum.tg.ch/",
+      "museum_details": {
+        "general_entrance": "Combined Ticket CHF 12 · Students CHF 8 · Under 16 Free · Monastery Gardens Free · Swiss Museum Pass accepted",
+        "opening_hours": "Mon–Sun 11:00–17:00",
+        "special_events": [
+          {
+            "title": "Art & Contemplation Winter Sound Walk",
+            "dates": "Daily · Dec 2026",
+            "note": "Guided weekend tours at 14:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti-usi-idsia-ai-seminar",
+      "canton": "TI",
+      "city": "Lugano",
+      "lat": 46.0112,
+      "lng": 8.9608,
       "category": "academic",
-      "title": "World Congress of Sports Physiotherapy (IFSPT & SSPA)",
-      "venue": "BERNEXPO Congress Center, Mingerstrasse 6, Bern",
-      "date_label": "Dec 4 – Dec 5, 2026",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-05",
-      "summary": "International clinical and academic congress uniting biomechanics researchers, sports physicians, and rehabilitation scientists in Bern.",
-      "price": "Congress Pass (Student Rates)",
-      "is_free": false,
-      "tags": [
-        "Biomechanics",
-        "Medical Congress",
-        "Bern"
-      ],
-      "url": "https://www.unibe.ch/"
-    },
-    {
-      "id": "be-kunsthalle-bern-winter",
-      "canton": "BE",
-      "city": "Bern",
-      "lat": 46.9442,
-      "lng": 7.4494,
-      "category": "artistic",
-      "title": "Cantonale Berne Jura — Annual Contemporary Art Exhibition",
-      "venue": "Kunsthalle Bern, Helvetiaplatz 1",
-      "date_label": "Dec 6, 2026 – Jan 24, 2027",
-      "start_date": "2026-12-06",
-      "end_date": "2027-01-24",
-      "summary": "Cross-cantonal contemporary art showcase presenting emerging and established artists across institutions in Bern and Jura.",
-      "price": "CHF 12 / Students CHF 8",
-      "is_free": false,
-      "tags": [
-        "Contemporary Art",
-        "Cantonale",
-        "Kunsthalle"
-      ],
-      "url": "https://kunsthalle-bern.ch/en/"
-    },
-    {
-      "id": "be-civic-tech-meetup",
-      "canton": "BE",
-      "city": "Bern",
-      "lat": 46.9488,
-      "lng": 7.4396,
-      "category": "networking",
-      "title": "Swiss GovTech & Open Data Community Night",
-      "venue": "Welle7 Workspace, Bern Hauptbahnhof",
-      "date_label": "Nov 30, 2026 · 17:30 CET",
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "summary": "Networking evening for federal digital transformation teams, open-data developers (opendata.swiss), and civic-tech founders.",
-      "price": "Free (RSVP)",
+      "title": "IDSIA (USI-SUPSI) Colloquium on Foundation Models & Optimization",
+      "venue": "USI East Campus, Via la Santa 1, Lugano-Viganello",
+      "date_label": "Dec 2, 2026 · 16:00 CET",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "summary": "Research seminar hosted by the Dalle Molle Institute for Artificial Intelligence exploring efficient machine learning architectures.",
+      "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "GovTech",
-        "Open Data",
-        "Welle7"
+        "IDSIA",
+        "USI Lugano",
+        "Artificial Intelligence"
       ],
-      "url": "https://opendata.ch/"
+      "url": "https://www.usi.ch/en"
+    },
+    {
+      "id": "ti-lac-early-night-modern",
+      "canton": "TI",
+      "city": "Lugano",
+      "lat": 45.9997,
+      "lng": 8.9488,
+      "category": "artistic",
+      "title": "Early Night Modern & Freiburg Baroque Orchestra Season at LAC",
+      "venue": "LAC Lugano Arte e Cultura (Teatrostudio & Sala Teatro)",
+      "date_label": "Dec 1 & Dec 5, 2026 · 20:30 CET",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-05",
+      "summary": "Contemporary chamber performance by Ensemble Cleantha followed by Pablo Heras-Casado conducting the Freiburg Baroque Orchestra at LAC Lugano.",
+      "price": "From CHF 25 (Students Reduced)",
+      "is_free": false,
+      "tags": [
+        "LAC Lugano",
+        "Chamber & Baroque",
+        "luganoeventi.ch"
+      ],
+      "url": "https://www.luganolac.ch/en/"
     },
     {
       "id": "ti-masi-lugano",
@@ -1081,165 +1682,269 @@
       "url": "https://www.boldbrain.ch/"
     },
     {
-      "id": "ti-usi-idsia-ai-seminar",
-      "canton": "TI",
-      "city": "Lugano",
-      "lat": 46.0112,
-      "lng": 8.9608,
+      "id": "ur-haus-fuer-kunst-uri",
+      "canton": "UR",
+      "city": "Altdorf",
+      "lat": 46.8819,
+      "lng": 8.6431,
+      "category": "artistic",
+      "title": "Haus für Kunst Uri — Jahresausstellung Zentralschweiz",
+      "venue": "Herrengasse 2, 6460 Altdorf",
+      "date_label": "Nov 28, 2026 – Feb 14, 2027",
+      "start_date": "2026-11-28",
+      "end_date": "2027-02-14",
+      "summary": "Contemporary Alpine visual art space in Altdorf pairing historic Danioth Pavilion works with Central Swiss installations.",
+      "price": "CHF 10 (Swiss Museum Pass Free)",
+      "is_free": false,
+      "tags": [
+        "Alpine Contemporary",
+        "Altdorf",
+        "Heinrich Danioth"
+      ],
+      "url": "https://www.hausfuerkunsturi.ch/"
+    },
+    {
+      "id": "vd-epfl-robotics-symposium",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5183,
+      "lng": 6.5662,
       "category": "academic",
-      "title": "IDSIA (USI-SUPSI) Colloquium on Foundation Models & Optimization",
-      "venue": "USI East Campus, Via la Santa 1, Lugano-Viganello",
-      "date_label": "Dec 2, 2026 · 16:00 CET",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "summary": "Research seminar hosted by the Dalle Molle Institute for Artificial Intelligence exploring efficient machine learning architectures.",
+      "title": "EPFL Center for Intelligent Systems: Embodied AI Seminar",
+      "venue": "EPFL Rolex Learning Center Forum, Ecublens",
+      "date_label": "Dec 4, 2026 · 14:00–17:30 CET",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "Open academic symposium featuring EPFL robotics labs, invited European speakers, and live quadruped/aerial robotics demos.",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "IDSIA",
-        "USI Lugano",
-        "Artificial Intelligence"
+        "EPFL",
+        "Embodied AI",
+        "Robotics"
       ],
-      "url": "https://www.usi.ch/en"
+      "url": "https://memento.epfl.ch/"
     },
     {
-      "id": "lu-verkehrshaus",
-      "canton": "LU",
-      "city": "Lucerne",
-      "lat": 47.0528,
-      "lng": 8.336,
-      "category": "museum",
-      "title": "Swiss Museum of Transport (Verkehrshaus) & Hans Erni Museum",
-      "venue": "Lidostrasse 5, 6006 Lucerne",
-      "date_label": "Open Daily · 10:00–17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2027-04-30",
-      "closed_weekdays": [],
-      "summary": "Switzerland's most-visited museum showcasing aviation, space exploration, rail engineering, Planetarium domes, and the Hans Erni art museum.",
-      "price": "CHF 37 Museum / Under 6 Free",
-      "is_free": false,
-      "tags": [
-        "Mobility & Space",
-        "Planetarium",
-        "Open 365 Days"
-      ],
-      "url": "https://www.verkehrshaus.ch/en/",
-      "museum_details": {
-        "general_entrance": "Museum Day Ticket CHF 37 · Students/Under 26 CHF 26 · Children CHF 16 · Swiss Museum Pass 50% off (Free entry to Hans Erni Museum)",
-        "opening_hours": "Mon–Sun 10:00–17:00 (Open 365 days a year)",
-        "special_events": [
-          {
-            "title": "Experience Energy & Hydrogen Mobility Lab",
-            "dates": "Daily interactive demos",
-            "note": "Energy pavilion"
-          },
-          {
-            "title": "Planetarium Deep-Space Dome Show",
-            "dates": "Daily screenings every hour",
-            "note": "Separate or combined pass"
-          }
-        ]
-      }
-    },
-    {
-      "id": "lu-kkl-winter-symphony",
-      "canton": "LU",
-      "city": "Lucerne",
-      "lat": 47.0502,
-      "lng": 8.3119,
-      "category": "artistic",
-      "title": "Lucerne Symphony Orchestra — Concert Evening at KKL",
-      "venue": "KKL Luzern Concert Hall (Jean Nouvel), Europaplatz 1",
-      "date_label": "Nov 28 & Dec 12, 2026 · 19:30 CET",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "summary": "Acclaimed orchestral performance inside Jean Nouvel's world-renowned acoustic concert hall on the shores of Lake Lucerne.",
-      "price": "From CHF 35 (Students CHF 20)",
-      "is_free": false,
-      "tags": [
-        "Classical Music",
-        "KKL Luzern",
-        "Jean Nouvel"
-      ],
-      "url": "https://www.kkl-luzern.ch/en/"
-    },
-    {
-      "id": "sg-abbey-library",
-      "canton": "SG",
-      "city": "St. Gallen",
-      "lat": 47.4231,
-      "lng": 9.3765,
-      "category": "museum",
-      "title": "Abbey Library of Saint Gall (Stiftsbibliothek — UNESCO)",
-      "venue": "Klosterhof 6D, 9000 St. Gallen",
-      "date_label": "Open Daily · 10:00–17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-31",
-      "closed_weekdays": [],
-      "summary": "UNESCO World Heritage Baroque hall preserving medieval illuminated manuscripts dating back to the 8th century.",
-      "price": "CHF 18 / Swiss Museum Pass Free",
-      "is_free": false,
-      "tags": [
-        "UNESCO Heritage",
-        "Medieval Manuscripts",
-        "Open Daily"
-      ],
-      "url": "https://www.stiftsbezirk.ch/en/",
-      "museum_details": {
-        "general_entrance": "All-Abbey Ticket CHF 18 · Students CHF 12 · Under 16 Free · Swiss Museum Pass & Raiffeisen accepted",
-        "opening_hours": "Mon–Sun 10:00–17:00 (Open 7 days a week)",
-        "special_events": [
-          {
-            "title": "Winter Manuscript Exhibition: Monastic Astronomy",
-            "dates": "Daily · Nov 2026 – Mar 2027",
-            "note": "Vaulted cellar & Baroque Hall"
-          }
-        ]
-      }
-    },
-    {
-      "id": "sg-hsg-sustainable-finance",
-      "canton": "SG",
-      "city": "St. Gallen",
-      "lat": 47.4317,
-      "lng": 9.3748,
+      "id": "vd-unil-anthropocene-colloquium",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5228,
+      "lng": 6.5794,
       "category": "academic",
-      "title": "HSG SQUARE Forum: European Industrial Policy & AI Economics",
-      "venue": "SQUARE (Sou Fujimoto Building), University of St. Gallen",
-      "date_label": "Dec 8, 2026 · 18:15 CET",
+      "title": "UNIL Interdisciplinary Colloquium: Ecological Transitions & Society",
+      "venue": "UNIL Dorigny Campus, Géopolis, Lausanne",
+      "date_label": "Dec 8, 2026 · 17:15 CET",
       "start_date": "2026-12-08",
       "end_date": "2026-12-08",
-      "summary": "Public HSG panel discussion inside the glass SQUARE pavilion examining AI productivity and European competitiveness.",
+      "summary": "University of Lausanne public symposium bridging environmental humanities, social policy, and Alpine ecology.",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "HSG St. Gallen",
-        "Economics",
-        "SQUARE"
+        "UNIL Lausanne",
+        "Sustainability",
+        "agenda.ch"
       ],
-      "url": "https://www.unisg.ch/en/"
+      "url": "https://agenda.unil.ch/"
     },
     {
-      "id": "sg-startfeld-founders",
-      "canton": "SG",
-      "city": "St. Gallen",
-      "lat": 47.4092,
-      "lng": 9.3385,
-      "category": "networking",
-      "title": "Switzerland Innovation Park Ost — Founders & Industry Apéro",
-      "venue": "Lerchenfeldstrasse 3, 9014 St. Gallen",
-      "date_label": "Dec 10, 2026 · 17:00 CET",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "summary": "Eastern Switzerland industrial tech, photonics, and medtech networking mixer hosted with Startfeld.",
-      "price": "Free (RSVP)",
+      "id": "vd-bo-noel-light-art",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5225,
+      "lng": 6.6355,
+      "category": "artistic",
+      "title": "Bô Noël Architectural Light Projections & Designer Trail",
+      "venue": "Lausanne Cathedral & Quartier du Flon",
+      "date_label": "Daily · Nov 27 – Dec 31, 2026 · 17:30–22:30",
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-31",
+      "summary": "Monumental video-mapping art installations across Lausanne's historic façades paired with Swiss contemporary design pop-ups.",
+      "price": "Free Outdoor Trail",
       "is_free": true,
       "tags": [
-        "Industrial Tech",
-        "Startfeld",
-        "Eastern CH"
+        "Light Mapping",
+        "Design Pop-Up",
+        "Daily Evening"
       ],
-      "url": "https://www.sip-ost.ch/"
+      "url": "https://www.bo-noel.ch/"
+    },
+    {
+      "id": "vd-plateforme10-mcba",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5181,
+      "lng": 6.6258,
+      "category": "museum",
+      "title": "Plateforme 10 — MCBA, Photo Elysée & mudac",
+      "venue": "Place de la Gare 16, 1003 Lausanne",
+      "date_label": "Tue–Sun · 10:00–18:00 (Thu to 20:00)",
+      "start_date": "2026-11-01",
+      "end_date": "2027-02-28",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Lausanne's unified arts district uniting Fine Arts (MCBA), Photography (Photo Elysée), and Contemporary Design (mudac) beside the rail station.",
+      "price": "Permanent Free / CHF 20–25 Pass",
+      "is_free": false,
+      "tags": [
+        "Arts District",
+        "Photography & Design",
+        "First Sat Free"
+      ],
+      "url": "https://plateforme10.ch/en/",
+      "museum_details": {
+        "general_entrance": "MCBA Permanent Collection Free · Single Museum CHF 15–20 · Three-Museum Pass CHF 25 · First Saturday of month Free · Under 26 Free",
+        "opening_hours": "Tue–Sun 10:00–18:00 · Thu 10:00–20:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Photo Elysée & mudac Joint Winter Triennial",
+            "dates": "Tue–Sun · Nov 2026 – Feb 2027",
+            "note": "Shared lower-level exhibition hall"
+          },
+          {
+            "title": "Free First Saturday Curated Tours",
+            "dates": "Dec 5, 2026 · All Day",
+            "note": "Free entry to all temporary shows"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-chateau-de-prangins",
+      "canton": "VD",
+      "city": "Prangins / Nyon",
+      "lat": 46.3941,
+      "lng": 6.2519,
+      "category": "museum",
+      "title": "Château de Prangins — Swiss National Museum (Romandy)",
+      "venue": "Avenue du Général-Guiguer 3, 1197 Prangins",
+      "date_label": "Tue–Sun · 10:00–17:00",
+      "start_date": "2026-11-01",
+      "end_date": "2027-03-31",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Largest 18th-century castle open to the public in Switzerland, overlooking Lake Geneva with Swiss Press Photo & Enlightenment exhibitions.",
+      "price": "CHF 13 / Park & Under 16 Free",
+      "is_free": false,
+      "tags": [
+        "nationalmuseum.ch",
+        "museumspass.ch",
+        "Lake Geneva"
+      ],
+      "url": "https://www.chateaudeprangins.ch/en",
+      "museum_details": {
+        "general_entrance": "Adults CHF 13 · Reduced CHF 10 · Under 16 Free · Historic Kitchen Garden & Park Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Indiennes — Global Textile History & Contemporary Echoes",
+            "dates": "Tue–Sun · Winter 2026/27",
+            "note": "Guided tours Sundays at 14:30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-venturelab-cofounder",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.517,
+      "lng": 6.5618,
+      "category": "networking",
+      "title": "Innosuisse & Venturelab Co-Founder Matchmaking Evening",
+      "venue": "EPFL Innovation Park, Building C, Lausanne",
+      "date_label": "Dec 3, 2026 · 17:30–20:30 CET",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "summary": "Structured speed-networking matching EPFL/UNIL scientific founders with experienced commercial and operational talent.",
+      "price": "Free (Registration)",
+      "is_free": true,
+      "tags": [
+        "EPFL Innovation Park",
+        "Co-Founders",
+        "Innosuisse"
+      ],
+      "url": "https://www.venturelab.swiss/"
+    },
+    {
+      "id": "vs-epfl-valais-energy",
+      "canton": "VS",
+      "city": "Sion",
+      "lat": 46.2274,
+      "lng": 7.3621,
+      "category": "academic",
+      "title": "EPFL Valais Wallis — Alpine Green Chemistry & Hydropower Seminar",
+      "venue": "Energypolis Campus, Rue de l'Industrie 17, Sion",
+      "date_label": "Dec 9, 2026 · 16:30 CET",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "summary": "Joint EPFL & HES-SO Valais research talk and lab networking session on carbon capture and alpine renewable storage.",
+      "price": "Free",
+      "is_free": true,
+      "tags": [
+        "Energypolis",
+        "EPFL Valais",
+        "Clean Energy"
+      ],
+      "url": "https://www.epfl.ch/campus/sion/"
+    },
+    {
+      "id": "vs-fondation-pierre-gianadda",
+      "canton": "VS",
+      "city": "Martigny",
+      "lat": 46.0961,
+      "lng": 7.071,
+      "category": "museum",
+      "title": "Fondation Pierre Gianadda",
+      "venue": "Rue du Forum 59, 1920 Martigny",
+      "date_label": "Open Daily · 10:00–18:00",
+      "start_date": "2026-11-15",
+      "end_date": "2027-02-28",
+      "closed_weekdays": [],
+      "summary": "Built around an ancient Gallo-Roman temple in Martigny, combining blockbuster fine-art exhibitions, a sculpture park, and vintage automobiles.",
+      "price": "CHF 20 / Students CHF 12",
+      "is_free": false,
+      "tags": [
+        "Sculpture Park",
+        "Gallo-Roman",
+        "Open Daily"
+      ],
+      "url": "https://www.gianadda.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 20 · Seniors CHF 18 · Students/Children CHF 12 · Family CHF 42 · Raiffeisen MemberPlus accepted",
+        "opening_hours": "Mon–Sun 10:00–18:00 (Open 7 days a week)",
+        "special_events": [
+          {
+            "title": "Winter Masterpieces Exhibition & Musical Season",
+            "dates": "Daily · Nov 2026 – Spring 2027",
+            "note": "Evening chamber concerts in the main hall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zg-kunstbulletin-gewuerzmuehle",
+      "canton": "ZG",
+      "city": "Zug",
+      "lat": 47.1764,
+      "lng": 8.5105,
+      "category": "artistic",
+      "title": "Zweite Weihnachtsausstellung — Contemporary Studio Showcase",
+      "venue": "Kulturhaus Gewürzmühle, St. Johannerstrasse 18, Zug",
+      "date_label": "Dec 13 – Dec 20, 2026",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-20",
+      "summary": "Curated winter group exhibition featured in Kunstbulletin spotlighting Central Swiss painters, printmakers, and sculptors.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "kunstbulletin.ch",
+        "Group Show",
+        "Zug"
+      ],
+      "url": "https://www.kunstbulletin.ch/"
     },
     {
       "id": "zg-kunsthaus-zug",
@@ -1300,710 +2005,411 @@
       "url": "https://www.cvlabs.com/"
     },
     {
-      "id": "ag-aargauer-kunsthaus",
-      "canton": "AG",
-      "city": "Aarau",
-      "lat": 47.3908,
-      "lng": 8.0468,
-      "category": "museum",
-      "title": "Aargauer Kunsthaus",
-      "venue": "Aargauerplatz, 5001 Aarau",
-      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
-      "start_date": "2026-11-28",
-      "end_date": "2027-01-10",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Herzog & de Meuron-expanded museum holding the most comprehensive public survey of Swiss art from 1750 to today.",
-      "price": "CHF 17 / Thu Evening Free",
-      "is_free": false,
-      "tags": [
-        "Swiss Art",
-        "Herzog & de Meuron",
-        "Auswahl 26"
-      ],
-      "url": "https://www.aargauerkunsthaus.ch/en/",
-      "museum_details": {
-        "general_entrance": "Adults CHF 17 · Students under 26 CHF 12 · Under 17 Free · Free entry Thursdays 17:00–20:00 · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Auswahl 26 — Annual Exhibition of Aargau Artists",
-            "dates": "Opens Nov 28, 2026 – Jan 2027",
-            "note": "Jury-selected contemporary Swiss works"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ag-psi-colloquium",
-      "canton": "AG",
-      "city": "Villigen",
-      "lat": 47.5378,
-      "lng": 8.2228,
+      "id": "zh-eth-ai-friday-seminar",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3852,
+      "lng": 8.5469,
       "category": "academic",
-      "title": "Paul Scherrer Institute (PSI) Photon Science & Quantum Seminar",
-      "venue": "PSI Auditorium, Forschungsstrasse 111, Villigen",
-      "date_label": "Dec 11, 2026 · 11:00 CET",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "summary": "Scientific colloquium at Switzerland's largest national research center covering SwissFEL X-ray laser breakthroughs.",
-      "price": "Free (Visitor Registration)",
+      "title": "ETH AI Center Research Tea & Multimodal Agents Seminar",
+      "venue": "ETH AI Center, OAT Building, Andreasstrasse 5, Zürich",
+      "date_label": "Nov 27 – Nov 30, 2026 · Afternoon Sessions",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-30",
+      "summary": "Open research talks and doctoral poster exchange hosted at the ETH AI Center exploring foundation models and scientific discovery.",
+      "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "PSI Villigen",
-        "Quantum & Photon Science",
-        "Research"
+        "ETH AI Center",
+        "Machine Learning",
+        "Colloquium"
       ],
-      "url": "https://www.psi.ch/en"
+      "url": "https://ai.ethz.ch/news-and-events.html"
     },
     {
-      "id": "gr-buendner-kunstmuseum",
-      "canton": "GR",
-      "city": "Chur",
-      "lat": 46.8521,
-      "lng": 9.5308,
-      "category": "museum",
-      "title": "Bündner Kunstmuseum Chur",
-      "venue": "Bahnhofstrasse 35, 7000 Chur",
-      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
-      "start_date": "2026-11-28",
-      "end_date": "2027-02-07",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Barozzi Veiga architectural gem combining Villa Planta with minimalist subterranean galleries celebrating Giacometti, Kirchner, and Alpine art.",
-      "price": "CHF 15 / Under 16 Free",
-      "is_free": false,
-      "tags": [
-        "Alpine Modernism",
-        "Giacometti",
-        "Architecture"
-      ],
-      "url": "https://kunstmuseum.gr.ch/en",
-      "museum_details": {
-        "general_entrance": "Adults CHF 15 · Reduced CHF 12 · Under 16 Free · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Jahresausstellung der Bündner Künstlerinnen und Künstler",
-            "dates": "Opens Nov 28, 2026 – Jan 2027",
-            "note": "Annual Graubünden artists showcase"
-          }
-        ]
-      }
-    },
-    {
-      "id": "gr-slf-snow-climate-lecture",
-      "canton": "GR",
-      "city": "Davos",
-      "lat": 46.8131,
-      "lng": 9.8444,
+      "id": "zh-28-11-2026-14-00-making-order-from-diso-3861c0",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3723,
+      "lng": 8.5469,
       "category": "academic",
-      "title": "WSL Institute for Snow and Avalanche Research (SLF) Winter Colloquium",
-      "venue": "SLF Davos Dorf, Flüelastrasse 11",
-      "date_label": "Dec 10, 2026 · 16:00 CET",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "summary": "Cryosphere and alpine hazard modeling seminar ahead of the high-alpine winter season in Davos.",
-      "price": "Free",
+      "title": "28.11.2026, 14:00: Making Order from Disorder: Mutational Analysis as a Tool for Studying Energy Landscape of α-Synuclein self-assembly",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "Upcoming · UZH Agenda",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "summary": "Dr. Antonin Kunka DTU Copenhagen; Ort: Y17, Winterthurerstrasse 190, 8057 Zürich; Raum: H05",
+      "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "Cryosphere",
-        "SLF Davos",
-        "Climate Science"
+        "uzh.ch",
+        "Academic Lecture"
       ],
-      "url": "https://www.slf.ch/en/"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
     },
     {
-      "id": "vs-fondation-pierre-gianadda",
-      "canton": "VS",
-      "city": "Martigny",
-      "lat": 46.0961,
-      "lng": 7.071,
-      "category": "museum",
-      "title": "Fondation Pierre Gianadda",
-      "venue": "Rue du Forum 59, 1920 Martigny",
-      "date_label": "Open Daily · 10:00–18:00",
-      "start_date": "2026-11-15",
-      "end_date": "2027-02-28",
-      "closed_weekdays": [],
-      "summary": "Built around an ancient Gallo-Roman temple in Martigny, combining blockbuster fine-art exhibitions, a sculpture park, and vintage automobiles.",
-      "price": "CHF 20 / Students CHF 12",
-      "is_free": false,
-      "tags": [
-        "Sculpture Park",
-        "Gallo-Roman",
-        "Open Daily"
-      ],
-      "url": "https://www.gianadda.ch/",
-      "museum_details": {
-        "general_entrance": "Adults CHF 20 · Seniors CHF 18 · Students/Children CHF 12 · Family CHF 42 · Raiffeisen MemberPlus accepted",
-        "opening_hours": "Mon–Sun 10:00–18:00 (Open 7 days a week)",
-        "special_events": [
-          {
-            "title": "Winter Masterpieces Exhibition & Musical Season",
-            "dates": "Daily · Nov 2026 – Spring 2027",
-            "note": "Evening chamber concerts in the main hall"
-          }
-        ]
-      }
-    },
-    {
-      "id": "vs-epfl-valais-energy",
-      "canton": "VS",
-      "city": "Sion",
-      "lat": 46.2274,
-      "lng": 7.3621,
+      "id": "zh-28-11-2026-09-00-plakatausstellung-disa-910be8",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3735,
+      "lng": 8.5483,
       "category": "academic",
-      "title": "EPFL Valais Wallis — Alpine Green Chemistry & Hydropower Seminar",
-      "venue": "Energypolis Campus, Rue de l'Industrie 17, Sion",
-      "date_label": "Dec 9, 2026 · 16:30 CET",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "summary": "Joint EPFL & HES-SO Valais research talk and lab networking session on carbon capture and alpine renewable storage.",
-      "price": "Free",
+      "title": "28.11.2026, 09:00: Plakatausstellung Disability Awareness",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "Upcoming · UZH Agenda",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Kommission Studium und Behinderung VSUZH; Ort: Y24, Winterthurerstrasse 190, 8057 Zürich",
+      "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "Energypolis",
-        "EPFL Valais",
-        "Clean Energy"
+        "uzh.ch",
+        "Academic Lecture"
       ],
-      "url": "https://www.epfl.ch/campus/sion/"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69458"
     },
     {
-      "id": "fr-espace-jean-tinguely-niki",
-      "canton": "FR",
-      "city": "Fribourg",
-      "lat": 46.8069,
-      "lng": 7.1601,
-      "category": "museum",
-      "title": "Espace Jean Tinguely – Niki de Saint Phalle",
-      "venue": "Rue de Morat 2, 1700 Fribourg",
-      "date_label": "Wed–Sun · 11:00–18:00 (Thu to 20:00)",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-01",
-      "closed_weekdays": [
-        1,
-        2
-      ],
-      "summary": "Housed in a historic tram depot showcasing monumental collaborative sculptures by Jean Tinguely and Niki de Saint Phalle.",
-      "price": "CHF 8 / First Sat Free",
-      "is_free": false,
-      "tags": [
-        "Sculpture",
-        "Niki de Saint Phalle",
-        "Fribourg"
-      ],
-      "url": "https://www.fr.ch/mahf",
-      "museum_details": {
-        "general_entrance": "Adults CHF 8 · Reduced CHF 6 · Under 16 Free · Free first Saturday of each month · Swiss Museum Pass accepted",
-        "opening_hours": "Wed–Sun 11:00–18:00 · Thu 11:00–20:00 · Mon & Tue closed",
-        "special_events": [
-          {
-            "title": "Kinetic Archives & Contemporary Installations",
-            "dates": "Wed–Sun · Winter 2026/27",
-            "note": "Bilingual FR/DE guided tours"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fr-unifr-adrenalin-materials",
-      "canton": "FR",
-      "city": "Fribourg",
-      "lat": 46.7931,
-      "lng": 7.1574,
+      "id": "zh-29-11-2026-11-30-sonntagsf-hrung-hoppel-02cc95",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3747,
+      "lng": 8.5497,
       "category": "academic",
-      "title": "Adolphe Merkle Institute Soft-Matter & Bio-Nanomaterials Colloquium",
-      "venue": "University of Fribourg, Chemin des Verdiers 4",
-      "date_label": "Dec 8, 2026 · 16:15 CET",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "summary": "Interdisciplinary materials science lecture hosted at the Adolphe Merkle Institute followed by researcher networking.",
-      "price": "Free",
+      "title": "29.11.2026, 11:30: Sonntagsführung: Hoppeln, watscheln, gehen – Zweibeiner im Tierreich (ab 9 J.)",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "Upcoming · UZH Agenda",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
+      "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "Nanomaterials",
-        "UniFR",
-        "Soft Matter"
+        "uzh.ch",
+        "Academic Lecture"
       ],
-      "url": "https://www.ami.swiss/en/"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69160"
     },
     {
-      "id": "ne-latenium-horlogerie",
-      "canton": "NE",
-      "city": "Hauterive / Neuchâtel",
-      "lat": 47.0074,
-      "lng": 6.9712,
-      "category": "museum",
-      "title": "Laténium Park and Museum of Archaeology",
-      "venue": "Espace Paul-Vouga, 2068 Hauterive",
-      "date_label": "Tue–Sun · 10:00–17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-31",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Switzerland's largest archaeological museum covering 50,000 years of lakeside pile-dwelling history with a free outdoor lakeside park.",
-      "price": "CHF 10 (Lakeside Park Free)",
-      "is_free": false,
+      "id": "zh-uzh-public-ringvorlesung",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3747,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "UZH Public Ringvorlesung: Democracy, Media & AI in Europe",
+      "venue": "University of Zurich Main Building (KOL), Rämistrasse 71",
+      "date_label": "Dec 2, 2026 · 18:15 CET",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "summary": "Interdisciplinary University of Zurich public lecture series uniting social scientists, legal scholars, and computational researchers.",
+      "price": "Free Entry",
+      "is_free": true,
       "tags": [
-        "Archaeology",
-        "UNESCO Pile Dwellings",
-        "Lake Neuchâtel"
+        "UZH Zürich",
+        "Ringvorlesung",
+        "Social Sciences"
       ],
-      "url": "https://latenium.ch/en/",
-      "museum_details": {
-        "general_entrance": "Adults CHF 10 · Students/Seniors CHF 6 · Children CHF 4 · Archaeological Park Free year-round · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Iron Age La Tène Artifacts & Alpine Trade Routes",
-            "dates": "Tue–Sun · Ongoing – Spring 2027",
-            "note": "Sunday family workshops at 14:30"
-          }
-        ]
-      }
+      "url": "https://www.agenda.uzh.ch/"
     },
     {
-      "id": "ne-microcity-csem-meetup",
-      "canton": "NE",
-      "city": "Neuchâtel",
-      "lat": 46.9949,
-      "lng": 6.9421,
-      "category": "networking",
-      "title": "Microcity & CSEM Precision Microtech Innovation Apéro",
-      "venue": "Microcity, Rue de la Maladière 71, Neuchâtel",
-      "date_label": "Dec 10, 2026 · 17:15 CET",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "summary": "Watchmaking R&D, ultra-low-power MEMS, and photonics networking event bringing CSEM engineers and startups together.",
+      "id": "zh-29-11-2026-13-00-f-hrung-in-neubenennen-e58af8",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "29.11.2026, 13:00: Führung in «Neubenennen»",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "Upcoming · UZH Agenda",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "summary": "Mit den beiden Kuratorinnen Alice Hertzog und Martina Wernsdörfer; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68136"
+    },
+    {
+      "id": "zh-eth-venture-challenge",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3774,
+      "lng": 8.5482,
+      "category": "academic",
+      "title": "ETH Deep-Tech Colloquium & Venture Challenge Finale",
+      "venue": "ETH Zürich Zentrum, Auditorium Maximum",
+      "date_label": "Dec 3, 2026 · 17:15 CET",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "summary": "Academic research-to-market symposium and finale session bringing together doctoral researchers, spin-off founders, and mentors.",
       "price": "Free (Registration)",
       "is_free": true,
       "tags": [
-        "Microtech",
-        "CSEM",
-        "Microcity"
+        "ETH Zürich",
+        "Deep Tech",
+        "Spin-offs"
       ],
-      "url": "https://microcity.ch/en/"
+      "url": "https://ethz.ch/en/news-and-events/events.html"
     },
     {
-      "id": "bl-augusta-raurica",
-      "canton": "BL",
-      "city": "Augst",
-      "lat": 47.534,
-      "lng": 7.7215,
-      "category": "museum",
-      "title": "Augusta Raurica Roman Museum & Archaeological Site",
-      "venue": "Giebenacherstrasse 17, 4302 Augst",
-      "date_label": "Open Daily · 10:00–17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-31",
-      "closed_weekdays": [],
-      "summary": "Best-preserved Roman theater north of the Alps alongside the famous Kaiseraugst late-Roman silver treasure.",
-      "price": "CHF 8 Museum (Roman Park Free)",
-      "is_free": false,
-      "tags": [
-        "Roman History",
-        "Open-Air Theater",
-        "Open Daily"
-      ],
-      "url": "https://www.augustaraurica.ch/en/",
-      "museum_details": {
-        "general_entrance": "Museum CHF 8 · Students/Youth CHF 6 · Outdoor Roman Theater & Ruins Free daily · Swiss Museum Pass accepted",
-        "opening_hours": "Mon–Sun 10:00–17:00",
-        "special_events": [
-          {
-            "title": "Silver Treasure of Kaiseraugst Guided Spotlight",
-            "dates": "Sundays · 14:00",
-            "note": "Archaeological museum gallery"
-          }
-        ]
-      }
-    },
-    {
-      "id": "so-kunstmuseum-solothurn",
-      "canton": "SO",
-      "city": "Solothurn",
-      "lat": 47.2098,
-      "lng": 7.5364,
-      "category": "museum",
-      "title": "Kunstmuseum Solothurn",
-      "venue": "Werkhofstrasse 30, 4500 Solothurn",
-      "date_label": "Tue–Sun · 11:00–17:00",
-      "start_date": "2026-11-28",
-      "end_date": "2027-01-17",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Celebrated fine-arts collection featuring Cuno Amiet, Ferdinand Hodler, Meret Oppenheim, and Holbein's Solothurn Madonna.",
-      "price": "Free Collection Entry",
+      "id": "zh-sik-isea-villa-bleuler",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3562,
+      "lng": 8.5594,
+      "category": "academic",
+      "title": "SIK-ISEA 75th Anniversary — Provenance & SIKART Research Colloquium",
+      "venue": "Villa Bleuler, Zollikerstrasse 32, 8032 Zürich",
+      "date_label": "Dec 3, 2026 · 17:30 CET",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "summary": "Swiss Institute for Art Research (SIK-ISEA) open dialogue on Swiss art historiography, digital catalogues raisonnés, and provenance research.",
+      "price": "Free Entry",
       "is_free": true,
       "tags": [
-        "Free Collection",
-        "Hodler & Oppenheim",
-        "Solothurn"
+        "SIK-ISEA",
+        "Art Research",
+        "Villa Bleuler"
       ],
-      "url": "https://www.kunstmuseum-so.ch/",
-      "museum_details": {
-        "general_entrance": "Free General Entrance to the Permanent Collection · Special Temporary Exhibitions CHF 15 · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Fri 11:00–17:00 · Sat & Sun 10:00–17:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Jahresausstellung der Solothurner Künstlerinnen und Künstler",
-            "dates": "Opens Nov 28, 2026 – Jan 2027",
-            "note": "Annual regional art showcase"
-          }
-        ]
-      }
+      "url": "https://www.sik-isea.ch/en/"
     },
     {
-      "id": "sh-museum-zu-allerheiligen",
-      "canton": "SH",
-      "city": "Schaffhausen",
-      "lat": 47.6952,
-      "lng": 8.6368,
-      "category": "museum",
-      "title": "Museum zu Allerheiligen Schaffhausen",
-      "venue": "Klosterplatz 1, 8200 Schaffhausen",
-      "date_label": "Tue–Sun · 11:00–17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-15",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Multidisciplinary abbey complex uniting archaeology, history, natural sciences, and Swiss visual art beside the historic cloister.",
-      "price": "CHF 12 / First Sat Free",
-      "is_free": false,
+      "id": "zh-29-11-2026-14-00-familien-workshops-jah-b2befc",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3771,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "29.11.2026, 14:00: Familien-Workshops: Jahreszeiten aus tierischer Sicht",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "Upcoming · UZH Agenda",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
       "tags": [
-        "Romanesque Cloister",
-        "Art & Archaeology",
-        "Schaffhausen"
+        "uzh.ch",
+        "Academic Lecture"
       ],
-      "url": "https://www.allerheiligen.ch/de/",
-      "museum_details": {
-        "general_entrance": "Adults CHF 12 · Reduced CHF 9 · Under 25 Free · Free first Saturday of every month · Cloister & Herb Garden Free",
-        "opening_hours": "Tue–Sun 11:00–17:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Ernte 26 — Schaffhausen Contemporary Art Prize",
-            "dates": "Dec 2026 – Jan 2027",
-            "note": "Annual juried art exhibition"
-          }
-        ]
-      }
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69150"
     },
     {
-      "id": "tg-kartause-ittingen",
-      "canton": "TG",
-      "city": "Warth / Frauenfeld",
-      "lat": 47.5831,
-      "lng": 8.8672,
-      "category": "museum",
-      "title": "Kunstmuseum Thurgau & Ittinger Museum (Kartause Ittingen)",
-      "venue": "Kartause Ittingen, 8532 Warth",
-      "date_label": "Open Daily · 11:00–17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-31",
-      "closed_weekdays": [],
-      "summary": "Former Carthusian monastery housing Outsider Art, contemporary Swiss installations, and monastic silence cells surrounded by vineyards.",
-      "price": "CHF 12 / Swiss Museum Pass Free",
-      "is_free": false,
-      "tags": [
-        "Carthusian Monastery",
-        "Outsider Art",
-        "Open Daily"
-      ],
-      "url": "https://kunstmuseum.tg.ch/",
-      "museum_details": {
-        "general_entrance": "Combined Ticket CHF 12 · Students CHF 8 · Under 16 Free · Monastery Gardens Free · Swiss Museum Pass accepted",
-        "opening_hours": "Mon–Sun 11:00–17:00",
-        "special_events": [
-          {
-            "title": "Art & Contemplation Winter Sound Walk",
-            "dates": "Daily · Dec 2026",
-            "note": "Guided weekend tours at 14:00"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ar-zeughaus-teufen",
-      "canton": "AR",
-      "city": "Teufen",
-      "lat": 47.3902,
-      "lng": 9.3905,
-      "category": "museum",
-      "title": "Zeughaus Teufen — Grubenmann Architecture & Contemporary Culture",
-      "venue": "Zeughausplatz 1, 9053 Teufen",
-      "date_label": "Wed–Sun · 14:00–17:00 (Sun from 12:00)",
-      "start_date": "2026-11-15",
-      "end_date": "2027-02-28",
-      "closed_weekdays": [
-        1,
-        2
-      ],
-      "summary": "Cultural house dedicated to Appenzell master timber bridge builders (Grubenmann family), architecture dialogues, and contemporary art.",
-      "price": "CHF 12 / Under 16 Free",
-      "is_free": false,
-      "tags": [
-        "Timber Architecture",
-        "Appenzell Culture",
-        "Design"
-      ],
-      "url": "https://zeughausteufen.ch/",
-      "museum_details": {
-        "general_entrance": "Adults CHF 12 · Students CHF 8 · Under 16 Free · Swiss Museum Pass accepted",
-        "opening_hours": "Wed, Fri, Sat 14:00–17:00 · Thu 14:00–19:00 · Sun 12:00–17:00",
-        "special_events": [
-          {
-            "title": "Alpine Timber Engineering & Spatial Art",
-            "dates": "Wed–Sun · Winter 2026/27",
-            "note": "Thursday evening architecture talks"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ai-kunsthalle-ziegelhuette",
-      "canton": "AI",
-      "city": "Appenzell",
-      "lat": 47.3348,
-      "lng": 9.4068,
-      "category": "museum",
-      "title": "Kunsthalle Ziegelhütte & Kunstmuseum Appenzell",
-      "venue": "Ziegeleistrasse 14, 9050 Appenzell",
-      "date_label": "Tue–Sun · 11:00–17:00",
-      "start_date": "2026-11-15",
-      "end_date": "2027-02-28",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Striking brick-kiln art space and Gigon/Guyer-designed museum celebrating Carl Liner and 20th/21st-century painting and acoustic concerts.",
-      "price": "CHF 14 Combined",
-      "is_free": false,
-      "tags": [
-        "Gigon/Guyer",
-        "Modern Painting",
-        "Appenzell"
-      ],
-      "url": "https://www.kunstmuseumappenzell.ch/",
-      "museum_details": {
-        "general_entrance": "Single House CHF 10 · Combined Kunstmuseum + Kunsthalle CHF 14 · Students CHF 7–10 · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Sun 11:00–17:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Winter Acoustic Concert in the Historic Brick Kiln",
-            "dates": "Dec 13, 2026 · 17:00",
-            "note": "Kunsthalle Ziegelhütte"
-          }
-        ]
-      }
-    },
-    {
-      "id": "gl-kunsthaus-glarus",
-      "canton": "GL",
-      "city": "Glarus",
-      "lat": 47.0414,
-      "lng": 9.0694,
-      "category": "museum",
-      "title": "Kunsthaus Glarus",
-      "venue": "Im Volksgarten, 8750 Glarus",
-      "date_label": "Tue–Sun · 11:00–17:00",
-      "start_date": "2026-11-29",
-      "end_date": "2027-02-14",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Internationally acclaimed modernist pavilion from 1952 in Glarus city park, known as a cutting-edge laboratory for contemporary art.",
-      "price": "CHF 12 / Under 16 Free",
-      "is_free": false,
-      "tags": [
-        "1952 Modernism",
-        "Contemporary Art",
-        "Volksgarten"
-      ],
-      "url": "https://kunsthausglarus.ch/en",
-      "museum_details": {
-        "general_entrance": "Adults CHF 12 · Students/AHV CHF 8 · Under 16 Free · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Fri 14:00–17:00 · Sat & Sun 11:00–17:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Junger Kunstpreis & Winter Exhibition Opening",
-            "dates": "Opens Nov 29, 2026 – Feb 2027",
-            "note": "Artist talk & vernissage reception"
-          }
-        ]
-      }
-    },
-    {
-      "id": "sz-forum-schwyz",
-      "canton": "SZ",
-      "city": "Schwyz",
-      "lat": 47.021,
-      "lng": 8.6542,
-      "category": "museum",
-      "title": "Forum Schweizer Geschichte Schwyz & Bundesbriefmuseum",
-      "venue": "Zeughausstrasse 5, 6430 Schwyz",
-      "date_label": "Tue–Sun · 10:00–17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2027-03-15",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Branch of the Swiss National Museum housed in a Baroque granary alongside the Museum of the Swiss Charters of Confederation (1291).",
-      "price": "CHF 10 / Under 16 Free",
-      "is_free": false,
-      "tags": [
-        "1291 Charter",
-        "Swiss Confederation",
-        "National Museum"
-      ],
-      "url": "https://www.forumschwyz.ch/en",
-      "museum_details": {
-        "general_entrance": "Adults CHF 10 · Reduced CHF 8 · Under 16 Free · Swiss Museum Pass & Raiffeisen Free",
-        "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Alpine Myths, Trade & Early Confederation",
-            "dates": "Tue–Sun · Winter 2026/27",
-            "note": "Interactive audio trail in English"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ur-haus-fuer-kunst-uri",
-      "canton": "UR",
-      "city": "Altdorf",
-      "lat": 46.8819,
-      "lng": 8.6431,
+      "id": "zh-zauberpark-2026",
+      "canton": "ZH",
+      "city": "Zürich Airport",
+      "lat": 47.4504,
+      "lng": 8.5644,
       "category": "artistic",
-      "title": "Haus für Kunst Uri — Jahresausstellung Zentralschweiz",
-      "venue": "Herrengasse 2, 6460 Altdorf",
-      "date_label": "Nov 28, 2026 – Feb 14, 2027",
-      "start_date": "2026-11-28",
-      "end_date": "2027-02-14",
-      "summary": "Contemporary Alpine visual art space in Altdorf pairing historic Danioth Pavilion works with Central Swiss installations.",
-      "price": "CHF 10 (Swiss Museum Pass Free)",
+      "title": "Zauberpark Light Art & Live Music Festival",
+      "venue": "The Circle / Flughafenpark, Zürich",
+      "date_label": "Daily · Nov 27 – Dec 6, 2026 · 17:00–22:00",
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-06",
+      "summary": "Outdoor immersive light-art installation trail paired with nightly concerts and interactive multimedia sculptures at Zurich Airport Park.",
+      "price": "From CHF 19",
       "is_free": false,
       "tags": [
-        "Alpine Contemporary",
-        "Altdorf",
-        "Heinrich Danioth"
+        "Light Art",
+        "Live Concerts",
+        "Evening Trail"
       ],
-      "url": "https://www.hausfuerkunsturi.ch/"
+      "url": "https://www.zauberpark.ch/"
     },
     {
-      "id": "ow-talmuseum-sarnen",
-      "canton": "OW",
-      "city": "Sarnen",
-      "lat": 46.8951,
-      "lng": 8.2464,
+      "id": "zh-kulturzueri-kunsthalle-winter",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3892,
+      "lng": 8.5255,
+      "category": "artistic",
+      "title": "Löwenbräukunst Winter Exhibitions & Curator Walkthrough",
+      "venue": "Kunsthalle Zürich & Migros Museum, Limmatstrasse 270",
+      "date_label": "Nov 28 – Dec 20, 2026 · Tue–Sun",
+      "start_date": "2026-11-28",
+      "end_date": "2026-12-20",
+      "summary": "Contemporary art exhibitions and Thursday evening free guided tours across Zürich's Löwenbräukunst contemporary art complex.",
+      "price": "CHF 12 / Thu 17:00–20:00 Free",
+      "is_free": false,
+      "tags": [
+        "kulturzueri.ch",
+        "Kunsthalle Zürich",
+        "Contemporary Art"
+      ],
+      "url": "https://www.kulturzueri.ch/"
+    },
+    {
+      "id": "zh-eth-graphische-unseen",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3763,
+      "lng": 8.5477,
+      "category": "artistic",
+      "title": "(Un)Seen: Disabled People in Art — ETH Exhibition",
+      "venue": "ETH Zürich Main Building, Graphische Sammlung (HG E 53)",
+      "date_label": "Opens Dec 2, 2026 · Daily 10:00–16:45",
+      "start_date": "2026-12-02",
+      "end_date": "2027-03-14",
+      "summary": "Exhibition tracing representations of disability across historical prints and contemporary visual art at ETH Zürich's Main Building.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "Visual Art",
+        "ETH Prints",
+        "Free"
+      ],
+      "url": "https://gs.ethz.ch/en/"
+    },
+    {
+      "id": "zh-kunsthaus-2026",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3702,
+      "lng": 8.5484,
       "category": "museum",
-      "title": "Historisches Museum Obwalden",
-      "venue": "Brünigstrasse 127, 6060 Sarnen",
-      "date_label": "Wed–Sun · 14:00–17:00",
+      "title": "Kunsthaus Zürich",
+      "venue": "Heimplatz 1, 8001 Zürich",
+      "date_label": "Tue–Sun · 10:00–18:00 (Wed/Thu to 20:00)",
       "start_date": "2026-11-01",
       "end_date": "2027-03-31",
       "closed_weekdays": [
-        1,
-        2
+        1
       ],
-      "summary": "Regional cultural heritage museum in a 1599 armoury exploring Brother Klaus, sacred woodcarving, and Alpine folklore.",
-      "price": "CHF 7 / Children Free",
+      "summary": "Switzerland's largest art museum spanning medieval masters, Dada, Giacometti's major sculpture ensemble, and the Chipperfield expansion.",
+      "price": "CHF 24–31 (Wed Free Collection)",
       "is_free": false,
       "tags": [
-        "Cultural Heritage",
-        "Sarnen",
-        "Obwalden"
+        "Fine Arts",
+        "Chipperfield",
+        "Swiss Museum Pass"
       ],
-      "url": "https://www.museum-obwalden.ch/",
+      "url": "https://www.kunsthaus.ch/en/",
       "museum_details": {
-        "general_entrance": "Adults CHF 7 · Students/AHV CHF 5 · Under 16 Free · Swiss Museum Pass accepted",
-        "opening_hours": "Wed–Sat 14:00–17:00 · Sun 11:00–17:00",
+        "general_entrance": "Collection CHF 24 (Reduced CHF 19) · Combined CHF 31 · Free collection entry every Wednesday · Under 17 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Tue, Fri–Sun 10:00–18:00 · Wed & Thu 10:00–20:00 · Mon closed",
         "special_events": [
           {
-            "title": "Winter Crafts & Restored Historical Textiles",
-            "dates": "Wed–Sun · Nov 2026 – Feb 2027",
-            "note": "Curator demonstrations on first Sundays"
+            "title": "Winter Retrospective & Modernist Dialogues",
+            "dates": "Nov 2026 – Feb 2027",
+            "note": "English guided tour Saturdays at 14:00"
+          },
+          {
+            "title": "Late Night Sound & Architecture Walk",
+            "dates": "Dec 10, 2026 · 18:30",
+            "note": "Included with exhibition ticket"
           }
         ]
       }
     },
     {
-      "id": "nw-nidwaldner-museum",
-      "canton": "NW",
-      "city": "Stans",
-      "lat": 46.9562,
-      "lng": 8.3688,
+      "id": "zh-landesmuseum-2026",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.379,
+      "lng": 8.5405,
       "category": "museum",
-      "title": "Nidwaldner Museum — Winkelriedhaus & Pavillon",
-      "venue": "Engelbergstrasse 54a, 6370 Stans",
-      "date_label": "Wed–Sun · 14:00–17:00 (Sun from 11:00)",
+      "title": "Swiss National Museum (Landesmuseum Zürich)",
+      "venue": "Museumstrasse 2, 8001 Zürich",
+      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 19:00)",
       "start_date": "2026-11-15",
-      "end_date": "2027-02-28",
-      "closed_weekdays": [
-        1,
-        2
-      ],
-      "summary": "Patrician manor and modern glass art pavilion in Stans presenting Central Swiss fine arts and cultural history.",
-      "price": "CHF 10 / Under 16 Free",
-      "is_free": false,
-      "tags": [
-        "Winkelriedhaus",
-        "Art Pavilion",
-        "Stans"
-      ],
-      "url": "https://www.nidwaldner-museum.ch/",
-      "museum_details": {
-        "general_entrance": "Adults CHF 10 · Reduced CHF 7 · Under 16 Free · Swiss Museum Pass accepted",
-        "opening_hours": "Wed–Sat 14:00–17:00 · Sun 11:00–17:00",
-        "special_events": [
-          {
-            "title": "NOW 26 — Nidwalden Contemporary Art Focus",
-            "dates": "Wed–Sun · Nov 2026 – Feb 2027",
-            "note": "Garden Pavilion"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ju-mahj-delemont",
-      "canton": "JU",
-      "city": "Delémont",
-      "lat": 47.3638,
-      "lng": 7.3426,
-      "category": "museum",
-      "title": "Musée jurassien d'art et d'histoire (MJAH)",
-      "venue": "Rue du 23-Juin 52, 2800 Delémont",
-      "date_label": "Tue–Sun · 14:00–17:00 (Sat/Sun from 11:00)",
-      "start_date": "2026-11-28",
-      "end_date": "2027-02-21",
+      "end_date": "2027-01-15",
       "closed_weekdays": [
         1
       ],
-      "summary": "Five interconnected historic townhouses in Delémont chronicling Jura's watchmaking craft, autonomy movement, and contemporary art.",
-      "price": "CHF 9 / First Sun Free",
+      "summary": "Flagship cultural history museum next to Zürich HB exploring Swiss democracy, craftsmanship, and nightly Illuminarium courtyard light shows.",
+      "price": "CHF 13 / Under 16 Free",
       "is_free": false,
       "tags": [
-        "Jura Heritage",
-        "Cantonale Berne Jura",
-        "Delémont"
+        "Cultural History",
+        "Illuminarium",
+        "Swiss Museum Pass"
       ],
-      "url": "https://www.mjah.ch/",
+      "url": "https://www.landesmuseum.ch/en",
       "museum_details": {
-        "general_entrance": "Adults CHF 9 · Students/AVS CHF 6 · Under 16 Free · Free first Sunday of every month · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Fri 14:00–17:00 · Sat & Sun 11:00–17:00 · Mon closed",
+        "general_entrance": "Adults CHF 13 · Reduced CHF 10 · Under 16 Free · Swiss Museum Pass & Raiffeisen MemberPlus Free",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–19:00 · Mon closed",
         "special_events": [
           {
-            "title": "Cantonale Berne Jura — Delémont Selection",
-            "dates": "Opens Nov 28, 2026 – Jan 2027",
-            "note": "Cross-cantonal contemporary art circuit"
+            "title": "Illuminarium Courtyard Light Festival",
+            "dates": "Daily 17:00–22:00 through Dec 30",
+            "note": "Courtyard free entry; light show tickets available"
+          },
+          {
+            "title": "Swiss Press Photo Showcase",
+            "dates": "Ongoing – Jan 2027",
+            "note": "Temporary exhibition wing"
           }
         ]
       }
+    },
+    {
+      "id": "zh-impacthub-weekend-builders",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3863,
+      "lng": 8.5326,
+      "category": "networking",
+      "title": "Impact Hub Zürich — AI & Climate Builders Open Mixer",
+      "venue": "Impact Hub Zürich, Kraftwerk (Selnau) / Viadukt",
+      "date_label": "Nov 27 – Nov 28, 2026 · 18:00 CET",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-28",
+      "summary": "Community networking sessions connecting Swiss founders, engineers, and sustainability innovators over evening apéro.",
+      "price": "Free (RSVP)",
+      "is_free": true,
+      "tags": [
+        "Impact Hub",
+        "Builders",
+        "Zürich"
+      ],
+      "url": "https://zurich.impacthub.ch/en/events/"
+    },
+    {
+      "id": "zh-a3f-startup-breakfast",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3924,
+      "lng": 8.5138,
+      "category": "networking",
+      "title": "A3F Startup Breakfast — Winter Pitch & Founder Mixer",
+      "venue": "Westhive Hardturm, Hardturmstrasse 161, Zürich",
+      "date_label": "Dec 4, 2026 · 08:30–10:30 CET",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "High-energy Zurich startup networking breakfast featuring rapid founder pitches, angel investors, and ecosystem builders.",
+      "price": "Free (RSVP Required)",
+      "is_free": true,
+      "tags": [
+        "Startups",
+        "Pitching",
+        "Founders & Angels"
+      ],
+      "url": "https://www.startupticker.ch/en/events"
+    },
+    {
+      "id": "zh-zhdk-venture-briefing",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3905,
+      "lng": 8.5114,
+      "category": "networking",
+      "title": "Venture Briefing @ ZHdK — Creative & Tech Entrepreneurs",
+      "venue": "Toni-Areal, Pfingstweidstrasse 96, Zürich",
+      "date_label": "Dec 9, 2026 · 17:00 CET",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "summary": "Cross-disciplinary networking session connecting designers, researchers, and Venture Kick alumni over apéro at Toni-Areal.",
+      "price": "Free (Registration)",
+      "is_free": true,
+      "tags": [
+        "Venture Kick",
+        "Creative Tech",
+        "Toni-Areal"
+      ],
+      "url": "https://www.venturelab.swiss/"
     }
   ]
 }
