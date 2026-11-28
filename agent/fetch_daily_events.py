@@ -302,7 +302,7 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
     from google import genai
 
     DailyBatchResponse = _build_schemas()
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, http_options={"timeout": 40000})
     end_window = today + timedelta(days=30)
 
     art_sites = ", ".join(PORTAL_GROUPS["art_and_culture"])
@@ -332,11 +332,11 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
     discovered: list[dict] = []
     cited_domains: set[str] = set()
     schema_dict = DailyBatchResponse.model_json_schema()
-    candidate_models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-4-hydrogen"]
+    candidate_models = ["gemini-3.5-flash-lite", "gemini-4-hydrogen"]
 
     for idx, (label, prompt) in enumerate(regional_prompts):
         if idx > 0:
-            time.sleep(6)
+            time.sleep(3)
         interaction = None
         used_model = ""
         for model_id in candidate_models:
@@ -356,8 +356,11 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
                 used_model = model_id
                 break
             except Exception as exc:
-                print(f"[gemini-agent] {model_id} skipped ({exc})")
-                time.sleep(2)
+                err_txt = str(exc)
+                print(f"[gemini-agent] {model_id} skipped ({err_txt[:160]})")
+                if "too_many_requests" in err_txt.lower() and model_id == candidate_models[-1]:
+                    print("[gemini-agent] Note: Swiss/EEA AI Studio keys require a linked billing account for API quota; falling back cleanly to live RSS feeds.")
+                    return discovered, sorted(cited_domains)
 
         if interaction is None or not getattr(interaction, "output_text", None):
             continue
