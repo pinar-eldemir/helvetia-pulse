@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Helvetia Pulse — Live Swiss Canton Map for Art, Academia, Networking &amp; Museums</title>
-  <meta name="description" content="Real-time daily interactive map of Switzerland's 26 cantons powered by swisstopo &amp; an autonomous daily AI web agent tracking artistic events, academic colloquia, networking meetups, and museums." />
+  <meta name="description" content="Multilingual (EN · DE · FR · IT) daily interactive map of Switzerland's 26 cantons powered by swisstopo, SBB timetable routing, Swiss Museum Pass filters &amp; an autonomous daily web agent." />
   <meta property="og:title" content="Helvetia Pulse — Daily Interactive Swiss Map (26 Cantons)" />
-  <meta property="og:description" content="Explore Switzerland day-by-day across Artistic Events, Academic Colloquia, Networking &amp; Museums — powered by official swisstopo maps &amp; a daily AI agent." />
+  <meta property="og:description" content="Explore Switzerland day-by-day across Artistic Events, Academic Colloquia, Networking &amp; Museums — with SBB train links, Museum Pass filters &amp; 4 languages." />
   <meta property="og:image" content="https://pinar-eldemir.github.io/helvetia-pulse/helvetia-pulse-map.png" />
   <meta property="og:type" content="website" />
 
@@ -32,21 +32,29 @@
       <div class="brand-copy">
         <div class="brand-row">
           <h1>Helvetia <em>Pulse</em></h1>
-          <span class="swiss-tag">26 CANTONS · LIVE ATLAS</span>
+          <span class="swiss-tag" id="i18n-swiss-tag">26 CANTONS · LIVE ATLAS</span>
           <a class="creator-pill" href="https://www.linkedin.com/in/p%C4%B1nar-eldemir-008362143/" target="_blank" rel="noopener noreferrer" title="Connect with Pinar Eldemir on LinkedIn">
-            Made by <strong>Pinar Eldemir</strong> ↗
+            <span id="i18n-made-by">Made by</span> <strong>Pinar Eldemir</strong> ↗
           </a>
         </div>
-        <p class="brand-subtitle">Daily Swiss Cultural, Academic, Networking &amp; Museum Radar</p>
+        <p class="brand-subtitle" id="i18n-brand-subtitle">Daily Swiss Cultural, Academic, Networking &amp; Museum Radar</p>
       </div>
     </div>
 
     <div class="topbar-right">
+      <!-- 4-Language Swiss Switcher (EN · DE · FR · IT) -->
+      <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Interface language">
+        <button class="lang-btn active" data-lang="en" type="button" title="English">EN</button>
+        <button class="lang-btn" data-lang="de" type="button" title="Deutsch">DE</button>
+        <button class="lang-btn" data-lang="fr" type="button" title="Français">FR</button>
+        <button class="lang-btn" data-lang="it" type="button" title="Italiano">IT</button>
+      </div>
+
       <button id="open-agent-modal" class="agent-pill" type="button" title="See how the daily autonomous agent updates this map">
         <span class="pulse-ring"></span>
         <span class="agent-pill-text">
           <strong id="last-updated-text">Synced Today</strong>
-          <small>Auto-updates daily at 06:15 CET · How it works ↗</small>
+          <small id="i18n-agent-sub">Auto-updates daily · How it works ↗</small>
         </span>
       </button>
 
@@ -61,62 +69,67 @@
   <section class="daily-ribbon-section" aria-label="Daily schedule selector">
     <div class="daily-ribbon-header">
       <div class="daily-title-group">
-        <span class="daily-kicker">DAILY SCHEDULE</span>
+        <span class="daily-kicker" id="i18n-daily-kicker">DAILY SCHEDULE</span>
         <span class="daily-caption" id="active-date-caption">Showing all upcoming &amp; ongoing listings — pick any day to see what's on</span>
       </div>
       <div class="daily-picker-wrap">
         <label for="custom-date-input" class="date-picker-label">
-          <span>📅 Jump to date</span>
+          <span id="i18n-jump-date">📅 Jump to date</span>
           <input id="custom-date-input" type="date" />
         </label>
       </div>
     </div>
 
     <div class="daily-strip" id="daily-strip" role="tablist" aria-label="14-day Swiss calendar">
-      <!-- Generated dynamically by app.js: All Upcoming + Today + next 13 days -->
+      <!-- Generated dynamically by app.js -->
     </div>
   </section>
 
-  <!-- Category & Search Filter Bar -->
-  <section class="filter-bar" aria-label="Category and search filters">
+  <!-- Category, Swiss Perks & Search Filter Bar -->
+  <section class="filter-bar" aria-label="Category, Swiss pass perks, and search filters">
     <div class="category-tabs" id="category-filters" role="tablist">
       <button class="cat-tab active" data-category="all" type="button">
         <span class="cat-swatch swatch-all"></span>
-        <span>All Pillars</span>
+        <span id="i18n-cat-all">All Pillars</span>
         <span class="tab-badge" id="count-all">0</span>
       </button>
       <button class="cat-tab" data-category="artistic" type="button">
         <span class="cat-swatch swatch-artistic"></span>
-        <span>Artistic Events</span>
+        <span id="i18n-cat-artistic">Artistic Events</span>
         <span class="tab-badge" id="count-artistic">0</span>
       </button>
       <button class="cat-tab" data-category="academic" type="button">
         <span class="cat-swatch swatch-academic"></span>
-        <span>Academic Events</span>
+        <span id="i18n-cat-academic">Academic Events</span>
         <span class="tab-badge" id="count-academic">0</span>
       </button>
       <button class="cat-tab" data-category="networking" type="button">
         <span class="cat-swatch swatch-networking"></span>
-        <span>Networking</span>
+        <span id="i18n-cat-networking">Networking</span>
         <span class="tab-badge" id="count-networking">0</span>
       </button>
       <button class="cat-tab" data-category="museum" type="button">
         <span class="cat-swatch swatch-museum"></span>
-        <span>Museums &amp; Entrances</span>
+        <span id="i18n-cat-museum">Museums &amp; Entrances</span>
         <span class="tab-badge" id="count-museum">0</span>
       </button>
     </div>
 
     <div class="filter-tools">
-      <button id="free-only-btn" class="toggle-chip" type="button">✦ Free Entry Only</button>
+      <div class="perk-chips" id="perk-filters" role="group" aria-label="Swiss admission & pass filters">
+        <button class="toggle-chip" data-perk="free" type="button" id="i18n-perk-free">✦ Free Entry</button>
+        <button class="toggle-chip" data-perk="museum-pass" type="button" id="i18n-perk-pass" title="Swiss Museum Pass / Raiffeisen MemberPlus accepted">🎫 Museum Pass</button>
+        <button class="toggle-chip" data-perk="student" type="button" id="i18n-perk-student" title="Student / Under-26 reduced or free admission">🎓 Student / U26</button>
+        <button class="toggle-chip" data-perk="free-evening" type="button" id="i18n-perk-evening" title="Free Wednesday/Thursday/Friday evening museum admission">🌙 Free Evening</button>
+      </div>
 
       <div class="search-wrap">
         <svg class="search-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
           <circle cx="11" cy="11" r="7"></circle>
           <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
         </svg>
-        <input id="search-input" type="search" placeholder="Search canton, city, ETH, EPFL, museum, CHF…" autocomplete="off" />
-        <button id="reset-filters-btn" class="reset-btn hidden" type="button">Reset all</button>
+        <input id="search-input" type="search" placeholder="Search canton, city, ETH, USI, museum, CHF…" autocomplete="off" />
+        <button id="reset-filters-btn" class="reset-btn hidden" type="button">Reset</button>
       </div>
     </div>
   </section>
@@ -134,7 +147,7 @@
             <p id="hud-sub">Click any canton boundary or venue pin to inspect</p>
           </div>
           <button id="clear-canton-btn" class="back-ch-btn hidden" type="button">
-            ← Reset to All Switzerland
+            ← All Switzerland
           </button>
         </div>
 
@@ -151,10 +164,10 @@
         <!-- Floating Bottom Legend + Canton Quick-Jump -->
         <div class="map-bottom-dock">
           <div class="pin-legend">
-            <span><i class="pin-dot swatch-artistic"></i>Artistic (<b id="stat-artistic">0</b>)</span>
-            <span><i class="pin-dot swatch-academic"></i>Academic (<b id="stat-academic">0</b>)</span>
-            <span><i class="pin-dot swatch-networking"></i>Networking (<b id="stat-networking">0</b>)</span>
-            <span><i class="pin-dot swatch-museum"></i>Museums (<b id="stat-museum">0</b>)</span>
+            <span><i class="pin-dot swatch-artistic"></i><span id="i18n-leg-art">Artistic</span> (<b id="stat-artistic">0</b>)</span>
+            <span><i class="pin-dot swatch-academic"></i><span id="i18n-leg-aca">Academic</span> (<b id="stat-academic">0</b>)</span>
+            <span><i class="pin-dot swatch-networking"></i><span id="i18n-leg-net">Networking</span> (<b id="stat-networking">0</b>)</span>
+            <span><i class="pin-dot swatch-museum"></i><span id="i18n-leg-mus">Museums</span> (<b id="stat-museum">0</b>)</span>
           </div>
           <div class="canton-strip" id="canton-strip" aria-label="Quick jump to canton"></div>
         </div>
@@ -170,7 +183,7 @@
         </div>
         <div class="total-counter">
           <span id="stat-total">0</span>
-          <small>results</small>
+          <small id="i18n-results-label">results</small>
         </div>
       </div>
 
@@ -185,14 +198,14 @@
     <div class="footer-inner">
       <div class="footer-credit">
         <span class="footer-dot" aria-hidden="true"></span>
-        <span>Made by <strong>Pinar Eldemir</strong></span>
+        <span><span id="i18n-footer-made">Made by</span> <strong>Pinar Eldemir</strong></span>
         <span class="footer-sep">·</span>
         <a href="https://www.linkedin.com/in/p%C4%B1nar-eldemir-008362143/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <span class="footer-sep">·</span>
         <a href="https://github.com/pinar-eldemir/helvetia-pulse" target="_blank" rel="noopener noreferrer">GitHub Source ↗</a>
       </div>
       <div class="footer-meta">
-        <span> Helvetia Pulse · 26 Swiss Cantons · Official swisstopo Map Tiles &amp; Daily Gemini Web Agent</span>
+        <span id="i18n-footer-meta">Helvetia Pulse · 26 Swiss Cantons · Official swisstopo Map, SBB/CFF/FFS Links &amp; Daily Web Agent</span>
       </div>
     </div>
   </footer>
@@ -203,31 +216,31 @@
       <div class="modal-head">
         <div>
           <span class="hud-eyebrow">AUTONOMOUS DAILY WEB AGENT</span>
-          <h3 id="modal-heading">Yes — Helvetia Pulse Updates Every Single Day</h3>
+          <h3 id="modal-heading">How Helvetia Pulse Updates Automatically Every Day</h3>
         </div>
         <button id="close-agent-modal" class="close-btn" type="button" aria-label="Close">✕</button>
       </div>
 
       <div class="modal-content">
         <p class="modal-intro">
-          This site runs on <strong>GitHub Pages</strong> and refreshes automatically every morning at <strong>06:15 CET</strong> via a scheduled GitHub Actions workflow (<code>.github/workflows/daily-agent.yml</code>).
+          Hosted on <strong>GitHub Pages</strong> and refreshed every day via a scheduled GitHub Actions workflow (<code>.github/workflows/daily-agent.yml</code>).
         </p>
 
         <div class="arch-grid">
           <div class="arch-step">
             <span class="step-badge">01 · DAILY CRON</span>
-            <h4>06:15 CET Cloud Wake-Up</h4>
-            <p>GitHub Actions spins up Python 3.12 every morning (and can also be triggered on-demand from the Actions tab).</p>
+            <h4>Scheduled Cloud Sync</h4>
+            <p>GitHub Actions runs automatically every day in the cloud (and supports 1-click manual triggers).</p>
           </div>
           <div class="arch-step">
-            <span class="step-badge">02 · 33 SWISS PORTALS + AI</span>
-            <h4>Institutional Feeds + Gemini Grounding</h4>
-            <p>Monitors 33 Swiss cultural, university, innovation &amp; museum portals (Kunstbulletin, LAC Lugano, myScience, USI, ETH, EPFL, UZH, UNIGE, UNIL, SNSF, foraus, Eventfrog, Swiss Museum Pass &amp; more) via live feeds + <strong>Gemini 4 Hydrogen Search Grounding</strong>.</p>
+            <span class="step-badge">02 · 34 PORTALS + OPEN DATA</span>
+            <h4>Wikidata, Universities &amp; AI</h4>
+            <p>Harvests live Swiss museums via <strong>Wikidata SPARQL</strong>, university calendars (<strong>UNIGE .ics, UZH XML</strong>), <strong>Startupticker RSS</strong> &amp; 34 monitored Swiss portals.</p>
           </div>
           <div class="arch-step">
-            <span class="step-badge">03 · AUTO-PUBLISH</span>
-            <h4>Prune, Validate &amp; Deploy</h4>
-            <p>Removes expired past events, preserves verified CHF museum entrance prices &amp; opening hours, and commits fresh geolocated JSON to redeploy the map.</p>
+            <span class="step-badge">03 · SWISS-NATIVE UX</span>
+            <h4>Geolocated + SBB/CFF/FFS</h4>
+            <p>Prunes past dates, links every venue directly to the <strong>SBB/CFF/FFS timetable</strong>, and supports 4 Swiss UI languages (<strong>EN · DE · FR · IT</strong>).</p>
           </div>
         </div>
 
@@ -237,7 +250,7 @@
             <code id="agent-meta-updated">—</code>
           </div>
           <div class="sync-sources">
-            <span>Monitored Swiss Portals &amp; Feeds:</span>
+            <span>Monitored Swiss Portals &amp; Open Data Feeds:</span>
             <div id="agent-sources-list" class="tags-wrap"></div>
           </div>
         </div>

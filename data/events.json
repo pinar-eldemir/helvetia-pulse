@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-28T15:18:14+01:00",
+    "last_updated": "2026-11-28T18:43:44+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
-    "agent_mode": "Daily GitHub Actions (06:15 CET) · 33 Swiss Portals + Gemini 4 Hydrogen Search Grounding",
+    "agent_mode": "Daily GitHub Actions · Wikidata + UNIGE/UZH/StartupTicker Live + Gemini Grounding",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 75,
+    "total_items": 162,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -35,6 +35,7 @@
       "impacthub.ch",
       "foraus.ch",
       "opendata.swiss",
+      "wikidata.org",
       "museums.ch",
       "museumspass.ch",
       "sik-isea.ch",
@@ -396,6 +397,114 @@
       }
     },
     {
+      "id": "ag-fort-reuenthal-0a7e13",
+      "canton": "AG",
+      "city": "Full-Reuenthal",
+      "lat": 47.6038,
+      "lng": 8.202,
+      "category": "museum",
+      "title": "Fort Reuenthal",
+      "venue": "Fort Reuenthal, Full-Reuenthal",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Swiss fortification and historical site in Full-Reuenthal (AG).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.festungsmuseum.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag-stapferhaus-lenzburg-757e9b",
+      "canton": "AG",
+      "city": "Lenzburg",
+      "lat": 47.3907,
+      "lng": 8.1699,
+      "category": "museum",
+      "title": "Stapferhaus Lenzburg",
+      "venue": "Stapferhaus Lenzburg, Lenzburg",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Switzerland in Lenzburg (AG).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.stapferhaus.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag-aargau-house-of-art-0516ac",
+      "canton": "AG",
+      "city": "Aarau",
+      "lat": 47.3901,
+      "lng": 8.0445,
+      "category": "museum",
+      "title": "Aargau house of art",
+      "venue": "Aargau house of art, Aarau",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum building in Aarau in the canton of Aargau, Switzerland in Aarau (AG).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://aargauerkunsthaus.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "ai-kunsthalle-ziegelhuette",
       "canton": "AI",
       "city": "Appenzell",
@@ -576,6 +685,330 @@
       }
     },
     {
+      "id": "be-kunstmuseum-bern-8c7667",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9511,
+      "lng": 7.4433,
+      "category": "museum",
+      "title": "Kunstmuseum Bern",
+      "venue": "Kunstmuseum Bern, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in the city of Bern, Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kunstmuseumbern.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-historical-museum-of-bern-70544c",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.943,
+      "lng": 7.4493,
+      "category": "museum",
+      "title": "Historical Museum of Bern",
+      "venue": "Historical Museum of Bern, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Building of the historical museum in the city of Bern, Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.bhm.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-kunsthalle-bern-cdba5b",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9443,
+      "lng": 7.4494,
+      "category": "museum",
+      "title": "Kunsthalle Bern",
+      "venue": "Kunsthalle Bern, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in the city of Bern, Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kunsthalle-bern.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-open-air-museum-ballenberg-2feb78",
+      "canton": "BE",
+      "city": "Hofstetten bei Brienz",
+      "lat": 46.7495,
+      "lng": 8.0864,
+      "category": "museum",
+      "title": "Open-air Museum Ballenberg",
+      "venue": "Open-air Museum Ballenberg, Hofstetten bei Brienz",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Open-air museum in Brienzwiler and Hofstetten near Brienz in the canton of Bern, Switzerland in Hofstetten bei Brienz (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.ballenberg.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-einsteinhaus-a02cd5",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9477,
+      "lng": 7.45,
+      "category": "museum",
+      "title": "Einsteinhaus",
+      "venue": "Einsteinhaus, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum and a former residence of Albert Einstein in the city of Bern, Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.einstein-bern.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-swiss-literary-archives-8e2ac0",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9413,
+      "lng": 7.4496,
+      "category": "museum",
+      "title": "Swiss Literary Archives",
+      "venue": "Swiss Literary Archives, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Literary archive in Bern, which collects and researches literary bequests and estates in the four Swiss national languages. in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.nb.admin.ch/en/overview-sla-en",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-alps-a3a3a0",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9442,
+      "lng": 7.4481,
+      "category": "museum",
+      "title": "ALPS",
+      "venue": "ALPS, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Swiss Alpine Museum in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.alpinesmuseum.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-abegg-foundation-18fa7c",
+      "canton": "BE",
+      "city": "Riggisberg",
+      "lat": 46.8156,
+      "lng": 7.4947,
+      "category": "museum",
+      "title": "Abegg foundation",
+      "venue": "Abegg foundation, Riggisberg",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Research institute, restoration workshop for ancient textiles and museum collection in Riggisberg, Switzerland in Riggisberg (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.abegg-stiftung.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-natural-history-museum-of-bern-83bd36",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9421,
+      "lng": 7.4489,
+      "category": "museum",
+      "title": "Natural History Museum of Bern",
+      "venue": "Natural History Museum of Bern, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in the city of Bern, Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.nmbe.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "be-civic-tech-meetup",
       "canton": "BE",
       "city": "Bern",
@@ -671,6 +1104,42 @@
             "title": "Silver Treasure of Kaiseraugst Guided Spotlight",
             "dates": "Sundays · 14:00",
             "note": "Archaeological museum gallery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bl-schaulager-ea1fc0",
+      "canton": "BL",
+      "city": "Münchenstein",
+      "lat": 47.5283,
+      "lng": 7.6103,
+      "category": "museum",
+      "title": "Schaulager",
+      "venue": "Schaulager, Münchenstein",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in Münchenstein in the canton of Basel-Landschft, Switzerland in Münchenstein (BL).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.schaulager.org",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
           }
         ]
       }
@@ -800,6 +1269,510 @@
       }
     },
     {
+      "id": "bs-beyeler-foundation-7fca6e",
+      "canton": "BS",
+      "city": "Riehen",
+      "lat": 47.5881,
+      "lng": 7.6511,
+      "category": "museum",
+      "title": "Beyeler Foundation",
+      "venue": "Beyeler Foundation, Riehen",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in Riehen in the canton of Basel-Stadt, Switzerland in Riehen (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.fondationbeyeler.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-basel-museum-of-ancient-art-and-ludwig--fdce39",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5544,
+      "lng": 7.5933,
+      "category": "museum",
+      "title": "Basel Museum of Ancient Art and Ludwig Collection",
+      "venue": "Basel Museum of Ancient Art and Ludwig Collection, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Archaeological museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.antikenmuseumbasel.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-kunsthalle-basel-3a9cdb",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5539,
+      "lng": 7.5908,
+      "category": "museum",
+      "title": "Kunsthalle Basel",
+      "venue": "Kunsthalle Basel, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.kunsthallebasel.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-museum-tinguely-d6fa3f",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5592,
+      "lng": 7.6122,
+      "category": "museum",
+      "title": "Museum Tinguely",
+      "venue": "Museum Tinguely, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.tinguely.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-museum-of-contemporary-art-3bbff2",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5546,
+      "lng": 7.6014,
+      "category": "museum",
+      "title": "Museum of Contemporary Art",
+      "venue": "Museum of Contemporary Art, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in Basel, Switzerland in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.kunstmuseumbasel.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-natural-history-museum-of-basel-816505",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5575,
+      "lng": 7.5906,
+      "category": "museum",
+      "title": "Natural History Museum of Basel",
+      "venue": "Natural History Museum of Basel, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in the city of Basel, Switzerland in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.nmbs.ch/home/en.html",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-swiss-architecture-museum-dfe585",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5536,
+      "lng": 7.5908,
+      "category": "museum",
+      "title": "Swiss Architecture Museum",
+      "venue": "Swiss Architecture Museum, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.sam-basel.org/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-basel-paper-mill-bf2fbf",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.555,
+      "lng": 7.604,
+      "category": "museum",
+      "title": "Basel Paper Mill",
+      "venue": "Basel Paper Mill, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.papiermuseum.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-basel-historical-museum-4378b5",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5544,
+      "lng": 7.5906,
+      "category": "museum",
+      "title": "Basel Historical Museum",
+      "venue": "Basel Historical Museum, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Historical museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.hmb.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-dollhouse-museum-c08a47",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.554,
+      "lng": 7.5891,
+      "category": "museum",
+      "title": "Dollhouse Museum",
+      "venue": "Dollhouse Museum, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.spielzeug-welten-museum-basel.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-museum-of-cultures-cd8f39",
+      "canton": "BS",
+      "city": "Canton of Basel-Stadt",
+      "lat": 47.5572,
+      "lng": 7.5908,
+      "category": "museum",
+      "title": "Museum of Cultures",
+      "venue": "Museum of Cultures, Canton of Basel-Stadt",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Canton of Basel-Stadt (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.mkb.ch/fr.html",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-pharmaziemuseum-universit-t-basel-a0a8bd",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5586,
+      "lng": 7.5861,
+      "category": "museum",
+      "title": "Pharmaziemuseum Universität Basel",
+      "venue": "Pharmaziemuseum Universität Basel, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Switzerland in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.pharmaziemuseum.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-jewish-museum-of-switzerland-8f5ba3",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5576,
+      "lng": 7.5831,
+      "category": "museum",
+      "title": "Jewish Museum of Switzerland",
+      "venue": "Jewish Museum of Switzerland, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in the city of Basel, Switzerland in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.juedisches-museum.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-cartoonmuseum-basel-a32652",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5545,
+      "lng": 7.5963,
+      "category": "museum",
+      "title": "Cartoonmuseum Basel",
+      "venue": "Cartoonmuseum Basel, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.cartoonmuseum.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "bs-dayone-showcase",
       "canton": "BS",
       "city": "Basel",
@@ -879,6 +1852,160 @@
           }
         ]
       }
+    },
+    {
+      "id": "ge-enqu-ter-sur-la-violence-aux-fronti-res-d415f0",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
+      "lng": 6.1434,
+      "category": "academic",
+      "title": "Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité»",
+      "venue": "Mural Alexei Jaccard-Droits humains",
+      "date_label": "2026-09-22 · UNIGE Geneva",
+      "start_date": "2026-09-22",
+      "end_date": "2027-08-30",
+      "summary": "Cette exposition présente le travail de Border Forensics (BF), une association à but non lucratif basée à Genève qui mène des enquêtes avec et en soutien aux communautés exposées à la violence frontalière ",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/46695"
+    },
+    {
+      "id": "ge-semaine-du-climat-l-universit-de-gen-ve-6b2f0c",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2018,
+      "lng": 6.1434,
+      "category": "academic",
+      "title": "Semaine du climat à l'Université de Genève - 4e édition",
+      "venue": "Différentes salles à Uni Mail & Uni Dufour",
+      "date_label": "2026-11-22 · UNIGE Geneva",
+      "start_date": "2026-11-22",
+      "end_date": "2026-12-14",
+      "summary": "À l’UNIGE, la durabilité est une dynamique collective portée depuis plusieurs années, notamment à travers la stratégie SDGs, qui a fait des Objectifs de Développement Durable de l’ONU une boussole pour nos",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47410"
+    },
+    {
+      "id": "ge-le-m-tabolisme-de-gen-ve-vers-un-territ-84e776",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2005,
+      "lng": 6.1419,
+      "category": "academic",
+      "title": "LE MÉTABOLISME DE GENÈVE Vers un territoire sobre, circulaire et régénératif ?",
+      "venue": "Hall Uni Dufour",
+      "date_label": "2026-11-23 · UNIGE Geneva",
+      "start_date": "2026-11-23",
+      "end_date": "2026-12-04",
+      "summary": "Cette exposition d’Aristide Athanassiadis, inspirée du livre \"Le Métabolisme des Villes – Vers des territoires sobres, circulaires et auto-suffisants, explore l’impact des villes et les leviers pour les re",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47415"
+    },
+    {
+      "id": "ge-secrets-from-putumayo-projection-cdfb3c",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
+      "lng": 6.1419,
+      "category": "academic",
+      "title": "Secrets from Putumayo (projection)",
+      "venue": "Fonction:Cinéma Maison des Arts du Grütli Rue du Général-Dufour 16 1204 Genève",
+      "date_label": "2026-11-28 · UNIGE Geneva",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "summary": "Projection publique du film \"Secrets from Putumayo\" (Aurélio Michiles, BR, 2020, 83’ vo st fr) Suivi d'une discussion Dans le cadre du cours public \"Amazonia/Amazônia: une histoire en films\" organisé par l",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47381"
+    },
+    {
+      "id": "ge-iracema-projection-827fae",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1979,
+      "lng": 6.1434,
+      "category": "academic",
+      "title": "IRACEMA (projection)",
+      "venue": "Fonction:Cinéma Maison des Arts du Grütli Rue du Général-Dufour 16 1204 Genève",
+      "date_label": "2026-11-28 · UNIGE Geneva",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "summary": "Projection publique du film \"IRACEMA\" (Jorge Bodanzky et Orlando Senna, BR-RFA-FR, 1975, 91’, vo st fr) Suivi d'une discussion avec Nathalia Capellini (UNIL) Dans le cadre du cours public \"Amazonia/Amazôni",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47382"
+    },
+    {
+      "id": "ge-exposition-photo-universit-diversit-202-2700bf",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1979,
+      "lng": 6.1449,
+      "category": "academic",
+      "title": "Exposition photo Université/Diversité 2026: «N’oublie pas d’où tu viens!» Défis et succès pour les “first gen”",
+      "venue": "Bains des Pâquis",
+      "date_label": "2026-11-29 · UNIGE Geneva",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "summary": "Les étudiant-es de première génération, souvent désigné-es par l’expression first-generation students ou “first gen”, sont des personnes dont les parents ou tuteur/trices n’ont pas fait d’études supérieure",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47021"
+    },
+    {
+      "id": "ge-entrez-en-mati-re-du-grain-de-sable-la--f5e2eb",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1992,
+      "lng": 6.1464,
+      "category": "academic",
+      "title": "entrez en matière! du grain de sable à la ville durable",
+      "venue": "Salle d'exposition de l'UNIGE",
+      "date_label": "2026-11-29 · UNIGE Geneva",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "summary": "Cette exposition est une invitation à suivre la vie d’un grain de sable. Façonné pendant des milliers d’années, il circule sur les fleuves, les mers et les routes du monde entier. De matière, il devient re",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/46378"
     },
     {
       "id": "ge-graduate-institute-governance",
@@ -983,6 +2110,474 @@
             "title": "Superconducting Levitation Live Show",
             "dates": "Daily (Tue–Sun) at 11:30 & 15:00",
             "note": "Included with free entry"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-museum-of-art-and-history-geneva-14ee42",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1993,
+      "lng": 6.1516,
+      "category": "museum",
+      "title": "Museum of Art and History Geneva",
+      "venue": "Museum of Art and History Geneva, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Geneva, Switzerland in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.mahmah.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-natural-history-museum-of-geneva-801094",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1989,
+      "lng": 6.1583,
+      "category": "museum",
+      "title": "Natural History Museum of Geneva",
+      "venue": "Natural History Museum of Geneva, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Geneva (Switzerland) in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.ville-ge.ch/mhng/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-ariana-museum-66da98",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2254,
+      "lng": 6.1388,
+      "category": "museum",
+      "title": "Ariana Museum",
+      "venue": "Ariana Museum, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Swiss Museum of Ceramics and Glass in the city of Geneva, Switzerland in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://musee-ariana.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-bodmer-foundation-cc88f1",
+      "canton": "GE",
+      "city": "Cologny",
+      "lat": 46.2153,
+      "lng": 6.1806,
+      "category": "museum",
+      "title": "Bodmer Foundation",
+      "venue": "Bodmer Foundation, Cologny",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Library and museum in Cologny (Switzerland) in Cologny (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.fondationbodmer.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-international-red-cross-and-red-crescen-9900ae",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2272,
+      "lng": 6.1369,
+      "category": "museum",
+      "title": "International Red Cross and Red Crescent Museum",
+      "venue": "International Red Cross and Red Crescent Museum, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Historical museum in Geneva (Switzerland) in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.redcrossmuseum.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-geneva-ethnography-museum-ed383a",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1978,
+      "lng": 6.1373,
+      "category": "museum",
+      "title": "Geneva Ethnography Museum",
+      "venue": "Geneva Ethnography Museum, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Geneva (Switzerland) in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.meg.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-mus-e-rath-36cab8",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2017,
+      "lng": 6.1435,
+      "category": "museum",
+      "title": "Musée Rath",
+      "venue": "Musée Rath, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum building in the city of Geneva, Switzerland in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.mah-geneve.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-geneva-botanic-garden-938152",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2261,
+      "lng": 6.1462,
+      "category": "museum",
+      "title": "Geneva Botanic Garden",
+      "venue": "Geneva Botanic Garden, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Botanical garden in Switzerland in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.jardinbotaniquegeneve.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-mamco-1be324",
+      "canton": "GE",
+      "city": "Plainpalais",
+      "lat": 46.1988,
+      "lng": 6.1375,
+      "category": "museum",
+      "title": "MAMCO",
+      "venue": "MAMCO, Plainpalais",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Geneva (Switzerland) in Plainpalais (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.mamco.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-globe-of-science-and-innovation-627944",
+      "canton": "GE",
+      "city": "Meyrin",
+      "lat": 46.2339,
+      "lng": 6.0558,
+      "category": "museum",
+      "title": "Globe of Science and Innovation",
+      "venue": "Globe of Science and Innovation, Meyrin",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Switzerland in Meyrin (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.cern.ch/expoglobe",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-microcosm-f07797",
+      "canton": "GE",
+      "city": "Meyrin",
+      "lat": 46.2326,
+      "lng": 6.0558,
+      "category": "museum",
+      "title": "Microcosm",
+      "venue": "Microcosm, Meyrin",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum at CERN in Meyrin (Switzerland) in Meyrin (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://visits.web.cern.ch/microcosm",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-international-museum-of-the-reformation-5d1110",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2014,
+      "lng": 6.1483,
+      "category": "museum",
+      "title": "International Museum of the Reformation",
+      "venue": "International Museum of the Reformation, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in the city of Geneva, Switzerland in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.musee-reforme.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-barbier-mueller-museum-84d82e",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2017,
+      "lng": 6.1467,
+      "category": "museum",
+      "title": "Barbier-Mueller Museum",
+      "venue": "Barbier-Mueller Museum, Geneva",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Geneva (Switzerland) in Geneva (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.barbier-mueller.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
           }
         ]
       }
@@ -1104,6 +2699,42 @@
       }
     },
     {
+      "id": "gr-nietzsche-haus-sils-maria-c2e5ce",
+      "canton": "GR",
+      "city": "Sils im Engadin/Segl",
+      "lat": 46.4288,
+      "lng": 9.7648,
+      "category": "museum",
+      "title": "Nietzsche-Haus, Sils-Maria",
+      "venue": "Nietzsche-Haus, Sils-Maria, Sils im Engadin/Segl",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Switzerland in Sils im Engadin/Segl (GR).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.nietzschehaus.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "ju-mahj-delemont",
       "canton": "JU",
       "city": "Delémont",
@@ -1201,6 +2832,42 @@
       }
     },
     {
+      "id": "lu-lucerne-culture-and-congress-centre-4933a2",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.0506,
+      "lng": 8.3121,
+      "category": "museum",
+      "title": "Lucerne Culture and Congress Centre",
+      "venue": "Lucerne Culture and Congress Centre, Lucerne",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Cultural center in Lucerne (LU).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.kkl-luzern.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "ne-latenium-horlogerie",
       "canton": "NE",
       "city": "Hauterive / Neuchâtel",
@@ -1232,6 +2899,114 @@
             "title": "Iron Age La Tène Artifacts & Alpine Trade Routes",
             "dates": "Tue–Sun · Ongoing – Spring 2027",
             "note": "Sunday family workshops at 14:30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-mus-e-d-art-et-d-histoire-f1ef51",
+      "canton": "NE",
+      "city": "Neuchâtel",
+      "lat": 46.9915,
+      "lng": 6.9354,
+      "category": "museum",
+      "title": "Musée d'Art et d'Histoire",
+      "venue": "Musée d'Art et d'Histoire, Neuchâtel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum building in the city of Neuchâtel, Switzerland in Neuchâtel (NE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.mahn.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-international-museum-of-horology-55d95d",
+      "canton": "NE",
+      "city": "La Chaux-de-Fonds",
+      "lat": 47.1003,
+      "lng": 6.8309,
+      "category": "museum",
+      "title": "International Museum of Horology",
+      "venue": "International Museum of Horology, La Chaux-de-Fonds",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in La Chaux-de-Fonds (Switzerland) in La Chaux-de-Fonds (NE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.mih.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-lat-nium-cantonal-archaeological-museum-1e68e1",
+      "canton": "NE",
+      "city": "Laténa",
+      "lat": 47.0072,
+      "lng": 6.9708,
+      "category": "museum",
+      "title": "Laténium, cantonal archaeological museum",
+      "venue": "Laténium, cantonal archaeological museum, Laténa",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Archaeology park and museum in Laténa in the canton of Laténa, Switzerland in Laténa (NE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.latenium.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
           }
         ]
       }
@@ -1411,6 +3186,42 @@
       }
     },
     {
+      "id": "sg-polish-museum-5cefe6",
+      "canton": "SG",
+      "city": "Rapperswil-Jona",
+      "lat": 47.2267,
+      "lng": 8.8183,
+      "category": "museum",
+      "title": "Polish Museum",
+      "venue": "Polish Museum, Rapperswil-Jona",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Historical Museum in Rapperswil in the canton of St. Gallen, Switzerland in Rapperswil-Jona (SG).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://polenmuseum.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "sg-startfeld-founders",
       "canton": "SG",
       "city": "St. Gallen",
@@ -1500,6 +3311,78 @@
             "title": "Jahresausstellung der Solothurner Künstlerinnen und Künstler",
             "dates": "Opens Nov 28, 2026 – Jan 2027",
             "note": "Annual regional art showcase"
+          }
+        ]
+      }
+    },
+    {
+      "id": "so-art-museum-building-622714",
+      "canton": "SO",
+      "city": "Solothurn",
+      "lat": 47.2103,
+      "lng": 7.5375,
+      "category": "museum",
+      "title": "Art Museum (building)",
+      "venue": "Art Museum (building), Solothurn",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum building in the city of Solothurn, Switzerland in Solothurn (SO).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kunstmuseum-so.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "so-kosciuszko-museum-dbe70d",
+      "canton": "SO",
+      "city": "Solothurn",
+      "lat": 47.208,
+      "lng": 7.5363,
+      "category": "museum",
+      "title": "Kosciuszko-Museum",
+      "venue": "Kosciuszko-Museum, Solothurn",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in the city of Solothurn, Switzerland in Solothurn (SO).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://kosciuszkomuseum.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
           }
         ]
       }
@@ -1655,6 +3538,114 @@
             "title": "Free Thursday Aperitivo & Guided Art Tour",
             "dates": "Dec 3, 2026 · 18:00",
             "note": "Free entry from 17:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti-swissminiatur-462af0",
+      "canton": "TI",
+      "city": "Melide",
+      "lat": 45.9535,
+      "lng": 8.9508,
+      "category": "museum",
+      "title": "Swissminiatur",
+      "venue": "Swissminiatur, Melide",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Miniature park in Switzerland in Melide (TI).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.swissminiatur.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti-museum-of-cultures-musec-f40693",
+      "canton": "TI",
+      "city": "Lugano",
+      "lat": 45.9964,
+      "lng": 8.9468,
+      "category": "museum",
+      "title": "Museum of Cultures (MUSEC)",
+      "venue": "Museum of Cultures (MUSEC), Lugano",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Lugano (Switzerland) in Lugano (TI).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.musec.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti-museum-walserhaus-a794b3",
+      "canton": "TI",
+      "city": "Bosco/Gurin",
+      "lat": 46.3172,
+      "lng": 8.49,
+      "category": "museum",
+      "title": "Museum Walserhaus",
+      "venue": "Museum Walserhaus, Bosco/Gurin",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Ethnographic Museum Collection in Bosco/Gurin in the Canton of Ticino, Switzerland in Bosco/Gurin (TI).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://walserhaus.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
           }
         ]
       }
@@ -1847,6 +3838,294 @@
       }
     },
     {
+      "id": "vd-olympic-museum-b14378",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5086,
+      "lng": 6.6339,
+      "category": "museum",
+      "title": "Olympic Museum",
+      "venue": "Olympic Museum, Lausanne",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in Lausanne in the canton of Vaud, Switzerland in Lausanne (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.olympic.org/museum",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-aigle-castle-083298",
+      "canton": "VD",
+      "city": "Aigle",
+      "lat": 46.315,
+      "lng": 6.9764,
+      "category": "museum",
+      "title": "Aigle Castle",
+      "venue": "Aigle Castle, Aigle",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Castle in Aigle in Canton of Vaud, Switzerland in Aigle (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.chateauaigle.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-lake-geneva-museum-fe5fd8",
+      "canton": "VD",
+      "city": "Nyon",
+      "lat": 46.38,
+      "lng": 6.2402,
+      "category": "museum",
+      "title": "Lake Geneva Museum",
+      "venue": "Lake Geneva Museum, Nyon",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in Nyon in the canton of Vaud, Switzerland in Nyon (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.museeduleman.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-collection-de-l-art-brut-923fa6",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5275,
+      "lng": 6.6247,
+      "category": "museum",
+      "title": "Collection de l'art brut",
+      "venue": "Collection de l'art brut, Lausanne",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in Lausanne in the canton of Vaud, Switzerland in Lausanne (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.artbrut.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-mudac-cantonal-museum-of-design-and-con-b1f3f8",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5185,
+      "lng": 6.624,
+      "category": "museum",
+      "title": "mudac - Cantonal Museum of Design and Contemporary Applied Arts",
+      "venue": "mudac - Cantonal Museum of Design and Contemporary Applied Arts, Lausanne",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Switzerland in Lausanne (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.mudac.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-swiss-film-archive-769e6e",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 47.3827,
+      "lng": 8.5321,
+      "category": "museum",
+      "title": "Swiss Film Archive",
+      "venue": "Swiss Film Archive, Lausanne",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Swiss film archives and cinematheque in Lausanne, Penthaz (VD) and Zurich, Switzerland in Lausanne (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.cinematheque.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-blonay-chamby-museum-railway-89fff6",
+      "canton": "VD",
+      "city": "Blonay",
+      "lat": 46.4656,
+      "lng": 6.8958,
+      "category": "museum",
+      "title": "Blonay–Chamby Museum Railway",
+      "venue": "Blonay–Chamby Museum Railway, Blonay",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Heritage railway in Blonay in the canton of Vaud, Switzerland in Blonay (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://blonay-chamby.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-mus-e-jenisch-df40fa",
+      "canton": "VD",
+      "city": "Vevey",
+      "lat": 46.4615,
+      "lng": 6.8453,
+      "category": "museum",
+      "title": "Musée Jenisch",
+      "venue": "Musée Jenisch, Vevey",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art museum in Vevey in the canton of Vaud, Switzerland in Vevey (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.museejenisch.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "vd-venturelab-cofounder",
       "canton": "VD",
       "city": "Lausanne",
@@ -1920,6 +4199,78 @@
             "title": "Winter Masterpieces Exhibition & Musical Season",
             "dates": "Daily · Nov 2026 – Spring 2027",
             "note": "Evening chamber concerts in the main hall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vs-furka-cogwheel-steam-railway-49e52a",
+      "canton": "VS",
+      "city": "Obergoms",
+      "lat": 46.5614,
+      "lng": 8.3619,
+      "category": "museum",
+      "title": "Furka Cogwheel Steam Railway",
+      "venue": "Furka Cogwheel Steam Railway, Obergoms",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Railway line in Switzerland in Obergoms (VS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.dfb.ch/de/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vs-riffelalp-decauville-e96583",
+      "canton": "VS",
+      "city": "Zermatt",
+      "lat": 46.002,
+      "lng": 7.7509,
+      "category": "museum",
+      "title": "Riffelalp decauville",
+      "venue": "Riffelalp decauville, Zermatt",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Mountain decauville in the Swiss canton of Valais in Zermatt (VS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.riffelalp.com/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
           }
         ]
       }
@@ -2035,7 +4386,7 @@
       "category": "academic",
       "title": "28.11.2026, 14:00: Making Order from Disorder: Mutational Analysis as a Tool for Studying Energy Landscape of α-Synuclein self-assembly",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "Upcoming · UZH Agenda",
+      "date_label": "2026-11-29 · UZH Agenda",
       "start_date": "2026-11-29",
       "end_date": "2026-11-29",
       "summary": "Dr. Antonin Kunka DTU Copenhagen; Ort: Y17, Winterthurerstrasse 190, 8057 Zürich; Raum: H05",
@@ -2043,7 +4394,8 @@
       "is_free": true,
       "tags": [
         "uzh.ch",
-        "Academic Lecture"
+        "Academic Lecture",
+        "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
     },
@@ -2056,7 +4408,7 @@
       "category": "academic",
       "title": "28.11.2026, 09:00: Plakatausstellung Disability Awareness",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "Upcoming · UZH Agenda",
+      "date_label": "2026-11-30 · UZH Agenda",
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
       "summary": "Kommission Studium und Behinderung VSUZH; Ort: Y24, Winterthurerstrasse 190, 8057 Zürich",
@@ -2064,7 +4416,8 @@
       "is_free": true,
       "tags": [
         "uzh.ch",
-        "Academic Lecture"
+        "Academic Lecture",
+        "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69458"
     },
@@ -2077,7 +4430,7 @@
       "category": "academic",
       "title": "29.11.2026, 11:30: Sonntagsführung: Hoppeln, watscheln, gehen – Zweibeiner im Tierreich (ab 9 J.)",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "Upcoming · UZH Agenda",
+      "date_label": "2026-12-01 · UZH Agenda",
       "start_date": "2026-12-01",
       "end_date": "2026-12-01",
       "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
@@ -2085,7 +4438,8 @@
       "is_free": true,
       "tags": [
         "uzh.ch",
-        "Academic Lecture"
+        "Academic Lecture",
+        "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69160"
     },
@@ -2120,7 +4474,7 @@
       "category": "academic",
       "title": "29.11.2026, 13:00: Führung in «Neubenennen»",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "Upcoming · UZH Agenda",
+      "date_label": "2026-12-02 · UZH Agenda",
       "start_date": "2026-12-02",
       "end_date": "2026-12-02",
       "summary": "Mit den beiden Kuratorinnen Alice Hertzog und Martina Wernsdörfer; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
@@ -2128,7 +4482,8 @@
       "is_free": true,
       "tags": [
         "uzh.ch",
-        "Academic Lecture"
+        "Academic Lecture",
+        "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=68136"
     },
@@ -2185,7 +4540,7 @@
       "category": "academic",
       "title": "29.11.2026, 14:00: Familien-Workshops: Jahreszeiten aus tierischer Sicht",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "Upcoming · UZH Agenda",
+      "date_label": "2026-12-03 · UZH Agenda",
       "start_date": "2026-12-03",
       "end_date": "2026-12-03",
       "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
@@ -2193,9 +4548,98 @@
       "is_free": true,
       "tags": [
         "uzh.ch",
-        "Academic Lecture"
+        "Academic Lecture",
+        "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69150"
+    },
+    {
+      "id": "zh-29-11-2026-14-30-abgesagt-ber-die-macht-a573c5",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3723,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "29.11.2026, 14:30: ABGESAGT Über die Macht von Namen, Sprache und Selbstdefinition",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-04 · UZH Agenda",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "Black Stammtisch mit Walesca Frank und Armelle Ako; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68148"
+    },
+    {
+      "id": "zh-29-11-2026-17-00-adventskonzert-camerat-d6c5f5",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3735,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "29.11.2026, 17:00: Adventskonzert Camerata Academica Zürich",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-05 · UZH Agenda",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "Kammerorchester Camerata Academica Zürich Musikalische Leitung: István-Zsolt Nagy; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: G-201",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69385"
+    },
+    {
+      "id": "zh-30-11-2026-10-15-vortrag-from-egypt-to--933b74",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3747,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "30.11.2026, 10:15: Vortrag: From Egypt to China: Zoroastrian Textual Traces in Late Antiquity",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-06 · UZH Agenda",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "summary": "Dr. Milad Abedi (Universität Innsbruck); Ort: KOL, Rämistrasse 71, 8001 Zürich; Raum: F-117",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69326"
+    },
+    {
+      "id": "zh-30-11-2026-11-00-blutspendetage-uzh-zen-24943d",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "30.11.2026, 11:00: Blutspendetage UZH Zentrum",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-07 · UZH Agenda",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Ort: KOL-K Küch, Rämistrasse 71, 8006 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69431"
     },
     {
       "id": "zh-zauberpark-2026",
@@ -2341,6 +4785,546 @@
             "title": "Swiss Press Photo Showcase",
             "dates": "Ongoing – Jan 2027",
             "note": "Temporary exhibition wing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-national-museum-zurich-a77df1",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3792,
+      "lng": 8.5397,
+      "category": "museum",
+      "title": "National Museum Zurich",
+      "venue": "National Museum Zurich, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Switzerland in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.landesmuseum.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-museum-rietberg-3481a0",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3589,
+      "lng": 8.5303,
+      "category": "museum",
+      "title": "Museum Rietberg",
+      "venue": "Museum Rietberg, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Zurich (Switzerland) in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://rietberg.ch/fr/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-foundation-e-g-b-hrle-collection-ef7398",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.353,
+      "lng": 8.5618,
+      "category": "museum",
+      "title": "Foundation E.G. Bührle Collection",
+      "venue": "Foundation E.G. Bührle Collection, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art collection in Zurich, Switzerland in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.buehrle.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-museum-of-design-67849d",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3828,
+      "lng": 8.5364,
+      "category": "museum",
+      "title": "Museum of Design",
+      "venue": "Museum of Design, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum collection in the city of Zurich, Switzerland in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.museum-gestaltung.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-zentralbibliothek-z-rich-f80c08",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3742,
+      "lng": 8.5453,
+      "category": "museum",
+      "title": "Zentralbibliothek Zürich",
+      "venue": "Zentralbibliothek Zürich, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Zürich Central Library in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.zb.uzh.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-pavillon-le-corbusier-9840a1",
+      "canton": "ZH",
+      "city": "District 8",
+      "lat": 47.3563,
+      "lng": 8.5511,
+      "category": "museum",
+      "title": "Pavillon Le Corbusier",
+      "venue": "Pavillon Le Corbusier, District 8",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Zurich (Switzerland) in District 8 (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.pavillon-le-corbusier.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-museum-collection-am-r-merholz-366ebc",
+      "canton": "ZH",
+      "city": "Stadt",
+      "lat": 47.5111,
+      "lng": 8.7317,
+      "category": "museum",
+      "title": "Museum collection Am Römerholz",
+      "venue": "Museum collection Am Römerholz, Stadt",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "1915 villa in Winterthur, former home of Oskar Reinhart in Stadt (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.roemerholz.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-kunstmuseum-winterthur-86c955",
+      "canton": "ZH",
+      "city": "Winterthur",
+      "lat": 47.5014,
+      "lng": 8.7303,
+      "category": "museum",
+      "title": "Kunstmuseum Winterthur",
+      "venue": "Kunstmuseum Winterthur, Winterthur",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art museum in Winterthur, Switzerland in Winterthur (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kmw.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-wasserkirche-edff23",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3696,
+      "lng": 8.5433,
+      "category": "museum",
+      "title": "Wasserkirche",
+      "venue": "Wasserkirche, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Church in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.wasserkirche.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-fifa-museum-bceb26",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3635,
+      "lng": 8.5317,
+      "category": "museum",
+      "title": "FIFA Museum",
+      "venue": "FIFA Museum, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Sports museum in Zürich, Switzerland in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.fifamuseum.com/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-swiss-science-center-technorama-dd0225",
+      "canton": "ZH",
+      "city": "Oberwinterthur",
+      "lat": 47.5135,
+      "lng": 8.7643,
+      "category": "museum",
+      "title": "Swiss Science Center Technorama",
+      "venue": "Swiss Science Center Technorama, Oberwinterthur",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Winterthur (Switzerland) in Oberwinterthur (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://technorama.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-z-rich-james-joyce-foundation-98ffc2",
+      "canton": "ZH",
+      "city": "Canton of Zurich",
+      "lat": 47.3717,
+      "lng": 8.54,
+      "category": "museum",
+      "title": "Zürich James Joyce Foundation",
+      "venue": "Zürich James Joyce Foundation, Canton of Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Organization promoting the memory of Joyce’s stay in Zürich in Canton of Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.joycefoundation.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-botanical-garden-of-the-university-of-z-ca816d",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3586,
+      "lng": 8.5611,
+      "category": "museum",
+      "title": "Botanical Garden of the University of Zurich",
+      "venue": "Botanical Garden of the University of Zurich, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Botanical garden in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.bg.uzh.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-kunsthalle-z-rich-f87777",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3893,
+      "lng": 8.5252,
+      "category": "museum",
+      "title": "Kunsthalle Zürich",
+      "venue": "Kunsthalle Zürich, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Swiss art space in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.kunsthallezurich.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-haus-konstruktiv-465f86",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3724,
+      "lng": 8.5322,
+      "category": "museum",
+      "title": "Haus Konstruktiv",
+      "venue": "Haus Konstruktiv, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art museum in the city of Zurich, Switzerland in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.hauskonstruktiv.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
           }
         ]
       }

@@ -1,4 +1,4 @@
-/* Helvetia Pulse — Real Geographic Swiss Map (Leaflet + Official Swisstopo + 26 Cantons + Daily Ribbon) */
+/* Helvetia Pulse v2.0 — Real Swisstopo Map + SBB/CFF/FFS Routing + Swiss Perks + 4-Language UI (EN · DE · FR · IT) */
 
 (() => {
   const SWITZERLAND_CENTER = [46.8182, 8.2275];
@@ -32,22 +32,309 @@
     },
   };
 
-  const CATEGORY_META = {
-    artistic: { label: "Artistic Event", icon: "🎨", pinClass: "pin-artistic", color: "#e11d48" },
-    academic: { label: "Academic Event", icon: "🎓", pinClass: "pin-academic", color: "#2563eb" },
-    networking: { label: "Networking", icon: "🤝", pinClass: "pin-networking", color: "#059669" },
-    museum: { label: "Museum · Entrance & Events", icon: "🏛️", pinClass: "pin-museum", color: "#d97706" },
+  // Multilingual Canton Names (EN, DE, FR, IT)
+  const CANTON_NAMES = {
+    ZH: { en: "Zürich", de: "Zürich", fr: "Zurich", it: "Zurigo" },
+    BE: { en: "Bern", de: "Bern", fr: "Berne", it: "Berna" },
+    LU: { en: "Lucerne", de: "Luzern", fr: "Lucerne", it: "Lucerna" },
+    UR: { en: "Uri", de: "Uri", fr: "Uri", it: "Uri" },
+    SZ: { en: "Schwyz", de: "Schwyz", fr: "Schwytz", it: "Svitto" },
+    OW: { en: "Obwalden", de: "Obwalden", fr: "Obwald", it: "Obvaldo" },
+    NW: { en: "Nidwalden", de: "Nidwalden", fr: "Nidwald", it: "Nidvaldo" },
+    GL: { en: "Glarus", de: "Glarus", fr: "Glaris", it: "Glarona" },
+    ZG: { en: "Zug", de: "Zug", fr: "Zoug", it: "Zugo" },
+    FR: { en: "Fribourg", de: "Freiburg", fr: "Fribourg", it: "Friburgo" },
+    SO: { en: "Solothurn", de: "Solothurn", fr: "Soleure", it: "Soletta" },
+    BS: { en: "Basel-Stadt", de: "Basel-Stadt", fr: "Bâle-Ville", it: "Basilea Città" },
+    BL: { en: "Basel-Landschaft", de: "Basel-Landschaft", fr: "Bâle-Campagne", it: "Basilea Campagna" },
+    SH: { en: "Schaffhausen", de: "Schaffhausen", fr: "Schaffhouse", it: "Sciaffusa" },
+    AR: { en: "Appenzell Ausserrhoden", de: "Appenzell Ausserrhoden", fr: "Appenzell Rhodes-Ext.", it: "Appenzello Esterno" },
+    AI: { en: "Appenzell Innerrhoden", de: "Appenzell Innerrhoden", fr: "Appenzell Rhodes-Int.", it: "Appenzello Interno" },
+    SG: { en: "St. Gallen", de: "St. Gallen", fr: "Saint-Gall", it: "San Gallo" },
+    GR: { en: "Graubünden", de: "Graubünden", fr: "Grisons", it: "Grigioni" },
+    AG: { en: "Aargau", de: "Aargau", fr: "Argovie", it: "Argovia" },
+    TG: { en: "Thurgau", de: "Thurgau", fr: "Thurgovie", it: "Turgovia" },
+    TI: { en: "Ticino", de: "Tessin", fr: "Tessin", it: "Ticino" },
+    VD: { en: "Vaud", de: "Waadt", fr: "Vaud", it: "Vaud" },
+    VS: { en: "Valais", de: "Wallis", fr: "Valais", it: "Vallese" },
+    NE: { en: "Neuchâtel", de: "Neuenburg", fr: "Neuchâtel", it: "Neuchâtel" },
+    GE: { en: "Geneva", de: "Genf", fr: "Genève", it: "Ginevra" },
+    JU: { en: "Jura", de: "Jura", fr: "Jura", it: "Giura" },
+  };
+
+  // Full 4-Language Swiss Dictionary (EN, DE, FR, IT)
+  const I18N = {
+    en: {
+      locale: "en-GB",
+      railBrand: "SBB",
+      swissTag: "26 CANTONS · LIVE ATLAS",
+      madeBy: "Made by",
+      subtitle: "Daily Swiss Cultural, Academic, Networking & Museum Radar",
+      updatedPrefix: "Updated",
+      agentSub: "Auto-updates daily · How it works ↗",
+      dark: "Dark",
+      light: "Light",
+      dailyKicker: "DAILY SCHEDULE",
+      dailyAllCaption: "Showing all upcoming & ongoing listings — pick any day to see what's on",
+      dailyOnDate: (d) => `Showing events & open museums on ${d}`,
+      jumpDate: "📅 Jump to date",
+      overview: "OVERVIEW",
+      allDates: "All Dates",
+      today: "TODAY",
+      tomorrow: "TOMORROW",
+      activeSuffix: "active",
+      onSuffix: "on",
+      catAll: "All Pillars",
+      catArt: "Artistic Events",
+      catAca: "Academic Events",
+      catNet: "Networking",
+      catMus: "Museums & Entrances",
+      badgeArt: "Artistic Event",
+      badgeAca: "Academic Event",
+      badgeNet: "Networking",
+      badgeMus: "Museum · Entrance & Events",
+      legArt: "Artistic",
+      legAca: "Academic",
+      legNet: "Networking",
+      legMus: "Museums",
+      perkFree: "✦ Free Entry",
+      perkPass: "🎫 Museum Pass",
+      perkStudent: "🎓 Student / U26",
+      perkEvening: "🌙 Free Evening",
+      searchPlaceholder: "Search canton, city, ETH, USI, museum, CHF…",
+      reset: "Reset",
+      hudCountry: "SWITZERLAND · 26 CANTONS",
+      hudTitle: "Interactive Canton & Venue Map",
+      hudSub: "Hover or click any canton boundary or venue pin",
+      hudCantonPrefix: "CANTON",
+      hudCapital: "CAPITAL",
+      hudClickFocus: (n) => `${n} matching listing${n === 1 ? "" : "s"} · Click to focus`,
+      hudSelectedSub: (n, cap) => `${n} curated listing${n === 1 ? "" : "s"} · Capital: ${cap}`,
+      backAllCh: "← All Switzerland",
+      allChTitle: "All Switzerland (26 Cantons)",
+      allChSub: "Click any venue's 'Map' or 'SBB' button, or click a canton to zoom in",
+      allChDateSub: (d) => `What's happening across Switzerland on ${d}`,
+      cantonSub: (name) => `Curated events & museums in ${name}`,
+      cantonDateSub: (d, name) => `Listings active on ${d} in ${name}`,
+      results: "results",
+      museumAdmHeader: "🎟 General Entrance & Admission",
+      museumExHeader: "✨ Active Exhibitions & Museum Events",
+      popupEntry: "Entry",
+      btnMap: "📍 Map",
+      btnCal: "+ Cal",
+      btnOfficial: "Official ↗",
+      emptyTitle: "No events or open museums match this filter",
+      emptyBody: "Try toggling off a perk filter, picking another date, or clicking Reset.",
+      footerMeta: "Helvetia Pulse · 26 Swiss Cantons · Official swisstopo Map, SBB/CFF/FFS Links & Daily Web Agent",
+    },
+    de: {
+      locale: "de-CH",
+      railBrand: "SBB",
+      swissTag: "26 KANTONE · LIVE-ATLAS",
+      madeBy: "Von",
+      subtitle: "Täglicher Schweizer Radar für Kunst, Wissenschaft, Networking & Museen",
+      updatedPrefix: "Aktualisiert",
+      agentSub: "Tägliches KI-Update · So funktioniert's ↗",
+      dark: "Dunkel",
+      light: "Hell",
+      dailyKicker: "TAGESPROGRAMM",
+      dailyAllCaption: "Alle aktuellen & kommenden Einträge — wähle einen Tag für Details",
+      dailyOnDate: (d) => `Events & geöffnete Museen am ${d}`,
+      jumpDate: "📅 Datum wählen",
+      overview: "ÜBERSICHT",
+      allDates: "Alle Daten",
+      today: "HEUTE",
+      tomorrow: "MORGEN",
+      activeSuffix: "aktiv",
+      onSuffix: "offen",
+      catAll: "Alle Bereiche",
+      catArt: "Kunst & Kultur",
+      catAca: "Wissenschaft",
+      catNet: "Networking",
+      catMus: "Museen & Eintritte",
+      badgeArt: "Kunst & Kultur",
+      badgeAca: "Wissenschaft",
+      badgeNet: "Networking",
+      badgeMus: "Museum · Eintritt & Schau",
+      legArt: "Kunst",
+      legAca: "Akademisch",
+      legNet: "Networking",
+      legMus: "Museen",
+      perkFree: "✦ Gratis",
+      perkPass: "🎫 Museumspass",
+      perkStudent: "🎓 Studierende / U26",
+      perkEvening: "🌙 Gratis-Abend",
+      searchPlaceholder: "Kanton, Stadt, ETH, USI, Museum, CHF suchen…",
+      reset: "Zurücksetzen",
+      hudCountry: "SCHWEIZ · 26 KANTONE",
+      hudTitle: "Interaktive Kantons- & Standortkarte",
+      hudSub: "Kanton oder Pin anklicken zum Reinzoomen",
+      hudCantonPrefix: "KANTON",
+      hudCapital: "HAUPTORT",
+      hudClickFocus: (n) => `${n} passende${n === 1 ? "r Eintrag" : " Einträge"} · Klicken zum Zoomen`,
+      hudSelectedSub: (n, cap) => `${n} Einträge · Hauptort: ${cap}`,
+      backAllCh: "← Ganze Schweiz",
+      allChTitle: "Ganze Schweiz (26 Kantone)",
+      allChSub: "Klicke auf 'Karte', 'SBB' oder einen Kanton auf der Karte",
+      allChDateSub: (d) => `Aktivitäten in der ganzen Schweiz am ${d}`,
+      cantonSub: (name) => `Kuratierte Events & Museen im Kanton ${name}`,
+      cantonDateSub: (d, name) => `Aktiv am ${d} in ${name}`,
+      results: "Treffer",
+      museumAdmHeader: "🎟 Regulärer Eintritt & Preise",
+      museumExHeader: "✨ Aktuelle Ausstellungen & Programm",
+      popupEntry: "Eintritt",
+      btnMap: "📍 Karte",
+      btnCal: "+ Kal",
+      btnOfficial: "Webseite ↗",
+      emptyTitle: "Keine passenden Events oder geöffneten Museen gefunden",
+      emptyBody: "Versuche einen Filter zu deaktivieren oder klicke auf Zurücksetzen.",
+      footerMeta: "Helvetia Pulse · 26 Schweizer Kantone · Offizielle swisstopo-Karten, SBB-Fahrplan & Täglicher Agent",
+    },
+    fr: {
+      locale: "fr-CH",
+      railBrand: "CFF",
+      swissTag: "26 CANTONS · ATLAS EN DIRECT",
+      madeBy: "Créé par",
+      subtitle: "Radar quotidien suisse : arts, académie, réseautage & musées",
+      updatedPrefix: "Mis à jour",
+      agentSub: "Mise à jour quotidienne · Fonctionnement ↗",
+      dark: "Sombre",
+      light: "Clair",
+      dailyKicker: "AGENDA QUOTIDIEN",
+      dailyAllCaption: "Tous les événements et musées — choisissez une date pour filtrer",
+      dailyOnDate: (d) => `Événements & musées ouverts le ${d}`,
+      jumpDate: "📅 Choisir une date",
+      overview: "APERÇU",
+      allDates: "Toutes dates",
+      today: "AUJOURD'HUI",
+      tomorrow: "DEMAIN",
+      activeSuffix: "actifs",
+      onSuffix: "dispo",
+      catAll: "Tous les piliers",
+      catArt: "Arts & Culture",
+      catAca: "Académique",
+      catNet: "Réseautage",
+      catMus: "Musées & Entrées",
+      badgeArt: "Événement artistique",
+      badgeAca: "Événement académique",
+      badgeNet: "Réseautage",
+      badgeMus: "Musée · Entrée & Expos",
+      legArt: "Arts",
+      legAca: "Académique",
+      legNet: "Réseautage",
+      legMus: "Musées",
+      perkFree: "✦ Entrée libre",
+      perkPass: "🎫 Passeport Musées",
+      perkStudent: "🎓 Étudiants / -26",
+      perkEvening: "🌙 Nocturne gratuite",
+      searchPlaceholder: "Rechercher canton, ville, EPFL, UNIGE, musée…",
+      reset: "Réinitialiser",
+      hudCountry: "SUISSE · 26 CANTONS",
+      hudTitle: "Carte interactive des cantons & lieux",
+      hudSub: "Survolez ou cliquez sur un canton ou un marqueur",
+      hudCantonPrefix: "CANTON",
+      hudCapital: "CHEF-LIEU",
+      hudClickFocus: (n) => `${n} résultat${n === 1 ? "" : "s"} · Cliquer pour cibler`,
+      hudSelectedSub: (n, cap) => `${n} sélection${n === 1 ? "" : "s"} · Chef-lieu : ${cap}`,
+      backAllCh: "← Toute la Suisse",
+      allChTitle: "Toute la Suisse (26 cantons)",
+      allChSub: "Cliquez sur 'Carte', 'CFF' ou sur un canton pour zoomer",
+      allChDateSub: (d) => `Au programme en Suisse le ${d}`,
+      cantonSub: (name) => `Événements & musées dans le canton de ${name}`,
+      cantonDateSub: (d, name) => `Au programme le ${d} (${name})`,
+      results: "résultats",
+      museumAdmHeader: "🎟 Tarifs d'entrée & Horaires",
+      museumExHeader: "✨ Expositions & Événements en cours",
+      popupEntry: "Tarif",
+      btnMap: "📍 Carte",
+      btnCal: "+ Cal",
+      btnOfficial: "Site officiel ↗",
+      emptyTitle: "Aucun événement ou musée ouvert pour ce filtre",
+      emptyBody: "Essayez une autre date ou cliquez sur Réinitialiser.",
+      footerMeta: "Helvetia Pulse · 26 cantons suisses · Cartes swisstopo, horaires CFF & Agent quotidien",
+    },
+    it: {
+      locale: "it-CH",
+      railBrand: "FFS",
+      swissTag: "26 CANTONI · ATLANTE LIVE",
+      madeBy: "Creato da",
+      subtitle: "Radar quotidiano svizzero: arte, università, networking e musei",
+      updatedPrefix: "Aggiornato",
+      agentSub: "Aggiornamento quotidiano · Come funziona ↗",
+      dark: "Scuro",
+      light: "Chiaro",
+      dailyKicker: "AGENDA GIORNALIERA",
+      dailyAllCaption: "Tutti gli eventi e musei — scegli un giorno per vedere cosa c'è in programma",
+      dailyOnDate: (d) => `Eventi e musei aperti il ${d}`,
+      jumpDate: "📅 Scegli data",
+      overview: "PANORAMICA",
+      allDates: "Tutte le date",
+      today: "OGGI",
+      tomorrow: "DOMANI",
+      activeSuffix: "attivi",
+      onSuffix: "attivi",
+      catAll: "Tutti i pilastri",
+      catArt: "Arte & Cultura",
+      catAca: "Università & Ricerca",
+      catNet: "Networking",
+      catMus: "Musei & Ingressi",
+      badgeArt: "Evento artistico",
+      badgeAca: "Evento accademico",
+      badgeNet: "Networking",
+      badgeMus: "Museo · Ingresso & Mostre",
+      legArt: "Arte",
+      legAca: "Accademia",
+      legNet: "Networking",
+      legMus: "Musei",
+      perkFree: "✦ Ingresso libero",
+      perkPass: "🎫 Pass Musei",
+      perkStudent: "🎓 Studenti / U26",
+      perkEvening: "🌙 Sera gratuita",
+      searchPlaceholder: "Cerca cantone, città, USI, MASI, museo, CHF…",
+      reset: "Reimposta",
+      hudCountry: "SVIZZERA · 26 CANTONI",
+      hudTitle: "Mappa interattiva dei cantoni e luoghi",
+      hudSub: "Clicca su un cantone o su un segnaposto per esplorare",
+      hudCantonPrefix: "CANTONE",
+      hudCapital: "CAPOLUOGO",
+      hudClickFocus: (n) => `${n} risultat${n === 1 ? "o" : "i"} · Clicca per ingrandire`,
+      hudSelectedSub: (n, cap) => `${n} risultat${n === 1 ? "o" : "i"} · Capoluogo: ${cap}`,
+      backAllCh: "← Tutta la Svizzera",
+      allChTitle: "Tutta la Svizzera (26 cantoni)",
+      allChSub: "Clicca su 'Mappa', 'FFS' o su un cantone per ingrandire",
+      allChDateSub: (d) => `In programma in Svizzera il ${d}`,
+      cantonSub: (name) => `Eventi e musei nel Cantone ${name}`,
+      cantonDateSub: (d, name) => `Attivi il ${d} (${name})`,
+      results: "risultati",
+      museumAdmHeader: "🎟 Ingresso generale & Orari",
+      museumExHeader: "✨ Mostre ed eventi in corso",
+      popupEntry: "Ingresso",
+      btnMap: "📍 Mappa",
+      btnCal: "+ Cal",
+      btnOfficial: "Sito ufficiale ↗",
+      emptyTitle: "Nessun evento o museo aperto corrisponde ai filtri",
+      emptyBody: "Prova a cambiare data o clicca su Reimposta.",
+      footerMeta: "Helvetia Pulse · 26 cantoni svizzeri · Mappe swisstopo, orari FFS e Agente quotidiano",
+    },
+  };
+
+  const CATEGORY_STYLE = {
+    artistic: { icon: "🎨", pinClass: "pin-artistic" },
+    academic: { icon: "🎓", pinClass: "pin-academic" },
+    networking: { icon: "🤝", pinClass: "pin-networking" },
+    museum: { icon: "🏛️", pinClass: "pin-museum" },
   };
 
   const state = {
+    lang: "en",
     meta: {},
     cantons: [],
     cantonByCode: new Map(),
     items: [],
     selectedCanton: null,
     selectedCategory: "all",
-    selectedDate: null, // YYYY-MM-DD string or null for all upcoming
-    freeOnly: false,
+    selectedDate: null,
+    activePerks: new Set(), // "free", "museum-pass", "student", "free-evening"
     searchQuery: "",
 
     map: null,
@@ -61,7 +348,54 @@
 
   document.addEventListener("DOMContentLoaded", init);
 
+  function t() {
+    return I18N[state.lang] || I18N.en;
+  }
+
+  function cantonLabel(code) {
+    const entry = CANTON_NAMES[code];
+    if (entry && entry[state.lang]) return entry[state.lang];
+    return state.cantonByCode.get(code)?.name || code;
+  }
+
+  function buildSbbUrl(item) {
+    // Official SBB/CFF/FFS timetable compatibility deep-link pre-filling destination
+    const sbbLang = state.lang; // "en", "de", "fr", "it" all supported natively on sbb.ch!
+    const rawDest = item.city && item.city !== item.canton ? `${item.city}, ${item.venue}` : item.venue || item.city;
+    // Keep clean street/station or city destination without parenthetical notes
+    const cleaned = String(rawDest || "Bern").replace(/\([^)]*\)/g, "").trim();
+    return `https://www.sbb.ch/${sbbLang}/buying/pages/fahrplan/fahrplan.xhtml?nach=${encodeURIComponent(cleaned)}`;
+  }
+
+  function matchesPerk(item, perk) {
+    const textBlob = [
+      item.price || "",
+      ...(item.tags || []),
+      item.museum_details?.general_entrance || "",
+      ...(item.museum_details?.special_events?.map((e) => `${e.title} ${e.note || ""}`) || []),
+    ]
+      .join(" ")
+      .toLowerCase();
+
+    if (perk === "free") {
+      return Boolean(item.is_free) || /\bfree\b|gratis|gratuit/i.test(item.price || "");
+    }
+    if (perk === "museum-pass") {
+      return /museum pass|museumspass|raiffeisen/i.test(textBlob);
+    }
+    if (perk === "student") {
+      return /student|under 25|under 26|under-25|under-26|up to age 25|reduced|avs|ahv/i.test(textBlob);
+    }
+    if (perk === "free-evening") {
+      return /(wed|thu|fri|wednesday|thursday|friday|17:00|18:00)[^.]*free|free[^.]*(wednesday|thursday|evening|17:00)/i.test(
+        textBlob
+      );
+    }
+    return true;
+  }
+
   async function init() {
+    initLang();
     initTheme();
     bindUI();
 
@@ -82,8 +416,7 @@
         state.cantonByCode.set(c.code, c);
       }
 
-      renderAgentHeader();
-      renderDailyRibbon();
+      applyStaticTranslations();
       renderCantonQuickStrip();
       initLeafletMap(geojson);
       refreshAll();
@@ -95,6 +428,21 @@
           <p>${escapeHtml(String(err.message || err))}</p>
         </div>`;
     }
+  }
+
+  function initLang() {
+    const saved = localStorage.getItem("helvetia-lang");
+    if (saved && I18N[saved]) {
+      state.lang = saved;
+    }
+    syncLangButtons();
+  }
+
+  function syncLangButtons() {
+    document.documentElement.lang = state.lang;
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.lang === state.lang);
+    });
   }
 
   function initTheme() {
@@ -118,11 +466,63 @@
 
   function syncThemeButton() {
     const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    const tr = t();
     document.getElementById("theme-icon").textContent = isDark ? "☀" : "☾";
-    document.getElementById("theme-label").textContent = isDark ? "Light" : "Dark";
+    document.getElementById("theme-label").textContent = isDark ? tr.light : tr.dark;
+  }
+
+  function applyStaticTranslations() {
+    const tr = t();
+    document.getElementById("i18n-swiss-tag").textContent = tr.swissTag;
+    document.getElementById("i18n-made-by").textContent = tr.madeBy;
+    document.getElementById("i18n-brand-subtitle").textContent = tr.subtitle;
+    document.getElementById("i18n-agent-sub").textContent = tr.agentSub;
+    document.getElementById("i18n-daily-kicker").textContent = tr.dailyKicker;
+    document.getElementById("i18n-jump-date").textContent = tr.jumpDate;
+
+    document.getElementById("i18n-cat-all").textContent = tr.catAll;
+    document.getElementById("i18n-cat-artistic").textContent = tr.catArt;
+    document.getElementById("i18n-cat-academic").textContent = tr.catAca;
+    document.getElementById("i18n-cat-networking").textContent = tr.catNet;
+    document.getElementById("i18n-cat-museum").textContent = tr.catMus;
+
+    document.getElementById("i18n-perk-free").textContent = tr.perkFree;
+    document.getElementById("i18n-perk-pass").textContent = tr.perkPass;
+    document.getElementById("i18n-perk-student").textContent = tr.perkStudent;
+    document.getElementById("i18n-perk-evening").textContent = tr.perkEvening;
+
+    document.getElementById("search-input").placeholder = tr.searchPlaceholder;
+    document.getElementById("reset-filters-btn").textContent = tr.reset;
+    document.getElementById("clear-canton-btn").textContent = tr.backAllCh;
+
+    document.getElementById("i18n-leg-art").textContent = tr.legArt;
+    document.getElementById("i18n-leg-aca").textContent = tr.legAca;
+    document.getElementById("i18n-leg-net").textContent = tr.legNet;
+    document.getElementById("i18n-leg-mus").textContent = tr.legMus;
+    document.getElementById("i18n-results-label").textContent = tr.results;
+
+    document.getElementById("i18n-footer-made").textContent = tr.madeBy;
+    document.getElementById("i18n-footer-meta").textContent = tr.footerMeta;
+
+    syncThemeButton();
+    renderAgentHeader();
+    renderDailyRibbon();
   }
 
   function bindUI() {
+    document.getElementById("lang-switcher").addEventListener("click", (e) => {
+      const btn = e.target.closest(".lang-btn");
+      if (!btn) return;
+      const nextLang = btn.dataset.lang;
+      if (!I18N[nextLang] || nextLang === state.lang) return;
+      state.lang = nextLang;
+      localStorage.setItem("helvetia-lang", nextLang);
+      syncLangButtons();
+      applyStaticTranslations();
+      renderCantonQuickStrip();
+      refreshAll();
+    });
+
     document.getElementById("category-filters").addEventListener("click", (e) => {
       const btn = e.target.closest(".cat-tab");
       if (!btn) return;
@@ -131,9 +531,17 @@
       refreshAll();
     });
 
-    document.getElementById("free-only-btn").addEventListener("click", (e) => {
-      state.freeOnly = !state.freeOnly;
-      e.currentTarget.classList.toggle("active", state.freeOnly);
+    document.getElementById("perk-filters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".toggle-chip");
+      if (!btn) return;
+      const perk = btn.dataset.perk;
+      if (state.activePerks.has(perk)) {
+        state.activePerks.delete(perk);
+        btn.classList.remove("active");
+      } else {
+        state.activePerks.add(perk);
+        btn.classList.add("active");
+      }
       refreshAll();
     });
 
@@ -154,11 +562,11 @@
       state.selectedCanton = null;
       state.selectedCategory = "all";
       state.selectedDate = null;
-      state.freeOnly = false;
+      state.activePerks.clear();
       state.searchQuery = "";
       searchInput.value = "";
       dateInput.value = "";
-      document.getElementById("free-only-btn").classList.remove("active");
+      document.querySelectorAll(".toggle-chip").forEach((b) => b.classList.remove("active"));
       document.querySelectorAll(".cat-tab").forEach((b) => b.classList.toggle("active", b.dataset.category === "all"));
       if (state.map) state.map.flyTo(SWITZERLAND_CENTER, SWITZERLAND_ZOOM, { duration: 0.7 });
       renderDailyRibbon();
@@ -186,12 +594,13 @@
   }
 
   function renderAgentHeader() {
+    const tr = t();
     const raw = state.meta.last_updated;
-    let label = "Daily Sync Active";
+    let label = tr.updatedPrefix;
     if (raw) {
       const dt = new Date(raw);
       if (!Number.isNaN(dt.getTime())) {
-        label = `Updated ${dt.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}`;
+        label = `${tr.updatedPrefix} ${dt.toLocaleDateString(tr.locale, { day: "numeric", month: "short", year: "numeric" })}`;
       }
     }
     document.getElementById("last-updated-text").textContent = label;
@@ -214,7 +623,6 @@
     const end = item.end_date || start;
     if (isoDate < start || isoDate > end) return false;
 
-    // Respect museum weekly closing days (JS getDay(): 0=Sun, 1=Mon..6=Sat)
     if (item.category === "museum" && Array.isArray(item.closed_weekdays) && item.closed_weekdays.length) {
       const [yy, mm, dd] = isoDate.split("-").map(Number);
       const dow = new Date(yy, mm - 1, dd).getDay();
@@ -224,6 +632,7 @@
   }
 
   function renderDailyRibbon() {
+    const tr = t();
     const strip = document.getElementById("daily-strip");
     const today = new Date();
     today.setHours(0, 0, 0, 0);
@@ -232,9 +641,9 @@
     const totalAll = state.items.length;
     pills.push(`
       <button class="day-pill all-days-pill ${!state.selectedDate ? "active" : ""}" data-date="" type="button">
-        <span class="day-dow">OVERVIEW</span>
-        <span class="day-num">All Dates</span>
-        <span class="day-count">${totalAll} active</span>
+        <span class="day-dow">${escapeHtml(tr.overview)}</span>
+        <span class="day-num">${escapeHtml(tr.allDates)}</span>
+        <span class="day-count">${totalAll} ${escapeHtml(tr.activeSuffix)}</span>
       </button>
     `);
 
@@ -242,15 +651,15 @@
       const dt = new Date(today.getTime() + i * 86400000);
       const iso = toIsoDate(dt);
       const dowLabel =
-        i === 0 ? "TODAY" : i === 1 ? "TOMORROW" : dt.toLocaleDateString("en-GB", { weekday: "short" });
-      const dateLabel = dt.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+        i === 0 ? tr.today : i === 1 ? tr.tomorrow : dt.toLocaleDateString(tr.locale, { weekday: "short" });
+      const dateLabel = dt.toLocaleDateString(tr.locale, { day: "numeric", month: "short" });
       const activeCount = state.items.filter((it) => isActiveOnDate(it, iso)).length;
 
       pills.push(`
         <button class="day-pill ${state.selectedDate === iso ? "active" : ""}" data-date="${iso}" type="button">
           <span class="day-dow">${escapeHtml(dowLabel)}</span>
           <span class="day-num">${escapeHtml(dateLabel)}</span>
-          <span class="day-count">${activeCount} on</span>
+          <span class="day-count">${activeCount} ${escapeHtml(tr.onSuffix)}</span>
         </button>
       `);
     }
@@ -270,15 +679,15 @@
     const caption = document.getElementById("active-date-caption");
     if (state.selectedDate) {
       const [yy, mm, dd] = state.selectedDate.split("-").map(Number);
-      const nice = new Date(yy, mm - 1, dd).toLocaleDateString("en-GB", {
+      const nice = new Date(yy, mm - 1, dd).toLocaleDateString(tr.locale, {
         weekday: "long",
         day: "numeric",
         month: "long",
         year: "numeric",
       });
-      caption.textContent = `Showing events & open museums on ${nice}`;
+      caption.textContent = tr.dailyOnDate(nice);
     } else {
-      caption.textContent = "Showing all upcoming & ongoing listings — pick any day to see what's on";
+      caption.textContent = tr.dailyAllCaption;
     }
   }
 
@@ -288,15 +697,15 @@
     strip.innerHTML = sorted
       .map(
         (c) =>
-          `<button class="canton-chip" data-canton="${c.code}" type="button" title="${escapeHtml(c.name)}">${c.code}</button>`
+          `<button class="canton-chip ${state.selectedCanton === c.code ? "active" : ""}" data-canton="${c.code}" type="button" title="${escapeHtml(cantonLabel(c.code))}">${c.code}</button>`
       )
       .join("");
 
-    strip.addEventListener("click", (e) => {
+    strip.onclick = (e) => {
       const chip = e.target.closest(".canton-chip");
       if (!chip) return;
       selectCanton(state.selectedCanton === chip.dataset.canton ? null : chip.dataset.canton);
-    });
+    };
   }
 
   function initLeafletMap(geojson) {
@@ -417,43 +826,49 @@
   }
 
   function updateHudHover(code) {
+    const tr = t();
     const c = state.cantonByCode.get(code);
     if (!c) return;
     const count = state.items.filter((it) => it.canton === code && matchesFilters(it, false, true)).length;
-    document.getElementById("hud-eyebrow").textContent = `CANTON ${c.code} · CAPITAL: ${c.capital.toUpperCase()}`;
-    document.getElementById("hud-title").textContent = c.name;
-    document.getElementById("hud-sub").textContent = `${count} matching listing${count === 1 ? "" : "s"} · Click to focus`;
+    document.getElementById("hud-eyebrow").textContent = `${tr.hudCantonPrefix} ${c.code} · ${tr.hudCapital}: ${c.capital.toUpperCase()}`;
+    document.getElementById("hud-title").textContent = cantonLabel(code);
+    document.getElementById("hud-sub").textContent = tr.hudClickFocus(count);
   }
 
   function updateHudDefault() {
+    const tr = t();
     if (state.selectedCanton) {
       const c = state.cantonByCode.get(state.selectedCanton);
       const count = state.items.filter((it) => matchesFilters(it, false, false)).length;
-      document.getElementById("hud-eyebrow").textContent =
-        `CANTON ${c.code} · ${c.languages.join(" / ").toUpperCase()}`;
-      document.getElementById("hud-title").textContent = `Canton of ${c.name}`;
-      document.getElementById("hud-sub").textContent = `${count} curated listing${count === 1 ? "" : "s"} · Capital: ${c.capital}`;
+      document.getElementById("hud-eyebrow").textContent = `${tr.hudCantonPrefix} ${c.code} · ${c.languages.join(" / ").toUpperCase()}`;
+      document.getElementById("hud-title").textContent = cantonLabel(c.code);
+      document.getElementById("hud-sub").textContent = tr.hudSelectedSub(count, c.capital);
     } else {
-      document.getElementById("hud-eyebrow").textContent = "SWITZERLAND · 26 CANTONS";
-      document.getElementById("hud-title").textContent = "Interactive Canton & Venue Map";
-      document.getElementById("hud-sub").textContent = "Hover or click any canton boundary or venue pin";
+      document.getElementById("hud-eyebrow").textContent = tr.hudCountry;
+      document.getElementById("hud-title").textContent = tr.hudTitle;
+      document.getElementById("hud-sub").textContent = tr.hudSub;
     }
   }
 
   function matchesFilters(item, ignoreCategory = false, ignoreCanton = false) {
     if (!ignoreCanton && state.selectedCanton && item.canton !== state.selectedCanton) return false;
     if (!ignoreCategory && state.selectedCategory !== "all" && item.category !== state.selectedCategory) return false;
-    if (state.freeOnly && !item.is_free) return false;
     if (state.selectedDate && !isActiveOnDate(item, state.selectedDate)) return false;
+
+    for (const perk of state.activePerks) {
+      if (!matchesPerk(item, perk)) return false;
+    }
 
     if (state.searchQuery) {
       const c = state.cantonByCode.get(item.canton);
+      const allCantonTranslations = Object.values(CANTON_NAMES[item.canton] || {}).join(" ");
       const blob = [
         item.title,
         item.venue,
         item.city,
         item.canton,
         c ? c.name : "",
+        allCantonTranslations,
         item.summary,
         item.price,
         ...(item.tags || []),
@@ -467,8 +882,17 @@
     return true;
   }
 
+  function categoryBadgeLabel(cat) {
+    const tr = t();
+    if (cat === "artistic") return tr.badgeArt;
+    if (cat === "academic") return tr.badgeAca;
+    if (cat === "networking") return tr.badgeNet;
+    if (cat === "museum") return tr.badgeMus;
+    return cat;
+  }
+
   function refreshAll() {
-    // Category tab counts
+    const tr = t();
     const baseItems = state.items.filter((it) => matchesFilters(it, true, false));
     const counts = { all: baseItems.length, artistic: 0, academic: 0, networking: 0, museum: 0 };
     for (const it of baseItems) {
@@ -480,7 +904,6 @@
     document.getElementById("count-networking").textContent = counts.networking;
     document.getElementById("count-museum").textContent = counts.museum;
 
-    // Active filtered items
     const filtered = state.items.filter((it) => matchesFilters(it, false, false));
 
     document.getElementById("stat-total").textContent = filtered.length;
@@ -489,7 +912,6 @@
     document.getElementById("stat-networking").textContent = filtered.filter((i) => i.category === "networking").length;
     document.getElementById("stat-museum").textContent = filtered.filter((i) => i.category === "museum").length;
 
-    // Sync chips & reset visibility
     document.querySelectorAll(".canton-chip").forEach((chip) => {
       chip.classList.toggle("active", chip.dataset.canton === state.selectedCanton);
     });
@@ -499,21 +921,21 @@
       state.selectedCanton ||
       state.selectedCategory !== "all" ||
       state.selectedDate ||
-      state.freeOnly ||
+      state.activePerks.size > 0 ||
       state.searchQuery;
     document.getElementById("reset-filters-btn").classList.toggle("hidden", !anyFilter);
 
     if (state.selectedCanton) {
-      const c = state.cantonByCode.get(state.selectedCanton);
-      document.getElementById("feed-title").textContent = `${c.name} (${c.code})`;
+      const cName = cantonLabel(state.selectedCanton);
+      document.getElementById("feed-title").textContent = `${cName} (${state.selectedCanton})`;
       document.getElementById("feed-subtitle").textContent = state.selectedDate
-        ? `Listings active on ${state.selectedDate} in ${c.name}`
-        : `Curated events & museums in Canton ${c.name}`;
+        ? tr.cantonDateSub(state.selectedDate, cName)
+        : tr.cantonSub(cName);
     } else {
-      document.getElementById("feed-title").textContent = "All Switzerland (26 Cantons)";
+      document.getElementById("feed-title").textContent = tr.allChTitle;
       document.getElementById("feed-subtitle").textContent = state.selectedDate
-        ? `What's happening across Switzerland on ${state.selectedDate}`
-        : "Click any venue's 'Map' button or canton boundary to zoom in";
+        ? tr.allChDateSub(state.selectedDate)
+        : tr.allChSub;
     }
 
     updateHudDefault();
@@ -524,10 +946,10 @@
 
   function renderMapMarkers(items) {
     if (!state.markersLayer) return;
+    const tr = t();
     state.markersLayer.clearLayers();
     state.markerById.clear();
 
-    // Prevent identical coordinates from stacking invisibly
     const seenCoordCount = new Map();
 
     for (const item of items) {
@@ -541,10 +963,10 @@
       const lat = item.lat + Math.sin(angle) * offsetRadius;
       const lng = item.lng + Math.cos(angle) * offsetRadius;
 
-      const meta = CATEGORY_META[item.category] || CATEGORY_META.artistic;
+      const styleMeta = CATEGORY_STYLE[item.category] || CATEGORY_STYLE.artistic;
       const icon = L.divIcon({
         className: "pulse-marker-wrap",
-        html: `<div class="pulse-pin ${meta.pinClass}"><span>${meta.icon}</span></div>`,
+        html: `<div class="pulse-pin ${styleMeta.pinClass}"><span>${styleMeta.icon}</span></div>`,
         iconSize: [28, 28],
         iconAnchor: [14, 28],
         popupAnchor: [0, -26],
@@ -552,41 +974,49 @@
 
       const admissionLine =
         item.category === "museum" && item.museum_details
-          ? `<p><strong>🎟 Entrance:</strong> ${escapeHtml(item.museum_details.general_entrance)}</p>`
-          : `<p><strong>🎟 Entry:</strong> ${escapeHtml(item.price)}</p>`;
+          ? `<p><strong>🎟 ${escapeHtml(tr.popupEntry)}:</strong> ${escapeHtml(item.museum_details.general_entrance)}</p>`
+          : `<p><strong>🎟 ${escapeHtml(tr.popupEntry)}:</strong> ${escapeHtml(item.price)}</p>`;
 
+      const sbbUrl = buildSbbUrl(item);
       const popupHtml = `
         <div class="map-popup">
-          <span class="cat-badge ${escapeHtml(item.category)}">${escapeHtml(meta.label)}</span>
+          <span class="cat-badge ${escapeHtml(item.category)}">${escapeHtml(categoryBadgeLabel(item.category))}</span>
           <h4>${escapeHtml(item.title)}</h4>
           <p>📍 ${escapeHtml(item.venue)} (${escapeHtml(item.canton)})</p>
           <p>🕒 ${escapeHtml(item.date_label)}</p>
           ${admissionLine}
-          <a class="popup-cta" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">Official Page ↗</a>
+          <div class="popup-btns">
+            <a class="popup-sbb" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer">🚆 ${escapeHtml(tr.railBrand)}</a>
+            <a class="popup-cta" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tr.btnOfficial)}</a>
+          </div>
         </div>
       `;
 
-      const marker = L.marker([lat, lng], { icon }).bindPopup(popupHtml, { maxWidth: 300 });
+      const marker = L.marker([lat, lng], { icon }).bindPopup(popupHtml, { maxWidth: 310 });
       marker.addTo(state.markersLayer);
       state.markerById.set(item.id, marker);
     }
   }
 
   function renderFeedCards(items) {
+    const tr = t();
     const feed = document.getElementById("events-list");
     if (!items.length) {
       feed.innerHTML = `
         <div class="empty-box">
-          <h3>No events or open museums match this filter</h3>
-          <p>Try picking another date on the Daily Schedule bar or clicking <strong>Reset all</strong>.</p>
+          <h3>${escapeHtml(tr.emptyTitle)}</h3>
+          <p>${escapeHtml(tr.emptyBody)}</p>
         </div>`;
       return;
     }
 
     const sorted = [...items].sort((a, b) => {
-      // Dated events first when browsing daily, followed by museums
       if (a.category !== "museum" && b.category === "museum") return -1;
       if (a.category === "museum" && b.category !== "museum") return 1;
+      // Keep flagship hand-curated museums above generic Wikidata entries
+      const aWiki = (a.tags || []).includes("wikidata.org") ? 1 : 0;
+      const bWiki = (b.tags || []).includes("wikidata.org") ? 1 : 0;
+      if (aWiki !== bWiki) return aWiki - bWiki;
       return (a.start_date || "").localeCompare(b.start_date || "");
     });
 
@@ -617,20 +1047,21 @@
   }
 
   function renderCardHtml(item) {
-    const meta = CATEGORY_META[item.category] || { label: item.category };
+    const tr = t();
+    const sbbUrl = buildSbbUrl(item);
     const museumHtml =
       item.category === "museum" && item.museum_details
         ? `
       <div class="museum-panel">
         <div class="museum-admission">
-          <strong>🎟 General Entrance &amp; Admission</strong>
+          <strong>${escapeHtml(tr.museumAdmHeader)}</strong>
           <p>${escapeHtml(item.museum_details.general_entrance)}</p>
           <p class="museum-hours">🕒 ${escapeHtml(item.museum_details.opening_hours)}</p>
         </div>
         ${
           item.museum_details.special_events?.length
             ? `<div class="museum-exhibitions">
-                <strong>✨ Active Exhibitions &amp; Museum Events</strong>
+                <strong>${escapeHtml(tr.museumExHeader)}</strong>
                 ${item.museum_details.special_events
                   .map(
                     (ev) => `
@@ -653,7 +1084,7 @@
       <article class="event-card cat-${escapeHtml(item.category)}">
         <div class="card-top">
           <div class="pill-group">
-            <span class="cat-badge ${escapeHtml(item.category)}">${escapeHtml(meta.label)}</span>
+            <span class="cat-badge ${escapeHtml(item.category)}">${escapeHtml(categoryBadgeLabel(item.category))}</span>
             <button class="canton-loc-btn" data-canton="${escapeHtml(item.canton)}" type="button">
               ${escapeHtml(item.canton)} · ${escapeHtml(item.city)}
             </button>
@@ -670,12 +1101,13 @@
         <div class="card-bottom">
           <div class="tags-wrap">
             <span class="price-badge">${escapeHtml(item.price)}</span>
-            ${(item.tags || []).map((t) => `<span class="tag-chip">${escapeHtml(t)}</span>`).join("")}
+            ${(item.tags || []).map((tag) => `<span class="tag-chip">${escapeHtml(tag)}</span>`).join("")}
           </div>
           <div class="card-btns">
-            <button class="map-fly-btn" data-id="${escapeHtml(item.id)}" type="button" title="Zoom to venue on map">📍 Map</button>
-            <button class="cal-btn" data-id="${escapeHtml(item.id)}" type="button" title="Add to calendar (.ics)">+ Cal</button>
-            <a class="ext-btn" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">Official ↗</a>
+            <a class="sbb-btn" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer" title="Open SBB/CFF/FFS timetable to ${escapeHtml(item.city)}">🚆 ${escapeHtml(tr.railBrand)}</a>
+            <button class="map-fly-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnMap)}</button>
+            <button class="cal-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnCal)}</button>
+            <a class="ext-btn" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tr.btnOfficial)}</a>
           </div>
         </div>
       </article>
