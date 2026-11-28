@@ -12,9 +12,12 @@ Helvetia Pulse combines an official **`swisstopo` WMTS + Leaflet 1.9.4 geographi
 
 ---
 
-## ✨ Key Features (v2.1)
+## ✨ Key Features (v3.0)
 
-- **🗺️ Personal Swiss Trip Builder & Vector PDF Itinerary:** Save favorite events & museums (`☆ Save`), pick your **starting Swiss station/city** (or live GPS), auto-optimize your geographic route across cantons, preview the connected route line on the map, and **download a vector Swiss PDF dossier** (`helvetia-pulse-itinerary.pdf`) with a 26-canton route map and clickable leg-by-leg `SBB / CFF / FFS` links.
+- **🗺️ Personal Swiss Trip Builder & QR Vector PDF Itinerary:** Save favorite events & museums (`☆ Save`), pick your **starting Swiss station/city** (or live GPS), auto-optimize your geographic route across cantons, and **download a vector Swiss PDF dossier** (`helvetia-pulse-itinerary.pdf`) complete with a 26-canton route map, clickable leg-by-leg `SBB / CFF / FFS` links, and a **scannable vector QR code** to reopen your live route on mobile.
+- **📊 "Swiss Cultural Pulse" Insights Dashboard:** Live visual breakdown of all 26 cantons, the 5 pillars, free/open-access share, Museum Pass coverage, and a 14-day Swiss activity curve.
+- **☀️ Live Swiss Canton Weather + `☔ Indoor Picks` + `🎲 Surprise Me`:** Real-time zero-key Open-Meteo / MeteoSwiss weather badge in the map HUD, a 1-click rainy-day indoor venue filter, and an Alpine serendipity button.
+- **📬 Community `+ Submit Event` Commons:** Artists, filmmakers, curators, and researchers can preview new listings directly on their map or submit them to the public GitHub queue.
 - **🏔️ Official `swisstopo` Cartography:** Switch seamlessly between `swisstopo` Light, `swisstopo` Color, and Dark Atlas tiles with interactive 26-canton WGS84 boundaries and geolocated pins.
 - **🌐 4-Language Swiss Interface (`EN · DE · FR · IT`):** Full interface and canton localization across English, Deutsch, Français, and Italiano.
 - **🚆 SBB / CFF / FFS One-Click Train Routing:** Every card and map popup links directly to the SBB timetable (`sbb.ch/{lang}/...`) pre-filled with the venue and city in your active language.

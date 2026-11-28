@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-28T19:10:37+01:00",
+    "last_updated": "2026-11-28T19:18:49+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + UNIGE/UZH/StartupTicker Live + Gemini Grounding",
     "schedule": "Daily at 06:15 CET",
@@ -786,42 +786,6 @@
       }
     },
     {
-      "id": "be-kunsthalle-bern-cdba5b",
-      "canton": "BE",
-      "city": "Bern",
-      "lat": 46.9443,
-      "lng": 7.4494,
-      "category": "museum",
-      "title": "Kunsthalle Bern",
-      "venue": "Kunsthalle Bern, Bern",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Museum in the city of Bern, Switzerland in Bern (BE).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.kunsthalle-bern.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "be-open-air-museum-ballenberg-2feb78",
       "canton": "BE",
       "city": "Hofstetten bei Brienz",
@@ -845,6 +809,42 @@
         "wikidata.org"
       ],
       "url": "https://www.ballenberg.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-kunsthalle-bern-cdba5b",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9443,
+      "lng": 7.4494,
+      "category": "museum",
+      "title": "Kunsthalle Bern",
+      "venue": "Kunsthalle Bern, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in the city of Bern, Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kunsthalle-bern.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -5356,42 +5356,6 @@
       }
     },
     {
-      "id": "zh-kunstmuseum-winterthur-86c955",
-      "canton": "ZH",
-      "city": "Winterthur",
-      "lat": 47.5014,
-      "lng": 8.7303,
-      "category": "museum",
-      "title": "Kunstmuseum Winterthur",
-      "venue": "Kunstmuseum Winterthur, Winterthur",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Art museum in Winterthur, Switzerland in Winterthur (ZH).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.kmw.ch/",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "zh-wasserkirche-edff23",
       "canton": "ZH",
       "city": "Zurich",
@@ -5451,6 +5415,42 @@
         "wikidata.org"
       ],
       "url": "http://www.fifamuseum.com/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-kunstmuseum-winterthur-86c955",
+      "canton": "ZH",
+      "city": "Winterthur",
+      "lat": 47.5014,
+      "lng": 8.7303,
+      "category": "museum",
+      "title": "Kunstmuseum Winterthur",
+      "venue": "Kunstmuseum Winterthur, Winterthur",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art museum in Winterthur, Switzerland in Winterthur (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kmw.ch/",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -5536,6 +5536,42 @@
       }
     },
     {
+      "id": "zh-haus-konstruktiv-465f86",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3724,
+      "lng": 8.5322,
+      "category": "museum",
+      "title": "Haus Konstruktiv",
+      "venue": "Haus Konstruktiv, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art museum in the city of Zurich, Switzerland in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.hauskonstruktiv.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "zh-botanical-garden-of-the-university-of-z-ca816d",
       "canton": "ZH",
       "city": "Zurich",
@@ -5595,42 +5631,6 @@
         "wikidata.org"
       ],
       "url": "http://www.kunsthallezurich.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
-      "id": "zh-haus-konstruktiv-465f86",
-      "canton": "ZH",
-      "city": "Zurich",
-      "lat": 47.3724,
-      "lng": 8.5322,
-      "category": "museum",
-      "title": "Haus Konstruktiv",
-      "venue": "Haus Konstruktiv, Zurich",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Art museum in the city of Zurich, Switzerland in Zurich (ZH).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.hauskonstruktiv.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",

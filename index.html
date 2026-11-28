@@ -20,6 +20,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" crossorigin="anonymous" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -43,6 +44,18 @@
     </div>
 
     <div class="topbar-right">
+      <!-- Live Swiss Cultural Pulse Insights Trigger -->
+      <button id="open-insights-modal" class="nav-action-pill" type="button" title="Explore live charts across all 26 cantons &amp; 5 pillars">
+        <span>📊</span>
+        <span id="i18n-insights-btn">Pulse Insights</span>
+      </button>
+
+      <!-- Community Event / Screening Submission Trigger -->
+      <button id="open-submit-modal" class="nav-action-pill" type="button" title="Submit an exhibition, film screening, lecture or meetup">
+        <span>＋</span>
+        <span id="i18n-submit-btn">Submit Event</span>
+      </button>
+
       <!-- Personal Cultural Trip & PDF Builder Trigger -->
       <button id="open-trip-modal" class="trip-pill-btn" type="button" title="Build your Swiss itinerary, pick departure city &amp; download PDF">
         <span class="trip-pill-icon">★</span>
@@ -134,7 +147,13 @@
         <button class="toggle-chip" data-perk="museum-pass" type="button" id="i18n-perk-pass" title="Swiss Museum Pass / Raiffeisen MemberPlus accepted">🎫 Museum Pass</button>
         <button class="toggle-chip" data-perk="student" type="button" id="i18n-perk-student" title="Student / Under-26 reduced or free admission">🎓 Student / U26</button>
         <button class="toggle-chip" data-perk="free-evening" type="button" id="i18n-perk-evening" title="Free Wednesday/Thursday/Friday evening museum admission">🌙 Free Evening</button>
+        <button class="toggle-chip" data-perk="indoor" type="button" id="i18n-perk-indoor" title="Cozy indoor museums, cinemas, auditoriums &amp; galleries for rainy or cold days">☔ Indoor Picks</button>
       </div>
+
+      <button id="surprise-me-btn" class="surprise-btn" type="button" title="Fly across Switzerland to a random curated exhibition, film screening, talk or museum">
+        <span>🎲</span>
+        <span id="i18n-surprise-btn">Surprise Me</span>
+      </button>
 
       <div class="search-wrap">
         <svg class="search-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -155,7 +174,10 @@
         <!-- Floating Top-Left Canton HUD -->
         <div class="map-hud-top">
           <div class="hud-glass" id="canton-hud">
-            <span class="hud-eyebrow" id="hud-eyebrow">SWITZERLAND · 26 CANTONS</span>
+            <div class="hud-top-row">
+              <span class="hud-eyebrow" id="hud-eyebrow">SWITZERLAND · 26 CANTONS</span>
+              <span class="hud-weather-pill" id="hud-weather-pill" title="Live Swiss weather via Open-Meteo / MeteoSwiss">☀️ --°C</span>
+            </div>
             <h2 id="hud-title">Interactive Canton &amp; Venue Map</h2>
             <p id="hud-sub">Click any canton boundary or venue pin to inspect</p>
           </div>
@@ -320,6 +342,140 @@
           </div>
           <button id="download-trip-pdf-btn" class="trip-pdf-cta" type="button">⬇ Download PDF Itinerary</button>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- "Swiss Cultural Pulse" Visual Insights Dashboard Modal -->
+  <div id="insights-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="insights-modal-heading">
+    <div class="modal-dialog insights-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="hud-eyebrow" id="i18n-insights-eyebrow">LIVE SWISS CULTURAL &amp; SCIENTIFIC ANALYTICS</span>
+          <h3 id="insights-modal-heading">Swiss Cultural Pulse — Live Atlas Insights</h3>
+        </div>
+        <button id="close-insights-modal" class="close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-content insights-body">
+        <div class="insights-kpi-grid">
+          <div class="ins-kpi-card">
+            <strong id="ins-kpi-total">0</strong>
+            <span id="i18n-ins-total">Active Listings</span>
+          </div>
+          <div class="ins-kpi-card">
+            <strong id="ins-kpi-cantons">26 / 26</strong>
+            <span id="i18n-ins-cantons">Cantons Covered</span>
+          </div>
+          <div class="ins-kpi-card">
+            <strong id="ins-kpi-free">0%</strong>
+            <span id="i18n-ins-free">Free / Open Entry</span>
+          </div>
+          <div class="ins-kpi-card">
+            <strong id="ins-kpi-pass">0</strong>
+            <span id="i18n-ins-pass">Museum Pass Venues</span>
+          </div>
+        </div>
+
+        <div class="insights-charts-grid">
+          <div class="ins-panel">
+            <h4 id="i18n-ins-pillars-title">5-Pillar Cultural &amp; Research Mix</h4>
+            <div id="insights-pillars-chart" class="ins-bars"></div>
+          </div>
+          <div class="ins-panel">
+            <h4 id="i18n-ins-topcantons-title">Top Cantons (Click to Zoom)</h4>
+            <div id="insights-cantons-chart" class="ins-bars"></div>
+          </div>
+        </div>
+
+        <div class="ins-panel">
+          <h4 id="i18n-ins-curve-title">14-Day Swiss Activity Curve (Open Museums, Screenings &amp; Events)</h4>
+          <div id="insights-curve-wrap" class="insights-curve-wrap"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Community "+ Submit Event / Screening" Modal -->
+  <div id="submit-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="submit-modal-heading">
+    <div class="modal-dialog trip-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="hud-eyebrow" id="i18n-submit-eyebrow">OPEN SWISS ART, CINEMA &amp; RESEARCH COMMONS</span>
+          <h3 id="submit-modal-heading">Submit an Event, Film Screening or Exhibition</h3>
+        </div>
+        <button id="close-submit-modal" class="close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-content trip-modal-body">
+        <p class="modal-intro" id="i18n-submit-intro">
+          Organizing an exhibition, free film screening, university colloquium, or community meetup in Switzerland? Preview it live on your map right now or submit it to the public Helvetia Pulse queue.
+        </p>
+
+        <form id="community-submit-form" class="submit-form-grid">
+          <div class="trip-field span-2">
+            <label for="sub-title">Event, Screening or Exhibition Title *</label>
+            <input id="sub-title" type="text" required maxlength="110" placeholder="e.g. Open-Air Documentary Night / Contemporary Print Vernissage" />
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-category">Pillar Category *</label>
+            <select id="sub-category">
+              <option value="artistic">🎨 Artistic Event</option>
+              <option value="film">🎬 Film &amp; Festivals</option>
+              <option value="academic">🎓 Academic Event</option>
+              <option value="networking">🤝 Networking</option>
+              <option value="museum">🏛️ Museum &amp; Exhibition</option>
+            </select>
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-canton">Swiss Canton *</label>
+            <select id="sub-canton"></select>
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-city">City / Municipality *</label>
+            <input id="sub-city" type="text" required maxlength="50" placeholder="e.g. Lugano, Zürich, Genève, Basel" />
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-venue">Venue &amp; Address *</label>
+            <input id="sub-venue" type="text" required maxlength="95" placeholder="e.g. Studio Foce, Via Foce 1" />
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-start">Start Date *</label>
+            <input id="sub-start" type="date" required />
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-end">End Date *</label>
+            <input id="sub-end" type="date" required />
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-price">Admission / CHF / Pass Info *</label>
+            <input id="sub-price" type="text" required maxlength="60" placeholder="e.g. Free Entry / CHF 15 (Student Discount)" />
+          </div>
+
+          <div class="trip-field">
+            <label for="sub-url">Official Event URL (https://) *</label>
+            <input id="sub-url" type="url" required placeholder="https://..." />
+          </div>
+
+          <div class="trip-field span-2">
+            <label for="sub-summary">Short Summary (1–2 sentences) *</label>
+            <textarea id="sub-summary" rows="2" required maxlength="240" placeholder="Brief factual description of the exhibition, screening, talk, or meetup…"></textarea>
+          </div>
+
+          <div id="submit-status-msg" class="submit-status-msg span-2 hidden"></div>
+
+          <div class="trip-modal-footer span-2">
+            <button id="submit-preview-btn" class="trip-secondary-btn" type="button">✨ Pin &amp; Preview on My Map</button>
+            <button id="submit-github-btn" class="trip-pdf-cta" type="submit">🚀 Submit to Public Atlas Queue ↗</button>
+          </div>
+        </form>
       </div>
     </div>
   </div>

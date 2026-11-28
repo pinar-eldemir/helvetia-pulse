@@ -140,6 +140,25 @@
       perkPass: "🎫 Museum Pass",
       perkStudent: "🎓 Student / U26",
       perkEvening: "🌙 Free Evening",
+      perkIndoor: "☔ Indoor Picks",
+      surpriseBtn: "Surprise Me",
+      insightsBtn: "Pulse Insights",
+      submitBtn: "Submit Event",
+      insEyebrow: "LIVE SWISS CULTURAL & SCIENTIFIC ANALYTICS",
+      insHeading: "Swiss Cultural Pulse — Live Atlas Insights",
+      insTotal: "Active Listings",
+      insCantons: "Cantons Covered",
+      insFree: "Free / Open Entry",
+      insPass: "Museum Pass Venues",
+      insPillarsTitle: "5-Pillar Cultural & Research Mix",
+      insTopCantonsTitle: "Top Cantons (Click to Zoom)",
+      insCurveTitle: "14-Day Swiss Activity Curve",
+      submitEyebrow: "OPEN SWISS ART, CINEMA & RESEARCH COMMONS",
+      submitHeading: "Submit an Event, Film Screening or Exhibition",
+      submitIntro: "Organizing an exhibition, free film screening, university colloquium, or community meetup in Switzerland? Preview it live on your map right now or submit it to the public Helvetia Pulse queue.",
+      submitPreviewBtn: "✨ Pin & Preview on My Map",
+      submitGithubBtn: "🚀 Submit to Public Atlas Queue ↗",
+      submitPinnedMsg: "✓ Pinned onto your live map! Flying to venue…",
       searchPlaceholder: "Search canton, city, ETH, USI, museum, CHF…",
       reset: "Reset",
       hudCountry: "SWITZERLAND · 26 CANTONS",
@@ -228,6 +247,25 @@
       perkPass: "🎫 Museumspass",
       perkStudent: "🎓 Studierende / U26",
       perkEvening: "🌙 Gratis-Abend",
+      perkIndoor: "☔ Indoor-Tipps",
+      surpriseBtn: "Überrasch mich",
+      insightsBtn: "Pulse-Statistik",
+      submitBtn: "Event melden",
+      insEyebrow: "SCHWEIZER KULTUR- & WISSENSCHAFTS-ANALYTIK",
+      insHeading: "Swiss Cultural Pulse — Live-Einblicke",
+      insTotal: "Aktive Einträge",
+      insCantons: "Kantone aktiv",
+      insFree: "Gratis / Offen",
+      insPass: "Museumspass-Häuser",
+      insPillarsTitle: "Verteilung nach 5 Bereichen",
+      insTopCantonsTitle: "Top-Kantone (Klicken zum Zoomen)",
+      insCurveTitle: "14-Tage-Aktivitätskurve",
+      submitEyebrow: "OFFENE SCHWEIZER KULTUR- & FORSCHUNGSPLATTFORM",
+      submitHeading: "Event, Filmvorführung oder Ausstellung melden",
+      submitIntro: "Organisierst du eine Ausstellung, Gratis-Filmvorführung, Vorlesung oder ein Meetup in der Schweiz? Teste den Pin direkt auf deiner Karte oder reiche ihn öffentlich ein.",
+      submitPreviewBtn: "✨ Auf meiner Karte testen",
+      submitGithubBtn: "🚀 Öffentlich einreichen ↗",
+      submitPinnedMsg: "✓ Auf deiner Karte angepinnt!",
       searchPlaceholder: "Kanton, Stadt, ETH, USI, Museum, CHF suchen…",
       reset: "Zurücksetzen",
       hudCountry: "SCHWEIZ · 26 KANTONE",
@@ -314,6 +352,25 @@
       perkPass: "🎫 Passeport Musées",
       perkStudent: "🎓 Étudiants / -26",
       perkEvening: "🌙 Nocturne gratuite",
+      perkIndoor: "☔ En intérieur",
+      surpriseBtn: "Surprenez-moi",
+      insightsBtn: "Statistiques",
+      submitBtn: "Proposer",
+      insEyebrow: "ANALYTIQUE CULTURELLE & SCIENTIFIQUE SUISSE",
+      insHeading: "Swiss Cultural Pulse — Aperçu en direct",
+      insTotal: "Entrées actives",
+      insCantons: "Cantons couverts",
+      insFree: "Entrée libre",
+      insPass: "Passeport Musées",
+      insPillarsTitle: "Répartition par 5 piliers",
+      insTopCantonsTitle: "Principaux cantons (Cliquer pour zoomer)",
+      insCurveTitle: "Courbe d'activité sur 14 jours",
+      submitEyebrow: "COMMUNS SUISSES : ARTS, CINÉMA & RECHERCHE",
+      submitHeading: "Proposer un événement, une projection ou une expo",
+      submitIntro: "Vous organisez une exposition, une projection gratuite, un colloque ou une rencontre en Suisse ? Prévisualisez-le sur la carte ou soumettez-le à l'atlas public.",
+      submitPreviewBtn: "✨ Prévisualiser sur ma carte",
+      submitGithubBtn: "🚀 Soumettre à l'atlas public ↗",
+      submitPinnedMsg: "✓ Ajouté sur votre carte !",
       searchPlaceholder: "Rechercher canton, ville, EPFL, UNIGE, musée…",
       reset: "Réinitialiser",
       hudCountry: "SUISSE · 26 CANTONS",
@@ -400,6 +457,25 @@
       perkPass: "🎫 Pass Musei",
       perkStudent: "🎓 Studenti / U26",
       perkEvening: "🌙 Sera gratuita",
+      perkIndoor: "☔ Al coperto",
+      surpriseBtn: "Sorprendimi",
+      insightsBtn: "Statistiche",
+      submitBtn: "Proponi",
+      insEyebrow: "ANALISI CULTURALE E SCIENTIFICA SVIZZERA",
+      insHeading: "Swiss Cultural Pulse — Statistiche Live",
+      insTotal: "Eventi e musei attivi",
+      insCantons: "Cantoni coperti",
+      insFree: "Ingresso libero",
+      insPass: "Sedi Pass Musei",
+      insPillarsTitle: "Distribuzione nei 5 pilastri",
+      insTopCantonsTitle: "Cantoni principali (Clicca per ingrandire)",
+      insCurveTitle: "Curva di attività (14 giorni)",
+      submitEyebrow: "RETE APERTA SVIZZERA: ARTE, CINEMA E RICERCA",
+      submitHeading: "Proponi un evento, rassegna film o mostra",
+      submitIntro: "Organizzi una mostra, proiezione gratuita, conferenza universitaria o incontro in Svizzera? Visualizzalo subito sulla tua mappa o invialo all'atlante pubblico.",
+      submitPreviewBtn: "✨ Anteprima sulla mia mappa",
+      submitGithubBtn: "🚀 Invia all'atlante pubblico ↗",
+      submitPinnedMsg: "✓ Aggiunto sulla tua mappa!",
       searchPlaceholder: "Cerca cantone, città, USI, MASI, museo, CHF…",
       reset: "Reimposta",
       hudCountry: "SVIZZERA · 26 CANTONI",
@@ -475,6 +551,8 @@
     originKey: "lugano",
     customGpsOrigin: null,
     tripTitle: "",
+    weatherCache: new Map(),
+    lastSurpriseId: null,
 
     map: null,
     activeTileKey: "swisstopo-light",
@@ -552,6 +630,13 @@
         textBlob
       );
     }
+    if (perk === "indoor") {
+      const fullBlob = `${item.title || ""} ${item.summary || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
+      if (/outdoor|open-air|open air|evening trail|park trail|courtyard light/i.test(fullBlob)) {
+        return false;
+      }
+      return true;
+    }
     return true;
   }
 
@@ -574,7 +659,8 @@
       state.meta = payload.meta || {};
       state.cantons = payload.cantons || [];
       state.cantonGeoJson = geojson;
-      state.items = payload.items || [];
+      const communityItems = loadCommunityItems();
+      state.items = [...communityItems, ...(payload.items || [])];
       state.itemById.clear();
       for (const it of state.items) {
         state.itemById.set(it.id, it);
@@ -588,10 +674,12 @@
       persistTripState();
 
       populateOriginSelect();
+      populateSubmitForm();
       applyStaticTranslations();
       renderCantonQuickStrip();
       initLeafletMap(geojson);
       refreshAll();
+      refreshWeatherHud(null);
 
       // Auto-open Trip Modal if shared via ?trip=... URL
       const params = new URLSearchParams(window.location.search);
@@ -936,6 +1024,29 @@
     document.getElementById("i18n-perk-pass").textContent = tr.perkPass;
     document.getElementById("i18n-perk-student").textContent = tr.perkStudent;
     document.getElementById("i18n-perk-evening").textContent = tr.perkEvening;
+    document.getElementById("i18n-perk-indoor").textContent = tr.perkIndoor;
+    document.getElementById("i18n-surprise-btn").textContent = tr.surpriseBtn;
+
+    document.getElementById("i18n-insights-btn").textContent = tr.insightsBtn;
+    document.getElementById("i18n-submit-btn").textContent = tr.submitBtn;
+
+    // Insights Modal Translations
+    document.getElementById("i18n-insights-eyebrow").textContent = tr.insEyebrow;
+    document.getElementById("insights-modal-heading").textContent = tr.insHeading;
+    document.getElementById("i18n-ins-total").textContent = tr.insTotal;
+    document.getElementById("i18n-ins-cantons").textContent = tr.insCantons;
+    document.getElementById("i18n-ins-free").textContent = tr.insFree;
+    document.getElementById("i18n-ins-pass").textContent = tr.insPass;
+    document.getElementById("i18n-ins-pillars-title").textContent = tr.insPillarsTitle;
+    document.getElementById("i18n-ins-topcantons-title").textContent = tr.insTopCantonsTitle;
+    document.getElementById("i18n-ins-curve-title").textContent = tr.insCurveTitle;
+
+    // Submit Event Modal Translations
+    document.getElementById("i18n-submit-eyebrow").textContent = tr.submitEyebrow;
+    document.getElementById("submit-modal-heading").textContent = tr.submitHeading;
+    document.getElementById("i18n-submit-intro").textContent = tr.submitIntro;
+    document.getElementById("submit-preview-btn").textContent = tr.submitPreviewBtn;
+    document.getElementById("submit-github-btn").textContent = tr.submitGithubBtn;
 
     document.getElementById("search-input").placeholder = tr.searchPlaceholder;
     document.getElementById("reset-filters-btn").textContent = tr.reset;
@@ -1068,6 +1179,7 @@
       persistTripState();
       renderTripModalList();
       renderTripRouteOnMap();
+      refreshWeatherHud(state.selectedCanton);
     });
 
     document.getElementById("trip-gps-btn").addEventListener("click", () => {
@@ -1141,6 +1253,37 @@
 
     document.getElementById("export-trip-ics-btn").addEventListener("click", downloadCombinedTripICS);
     document.getElementById("download-trip-pdf-btn").addEventListener("click", downloadTripPdf);
+
+    // Surprise Me Serendipity Button
+    document.getElementById("surprise-me-btn").addEventListener("click", triggerSurpriseMe);
+
+    // Swiss Cultural Pulse Insights Modal
+    const insightsModal = document.getElementById("insights-modal");
+    document.getElementById("open-insights-modal").addEventListener("click", () => {
+      renderInsightsDashboard();
+      insightsModal.classList.remove("hidden");
+    });
+    document.getElementById("close-insights-modal").addEventListener("click", () => insightsModal.classList.add("hidden"));
+    insightsModal.addEventListener("click", (e) => {
+      if (e.target === insightsModal) insightsModal.classList.add("hidden");
+    });
+
+    // Community "+ Submit Event" Modal
+    const submitModal = document.getElementById("submit-modal");
+    document.getElementById("open-submit-modal").addEventListener("click", () => {
+      document.getElementById("submit-status-msg").classList.add("hidden");
+      submitModal.classList.remove("hidden");
+    });
+    document.getElementById("close-submit-modal").addEventListener("click", () => submitModal.classList.add("hidden"));
+    submitModal.addEventListener("click", (e) => {
+      if (e.target === submitModal) submitModal.classList.add("hidden");
+    });
+
+    document.getElementById("submit-preview-btn").addEventListener("click", () => handleCommunitySubmit(false));
+    document.getElementById("community-submit-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      handleCommunitySubmit(true);
+    });
   }
 
   function renderAgentHeader() {
@@ -1400,6 +1543,7 @@
     document.getElementById("hud-eyebrow").textContent = `${tr.hudCantonPrefix} ${c.code} · ${tr.hudCapital}: ${c.capital.toUpperCase()}`;
     document.getElementById("hud-title").textContent = cantonLabel(code);
     document.getElementById("hud-sub").textContent = tr.hudClickFocus(count);
+    refreshWeatherHud(code);
   }
 
   function updateHudDefault() {
@@ -1410,10 +1554,12 @@
       document.getElementById("hud-eyebrow").textContent = `${tr.hudCantonPrefix} ${c.code} · ${c.languages.join(" / ").toUpperCase()}`;
       document.getElementById("hud-title").textContent = cantonLabel(c.code);
       document.getElementById("hud-sub").textContent = tr.hudSelectedSub(count, c.capital);
+      refreshWeatherHud(c.code);
     } else {
       document.getElementById("hud-eyebrow").textContent = tr.hudCountry;
       document.getElementById("hud-title").textContent = tr.hudTitle;
       document.getElementById("hud-sub").textContent = tr.hudSub;
+      refreshWeatherHud(null);
     }
   }
 
@@ -1668,7 +1814,7 @@
         : "";
 
     return `
-      <article class="event-card cat-${escapeHtml(item.category)}">
+      <article class="event-card cat-${escapeHtml(item.category)}" data-card-id="${escapeHtml(item.id)}">
         <div class="card-top">
           <div class="pill-group">
             <span class="cat-badge ${escapeHtml(item.category)}">${escapeHtml(categoryBadgeLabel(item.category))}</span>
@@ -1913,9 +2059,9 @@
     const margin = 14;
     const contentW = pageW - margin * 2;
 
-    // 1. Swiss Crimson Top Banner
+    // 1. Swiss Crimson Top Banner + Scannable Vector QR Code
     doc.setFillColor(217, 31, 24);
-    doc.rect(0, 0, pageW, 30, "F");
+    doc.rect(0, 0, pageW, 31, "F");
 
     // Swiss Emblem Vector Square + Cross
     doc.setFillColor(255, 255, 255);
@@ -1925,29 +2071,34 @@
     doc.rect(margin + 4.2, 9, 2.6, 6, "F");
 
     doc.setFont("helvetica", "bold");
-    doc.setFontSize(7.5);
+    doc.setFontSize(7.2);
     doc.setTextColor(255, 228, 228);
     doc.text("HELVETIA PULSE  |  26 SWISS CANTONS CULTURAL & ACADEMIC ATLAS", margin + 14.5, 10.2);
 
     const rawTitle = (state.tripTitle || "").trim() || tr.tripHeading;
     doc.setFont("helvetica", "bold");
-    doc.setFontSize(14.5);
+    doc.setFontSize(13.8);
     doc.setTextColor(255, 255, 255);
-    doc.text(pdfSafe(rawTitle).slice(0, 62), margin + 14.5, 16.8);
+    doc.text(pdfSafe(rawTitle).slice(0, 50), margin + 14.5, 16.8);
 
     const todayNice = new Date().toLocaleDateString(tr.locale, {
       day: "numeric",
       month: "short",
       year: "numeric",
     });
-    const subMeta = `Departure: ${pdfSafe(origin.label)}   |   Stops: ${legs.length}   |   Est. Distance: ~${totalKm} km   |   Generated: ${pdfSafe(todayNice)}`;
+    const subMeta = `Departure: ${pdfSafe(origin.label)}  |  Stops: ${legs.length}  |  Est. Route: ~${totalKm} km  |  ${pdfSafe(todayNice)}`;
     doc.setFont("helvetica", "normal");
-    doc.setFontSize(8);
+    doc.setFontSize(7.6);
     doc.setTextColor(255, 242, 242);
-    doc.text(subMeta, margin, 25.2);
+    doc.text(subMeta, margin, 25.4);
+
+    // Scannable Vector QR Code in Top-Right of PDF Header
+    const originParam = state.originKey && state.originKey !== "gps" ? `from=${encodeURIComponent(state.originKey)}&` : "";
+    const shareUrl = `https://pinar-eldemir.github.io/helvetia-pulse/?${originParam}trip=${encodeURIComponent(state.savedIds.join(","))}`;
+    drawQrCodeOnPdf(doc, pageW - margin - 23.5, 2.7, 23.5, shareUrl);
 
     // 2. Vector Cartographic Route Map Panel
-    let cursorY = 35;
+    let cursorY = 35.5;
     drawSwissVectorMapOnPdf(doc, margin, cursorY, contentW, 54, origin, legs);
     cursorY += 60;
 
@@ -2071,6 +2222,388 @@
     }
 
     doc.save("helvetia-pulse-itinerary.pdf");
+  }
+
+  function drawQrCodeOnPdf(doc, x, y, boxSize, url) {
+    if (typeof window.qrcode !== "function") return;
+    try {
+      const qr = window.qrcode(0, "L");
+      qr.addData(url);
+      qr.make();
+      const count = qr.getModuleCount();
+      if (!count) return;
+
+      doc.setFillColor(255, 255, 255);
+      doc.roundedRect(x, y, boxSize, boxSize + 2.4, 1.8, 1.8, "F");
+
+      const pad = 1.6;
+      const qrSize = boxSize - pad * 2;
+      const cell = qrSize / count;
+      doc.setFillColor(15, 23, 42);
+
+      for (let r = 0; r < count; r++) {
+        for (let c = 0; c < count; c++) {
+          if (qr.isDark(r, c)) {
+            // Slight +0.04mm overlap avoids hairline subpixel seams in PDF viewers
+            doc.rect(x + pad + c * cell, y + pad + r * cell, cell + 0.04, cell + 0.04, "F");
+          }
+        }
+      }
+
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(4.4);
+      doc.setTextColor(217, 31, 24);
+      doc.text("SCAN LIVE ROUTE", x + boxSize / 2, y + boxSize + 1.4, { align: "center" });
+      doc.link(x, y, boxSize, boxSize + 2.4, { url });
+    } catch (_) {
+      // Skip QR gracefully if URL exceeds matrix capacity
+    }
+  }
+
+  // ==================== v3.0: WEATHER, SURPRISE ME, INSIGHTS & COMMUNITY SUBMIT ====================
+  function wmoWeatherIcon(code) {
+    if (code === 0) return "☀️";
+    if (code >= 1 && code <= 3) return "⛅";
+    if (code >= 45 && code <= 48) return "🌫️";
+    if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) return "🌧️";
+    if ((code >= 71 && code <= 77) || (code >= 85 && code <= 86)) return "❄️";
+    if (code >= 95) return "⛈️";
+    return "🌤️";
+  }
+
+  async function refreshWeatherHud(cantonCode) {
+    const pill = document.getElementById("hud-weather-pill");
+    if (!pill) return;
+
+    let cacheKey = cantonCode;
+    let lat = 46.0037;
+    let lng = 8.9511;
+    let cityLabel = "Lugano";
+
+    if (cantonCode && state.cantonByCode.has(cantonCode)) {
+      const c = state.cantonByCode.get(cantonCode);
+      lat = c.lat;
+      lng = c.lng;
+      cityLabel = c.capital;
+    } else {
+      const orig = getActiveOrigin();
+      cacheKey = `orig:${orig.key}`;
+      lat = orig.lat;
+      lng = orig.lng;
+      cityLabel = orig.sbb;
+    }
+
+    if (state.weatherCache.has(cacheKey)) {
+      const w = state.weatherCache.get(cacheKey);
+      pill.textContent = `${w.icon} ${w.temp}°C · ${w.city}`;
+      return;
+    }
+
+    try {
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(3)}&longitude=${lng.toFixed(3)}&current=temperature_2m,weather_code&timezone=Europe%2FZurich`;
+      const res = await fetch(url);
+      if (!res.ok) return;
+      const data = await res.json();
+      const temp = Math.round(data?.current?.temperature_2m ?? 8);
+      const code = Number(data?.current?.weather_code ?? 1);
+      const entry = { icon: wmoWeatherIcon(code), temp, city: cityLabel };
+      state.weatherCache.set(cacheKey, entry);
+      pill.textContent = `${entry.icon} ${entry.temp}°C · ${entry.city}`;
+    } catch (_) {
+      pill.textContent = `🌤️ ${cityLabel}`;
+    }
+  }
+
+  function triggerSurpriseMe() {
+    if (!state.items.length) return;
+    // Prefer rich curated exhibitions, film festivals, symposia & flagship museums
+    let pool = state.items.filter((it) => matchesFilters(it, false, false) && !(it.tags || []).includes("wikidata.org"));
+    if (pool.length < 2) {
+      // Reset restrictive filters so full Swiss serendipity works seamlessly
+      state.selectedCanton = null;
+      state.selectedCategory = "all";
+      state.selectedDate = null;
+      state.activePerks.clear();
+      state.searchQuery = "";
+      document.getElementById("search-input").value = "";
+      document.getElementById("custom-date-input").value = "";
+      document.querySelectorAll(".toggle-chip").forEach((b) => b.classList.remove("active"));
+      document.querySelectorAll(".cat-tab").forEach((b) => b.classList.toggle("active", b.dataset.category === "all"));
+      renderDailyRibbon();
+      refreshAll();
+      pool = state.items.filter((it) => !(it.tags || []).includes("wikidata.org"));
+    }
+    if (!pool.length) pool = state.items;
+
+    const candidates = pool.length > 1 ? pool.filter((it) => it.id !== state.lastSurpriseId) : pool;
+    const pick = candidates[Math.floor(Math.random() * candidates.length)];
+    state.lastSurpriseId = pick.id;
+
+    const marker = state.markerById.get(pick.id);
+    if (marker && state.map) {
+      state.map.flyTo(marker.getLatLng(), 13, { duration: 0.8 });
+      setTimeout(() => marker.openPopup(), 480);
+    }
+
+    const cardEl = document.querySelector(`[data-card-id="${CSS.escape ? CSS.escape(pick.id) : pick.id}"]`);
+    if (cardEl) {
+      cardEl.scrollIntoView({ behavior: "smooth", block: "center" });
+      cardEl.classList.remove("surprise-highlight");
+      void cardEl.offsetWidth;
+      cardEl.classList.add("surprise-highlight");
+    }
+  }
+
+  function renderInsightsDashboard() {
+    const tr = t();
+    const all = state.items;
+    const total = all.length || 1;
+    const coveredSet = new Set(all.map((i) => i.canton));
+    const freeCount = all.filter((i) => matchesPerk(i, "free")).length;
+    const passCount = all.filter((i) => matchesPerk(i, "museum-pass")).length;
+
+    document.getElementById("ins-kpi-total").textContent = String(all.length);
+    document.getElementById("ins-kpi-cantons").textContent = `${coveredSet.size} / 26`;
+    document.getElementById("ins-kpi-free").textContent = `${Math.round((freeCount / total) * 100)}%`;
+    document.getElementById("ins-kpi-pass").textContent = String(passCount);
+
+    // 1. 5-Pillar Mix Bars
+    const pillarDefs = [
+      { key: "artistic", label: `🎨 ${tr.catArt}`, color: "var(--artistic)" },
+      { key: "film", label: `🎬 ${tr.catFilm}`, color: "var(--film)" },
+      { key: "academic", label: `🎓 ${tr.catAca}`, color: "var(--academic)" },
+      { key: "networking", label: `🤝 ${tr.catNet}`, color: "var(--networking)" },
+      { key: "museum", label: `🏛️ ${tr.catMus}`, color: "var(--museum)" },
+    ];
+    const pillarCounts = pillarDefs.map((p) => ({
+      ...p,
+      count: all.filter((i) => i.category === p.key).length,
+    }));
+    const maxPillar = Math.max(1, ...pillarCounts.map((p) => p.count));
+    document.getElementById("insights-pillars-chart").innerHTML = pillarCounts
+      .map(
+        (p) => `
+        <div class="ins-bar-row">
+          <span class="ins-bar-label">${escapeHtml(p.label)}</span>
+          <div class="ins-bar-track">
+            <div class="ins-bar-fill" style="width:${Math.max(4, Math.round((p.count / maxPillar) * 100))}%;background:${p.color}"></div>
+          </div>
+          <span class="ins-bar-val">${p.count}</span>
+        </div>`
+      )
+      .join("");
+
+    // 2. Top 8 Cantons Leaderboard (Clickable!)
+    const byCanton = new Map();
+    for (const it of all) {
+      byCanton.set(it.canton, (byCanton.get(it.canton) || 0) + 1);
+    }
+    const topCantons = [...byCanton.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 8);
+    const maxCanton = Math.max(1, ...(topCantons.map((x) => x[1])));
+
+    const cantonChart = document.getElementById("insights-cantons-chart");
+    cantonChart.innerHTML = topCantons
+      .map(
+        ([code, cnt]) => `
+        <div class="ins-bar-row clickable" data-canton="${escapeHtml(code)}">
+          <span class="ins-bar-label">${escapeHtml(code)} · ${escapeHtml(cantonLabel(code))}</span>
+          <div class="ins-bar-track">
+            <div class="ins-bar-fill" style="width:${Math.max(5, Math.round((cnt / maxCanton) * 100))}%;background:var(--swiss-red)"></div>
+          </div>
+          <span class="ins-bar-val">${cnt}</span>
+        </div>`
+      )
+      .join("");
+
+    cantonChart.querySelectorAll(".ins-bar-row.clickable").forEach((row) => {
+      row.addEventListener("click", () => {
+        document.getElementById("insights-modal").classList.add("hidden");
+        selectCanton(row.dataset.canton);
+      });
+    });
+
+    // 3. 14-Day SVG Sparkline / Activity Curve
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const pts = [];
+    for (let i = 0; i < 14; i++) {
+      const dt = new Date(today.getTime() + i * 86400000);
+      const iso = toIsoDate(dt);
+      const lbl = dt.toLocaleDateString(tr.locale, { day: "numeric", month: "short" });
+      const val = all.filter((it) => isActiveOnDate(it, iso)).length;
+      pts.push({ lbl, val });
+    }
+    const minV = Math.min(...pts.map((p) => p.val));
+    const maxV = Math.max(minV + 1, ...pts.map((p) => p.val));
+    const svgW = 680;
+    const svgH = 135;
+    const padL = 28;
+    const padR = 24;
+    const padT = 22;
+    const padB = 28;
+    const plotW = svgW - padL - padR;
+    const plotH = svgH - padT - padB;
+
+    const coords = pts.map((p, idx) => {
+      const x = padL + (idx / (pts.length - 1)) * plotW;
+      const y = padT + plotH - ((p.val - Math.max(0, minV - 10)) / (maxV - Math.max(0, minV - 10))) * plotH;
+      return { x: Number(x.toFixed(1)), y: Number(y.toFixed(1)), ...p };
+    });
+
+    const linePath = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c.x},${c.y}`).join(" ");
+    const areaPath = `${linePath} L${coords[coords.length - 1].x},${padT + plotH} L${coords[0].x},${padT + plotH} Z`;
+
+    document.getElementById("insights-curve-wrap").innerHTML = `
+      <svg viewBox="0 0 ${svgW} ${svgH}" role="img" aria-label="14-day Swiss activity curve">
+        <defs>
+          <linearGradient id="pulseCurveGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#d91f18" stop-opacity="0.28" />
+            <stop offset="100%" stop-color="#d91f18" stop-opacity="0.02" />
+          </linearGradient>
+        </defs>
+        <path d="${areaPath}" fill="url(#pulseCurveGrad)" />
+        <path d="${linePath}" fill="none" stroke="#d91f18" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+        ${coords
+          .map(
+            (c, idx) => `
+          <circle cx="${c.x}" cy="${c.y}" r="3.6" fill="#d91f18" stroke="#ffffff" stroke-width="1.5" />
+          <text x="${c.x}" y="${c.y - 7}" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">${c.val}</text>
+          ${
+            idx % 2 === 0 || idx === coords.length - 1
+              ? `<text x="${c.x}" y="${svgH - 7}" text-anchor="middle" font-size="9.5" fill="#64748b">${escapeHtml(c.lbl)}</text>`
+              : ""
+          }`
+          )
+          .join("")}
+      </svg>
+    `;
+  }
+
+  function loadCommunityItems() {
+    try {
+      const raw = localStorage.getItem("helvetia-community-items");
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function populateSubmitForm() {
+    const sel = document.getElementById("sub-canton");
+    const sorted = [...state.cantons].sort((a, b) => a.code.localeCompare(b.code));
+    sel.innerHTML = sorted
+      .map(
+        (c) =>
+          `<option value="${escapeHtml(c.code)}" ${c.code === "TI" ? "selected" : ""}>${escapeHtml(c.code)} — ${escapeHtml(c.name)}</option>`
+      )
+      .join("");
+    const todayIso = toIsoDate(new Date());
+    document.getElementById("sub-start").value = todayIso;
+    document.getElementById("sub-end").value = todayIso;
+  }
+
+  function handleCommunitySubmit(openGitHubQueue) {
+    const form = document.getElementById("community-submit-form");
+    if (!form.reportValidity()) return;
+
+    const title = document.getElementById("sub-title").value.trim();
+    const category = document.getElementById("sub-category").value;
+    const canton = document.getElementById("sub-canton").value;
+    const city = document.getElementById("sub-city").value.trim();
+    const venue = document.getElementById("sub-venue").value.trim();
+    const startDate = document.getElementById("sub-start").value;
+    const endDate = document.getElementById("sub-end").value || startDate;
+    const price = document.getElementById("sub-price").value.trim();
+    const url = document.getElementById("sub-url").value.trim();
+    const summary = document.getElementById("sub-summary").value.trim();
+
+    // Geocode to matching Swiss hub or canton capital with slight jitter
+    const hubMatch = SWISS_HUBS.find(
+      (h) => h.label.toLowerCase().includes(city.toLowerCase()) || h.sbb.toLowerCase() === city.toLowerCase()
+    );
+    const cMeta = state.cantonByCode.get(canton);
+    const baseLat = hubMatch ? hubMatch.lat : cMeta?.lat || 46.8182;
+    const baseLng = hubMatch ? hubMatch.lng : cMeta?.lng || 8.2275;
+
+    const newItem = {
+      id: `community-${canton.toLowerCase()}-${Date.now().toString(36)}`,
+      canton,
+      city,
+      lat: Number((baseLat + (Math.random() - 0.5) * 0.004).toFixed(4)),
+      lng: Number((baseLng + (Math.random() - 0.5) * 0.004).toFixed(4)),
+      category,
+      title,
+      venue,
+      date_label: startDate === endDate ? `${startDate} · ${city}` : `${startDate} – ${endDate} · ${city}`,
+      start_date: startDate,
+      end_date: endDate,
+      summary,
+      price,
+      is_free: /\bfree\b|gratis|gratuit|libero/i.test(price),
+      tags: ["Community Pick", city],
+      url,
+      ...(category === "museum"
+        ? {
+            museum_details: {
+              general_entrance: price,
+              opening_hours: `${startDate} – ${endDate}`,
+              special_events: [],
+            },
+          }
+        : {}),
+    };
+
+    // Save locally so the submitter sees their pin live immediately
+    const stored = loadCommunityItems();
+    stored.unshift(newItem);
+    try {
+      localStorage.setItem("helvetia-community-items", JSON.stringify(stored.slice(0, 25)));
+    } catch (_) {}
+
+    state.items.unshift(newItem);
+    state.itemById.set(newItem.id, newItem);
+    renderDailyRibbon();
+    refreshAll();
+
+    if (openGitHubQueue) {
+      const issueTitle = `[Community Event] ${canton} · ${title}`;
+      const jsonBlock = JSON.stringify(newItem, null, 2);
+      const issueBody = [
+        `### Helvetia Pulse Community Event Submission`,
+        `- **Pillar:** ${category}`,
+        `- **Canton / City:** ${canton} · ${city}`,
+        `- **Venue:** ${venue}`,
+        `- **Dates:** ${startDate} to ${endDate}`,
+        `- **Admission:** ${price}`,
+        `- **Official URL:** ${url}`,
+        ``,
+        `#### Summary`,
+        summary,
+        ``,
+        `#### Ready-to-Merge Atlas JSON`,
+        "```json",
+        jsonBlock,
+        "```",
+      ].join("\n");
+      const ghUrl = `https://github.com/pinar-eldemir/helvetia-pulse/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
+      window.open(ghUrl, "_blank", "noopener,noreferrer");
+    }
+
+    const msgEl = document.getElementById("submit-status-msg");
+    msgEl.textContent = t().submitPinnedMsg;
+    msgEl.classList.remove("hidden");
+
+    setTimeout(() => {
+      document.getElementById("submit-modal").classList.add("hidden");
+      const marker = state.markerById.get(newItem.id);
+      if (marker && state.map) {
+        state.map.flyTo(marker.getLatLng(), 13, { duration: 0.75 });
+        setTimeout(() => marker.openPopup(), 450);
+      }
+    }, 650);
   }
 
   function escapeHtml(str) {
