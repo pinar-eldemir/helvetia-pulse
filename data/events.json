@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-28T18:43:44+01:00",
+    "last_updated": "2026-11-28T18:45:46+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + UNIGE/UZH/StartupTicker Live + Gemini Grounding",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 162,
+    "total_items": 168,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -1341,42 +1341,6 @@
       }
     },
     {
-      "id": "bs-kunsthalle-basel-3a9cdb",
-      "canton": "BS",
-      "city": "Basel",
-      "lat": 47.5539,
-      "lng": 7.5908,
-      "category": "museum",
-      "title": "Kunsthalle Basel",
-      "venue": "Kunsthalle Basel, Basel",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "http://www.kunsthallebasel.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "bs-museum-tinguely-d6fa3f",
       "canton": "BS",
       "city": "Basel",
@@ -1400,6 +1364,42 @@
         "wikidata.org"
       ],
       "url": "https://www.tinguely.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-kunsthalle-basel-3a9cdb",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5539,
+      "lng": 7.5908,
+      "category": "museum",
+      "title": "Kunsthalle Basel",
+      "venue": "Kunsthalle Basel, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "http://www.kunsthallebasel.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -1485,6 +1485,42 @@
       }
     },
     {
+      "id": "bs-basel-historical-museum-4378b5",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5544,
+      "lng": 7.5906,
+      "category": "museum",
+      "title": "Basel Historical Museum",
+      "venue": "Basel Historical Museum, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Historical museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.hmb.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "bs-swiss-architecture-museum-dfe585",
       "canton": "BS",
       "city": "Basel",
@@ -1544,42 +1580,6 @@
         "wikidata.org"
       ],
       "url": "http://www.papiermuseum.ch/",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
-      "id": "bs-basel-historical-museum-4378b5",
-      "canton": "BS",
-      "city": "Basel",
-      "lat": 47.5544,
-      "lng": 7.5906,
-      "category": "museum",
-      "title": "Basel Historical Museum",
-      "venue": "Basel Historical Museum, Basel",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Historical museum in Basel (Switzerland) in Basel (BS).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.hmb.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -2733,6 +2733,27 @@
           }
         ]
       }
+    },
+    {
+      "id": "gr-business-concept-course-chur-b0a1ad",
+      "canton": "GR",
+      "city": "Chur",
+      "lat": 46.8515,
+      "lng": 9.5306,
+      "category": "networking",
+      "title": "Business Concept Course Chur",
+      "venue": "Chur, Switzerland",
+      "date_label": "2026-12-05 · Chur",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "After the course, you will have: A developed business concept Knowledge about entrepreneurial tools for your business A guideline for your next steps towards a successful startup Furthermore you will gain ",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/business-concept-course-chur-%281%29"
     },
     {
       "id": "ju-mahj-delemont",
@@ -5352,6 +5373,69 @@
       "url": "https://zurich.impacthub.ch/en/events/"
     },
     {
+      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3748,
+      "lng": 8.5403,
+      "category": "networking",
+      "title": "Startup Camp India – Healthtech 2027",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-11-29 · Zürich",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "summary": "What makes India stand out? The country’s healthcare ecosystem was valued at around USD 300 billion in FY25 and is projected to reach USD 700 billion by 2030. With over 70,000 hospitals and a robust health",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
+    },
+    {
+      "id": "zh-energy-environment-accelerator-a1a731",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3762,
+      "lng": 8.5417,
+      "category": "networking",
+      "title": "Energy & Environment Accelerator",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-11-30 · Zürich",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "The countdown is on! Swiss startups developing innovative solutions in energy and environment have until August 15th to apply for a program designed to accelerate their growth and impact.Join a community o",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/energy-environment-accelerator-%281%29"
+    },
+    {
+      "id": "zh-business-concept-course-powered-by-inno-2ba85f",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3748,
+      "lng": 8.5417,
+      "category": "networking",
+      "title": "Business Concept Course - powered by Innosuisse",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-03 · Zürich",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "summary": "In this training you will learn how to turn an idea into a promising startup. You train your entrepreneurial thinking and acting and prepare yourself theoretically as well as practically for the foundation",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/business-concept-course-powered-by-innosuisse"
+    },
+    {
       "id": "zh-a3f-startup-breakfast",
       "canton": "ZH",
       "city": "Zürich",
@@ -5372,6 +5456,48 @@
         "Founders & Angels"
       ],
       "url": "https://www.startupticker.ch/en/events"
+    },
+    {
+      "id": "zh-business-concept-course-zurich-e9da4e",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3762,
+      "lng": 8.5431,
+      "category": "networking",
+      "title": "Business Concept Course Zurich",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-04 · Zürich",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "After the course, you will have: A developed business concept Knowledge about entrepreneurial tools for your business A guideline for your next steps towards a successful startup Furthermore you will gain ",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/business-concept-course-zurich-%281%29"
+    },
+    {
+      "id": "zh-business-concept-b1bc4f",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.379,
+      "lng": 8.5417,
+      "category": "networking",
+      "title": "Business Concept",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-06 · Zürich",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "summary": "Build a startup in 10 weeks: from idea to real pitch Not a course. A startup experience.Form a team, test your idea with real users, and pitch in front of investors. Your journey from idea to investor pitc",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/business-concept-%2815%29"
     },
     {
       "id": "zh-zhdk-venture-briefing",

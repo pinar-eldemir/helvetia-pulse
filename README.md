@@ -8,16 +8,26 @@
 🌐 **Live Interactive Map:** [https://pinar-eldemir.github.io/helvetia-pulse/](https://pinar-eldemir.github.io/helvetia-pulse/)  
 👩‍💻 **Made by:** [Pinar Eldemir](https://www.linkedin.com/in/p%C4%B1nar-eldemir-008362143/)
 
-Helvetia Pulse combines a zero-build **D3 + TopoJSON interactive Swiss canton map** on **GitHub Pages** with an autonomous **GitHub Actions + Gemini 2.5 Flash Search-Grounded Agent** that refreshes `data/events.json` every morning.
+Helvetia Pulse combines an official **`swisstopo` WMTS + Leaflet 1.9.4 geographic Swiss canton atlas** on **GitHub Pages** with an autonomous **daily GitHub Actions harvester** (`Wikidata SPARQL`, `UNIGE .ics`, `UZH XML`, `Startupticker RSS/Atom`, and optional **Gemini Search Grounding**) that refreshes `data/events.json` every morning at `06:15 CET`.
 
 ---
 
-## ✨ Four Curated Pillars Across All 26 Cantons
+## ✨ Key Features (v2.0)
+
+- **🗺️ Official `swisstopo` Cartography:** Switch seamlessly between `swisstopo` Light, `swisstopo` Color, and Dark Atlas tiles with interactive 26-canton WGS84 boundaries and geolocated pins.
+- **🌐 4-Language Swiss Interface (`EN · DE · FR · IT`):** Full interface and canton localization across English, Deutsch, Français, and Italiano.
+- **🚆 SBB / CFF / FFS One-Click Train Routing:** Every card and map popup links directly to the SBB timetable (`sbb.ch/{lang}/...`) pre-filled with the venue and city in your active language.
+- **🎫 Smart Swiss Admission & Pass Filters:** Multi-select filters for **Free Entry**, **Swiss Museum Pass / Raiffeisen**, **Student / Under-26**, and **Free Evening Hours**, alongside a 14-day Daily Schedule Ribbon (respecting weekly museum closing days) and `.ics` calendar export.
+- **🤖 Zero-Cost Live Institutional Harvesters:** Automatically harvests verified Swiss museums via **Wikidata SPARQL** plus live academic and startup feeds (**UNIGE**, **UZH**, **Startupticker**) alongside 34 monitored Swiss cultural & scientific portals.
+
+---
+
+## 🏛️ Four Curated Pillars Across All 26 Cantons
 
 1. **🎨 Artistic Events:** Exhibitions, vernissages, light-art festivals, symphony & contemporary art showcases.
-2. **🎓 Academic Events:** Public lectures, scientific congresses, and symposia across ETH Zürich, EPFL, UNIGE, IHEID, UniBasel, UniBern, HSG, USI, and PSI.
-3. **🤝 Networking Events:** Startup pitches, Venture Kick / Venturelab briefings, Impact Hub apéros, healthtech & fintech builder meetups.
-4. **🏛️ Museums (Events & General Entrances):** Dedicated dual-view cards displaying **general admission prices in CHF, Swiss Museum Pass acceptance & opening hours** alongside **current special exhibitions and guided tours**.
+2. **🎓 Academic Events:** Public lectures, scientific congresses, and symposia across USI, ETH Zürich, EPFL, UZH, UNIGE, UNIL, UniBern, UniBasel, HSG, IHEID, SNSF, and SAGW.
+3. **🤝 Networking Events:** Startup pitches, Venture Kick / Innosuisse briefings, Impact Hub apéros, foraus policy salons & builder meetups.
+4. **🏛️ Museums (Events & General Entrances):** Dual-view cards displaying **general admission prices in CHF, Swiss Museum Pass acceptance & opening hours** alongside **current special exhibitions and guided tours**.
 
 ---
 
@@ -26,24 +36,13 @@ Helvetia Pulse combines a zero-build **D3 + TopoJSON interactive Swiss canton ma
 ```mermaid
 flowchart LR
     Cron["GitHub Actions Cron\n(Daily 06:15 CET)"] --> Agent["Python Agent\nagent/fetch_daily_events.py"]
-    Agent --> Feeds["Open Institutional Feeds\n(e.g. EPFL Memento API)"]
-    Agent --> Gemini["Gemini 2.5 Flash\n+ Google Search Grounding\n+ Pydantic Schema"]
+    Agent --> Feeds["Live Zero-Key Harvesters\n(Wikidata SPARQL · UNIGE .ics · UZH XML · Startupticker)"]
+    Agent --> Gemini["Optional Gemini Interactions API\n+ Google Search Grounding"]
     Feeds --> Merge["Validate, Deduplicate &\nPreserve Museum Entrances"]
     Gemini --> Merge
     Merge --> JSON["data/events.json"]
-    JSON --> Pages["GitHub Pages\nInteractive D3 Canton Map"]
+    JSON --> Pages["GitHub Pages\nswisstopo + Leaflet Atlas"]
 ```
-
----
-
-## 🚀 Enabling the Daily Cloud Agent on GitHub
-
-1. Push this repository to GitHub and enable **GitHub Pages** (**Settings → Pages → Deploy from a branch → `main` / `/ (root)`**).
-2. Create a free Gemini API key in [Google AI Studio](https://aistudio.google.com/apikey).
-3. In your GitHub repository, open **Settings → Secrets and variables → Actions → New repository secret**:
-   - **Name:** `GEMINI_API_KEY`
-   - **Secret:** *your API key*
-4. Go to the **Actions** tab, select **Daily Swiss Events & Museums Web Agent**, and click **Run workflow** to trigger an immediate live web sync (or let it run automatically every morning at 06:15 CET).
 
 ---
 
@@ -60,5 +59,5 @@ Validate or run the daily agent locally:
 ```bash
 pip install -r agent/requirements.txt
 python agent/fetch_daily_events.py --offline-validate
-GEMINI_API_KEY="your_key" python agent/fetch_daily_events.py
+python agent/fetch_daily_events.py
 ```

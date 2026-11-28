@@ -388,7 +388,7 @@ def fetch_uzh_agenda_rss(today: date) -> list[dict]:
 
 
 def fetch_startupticker_rss(today: date) -> list[dict]:
-    """Pulls live Swiss startup & networking events from Startupticker RSS."""
+    """Pulls live Swiss startup & networking events from Startupticker RSS/Atom feed."""
     url = "https://www.startupticker.ch/en/rss/events"
     results: list[dict] = []
     try:
@@ -396,10 +396,20 @@ def fetch_startupticker_rss(today: date) -> list[dict]:
         with urllib.request.urlopen(req, timeout=12) as resp:
             xml_bytes = resp.read()
         root = ET.fromstring(xml_bytes)
-        for idx, item in enumerate(root.findall(".//item")[:8]):
-            title = (item.findtext("title") or "").strip()
-            link = (item.findtext("link") or "https://www.startupticker.ch/en/events").strip()
-            desc_raw = item.findtext("description") or ""
+        entries = [el for el in root.iter() if el.tag.split("}")[-1] in ("item", "entry")]
+        for idx, item in enumerate(entries[:8]):
+            child_map: dict[str, ET.Element] = {}
+            for ch in item:
+                child_map.setdefault(ch.tag.split("}")[-1], ch)
+            title = ((child_map.get("title").text if "title" in child_map else "") or "").strip()
+            link_el = child_map.get("link")
+            link = ""
+            if link_el is not None:
+                link = (link_el.attrib.get("href") or link_el.text or "").strip()
+            if not link:
+                link = "https://www.startupticker.ch/en/events"
+            desc_el = child_map.get("description") or child_map.get("summary") or child_map.get("content")
+            desc_raw = (desc_el.text if desc_el is not None and desc_el.text else "") or ""
             desc = re.sub(r"<[^>]+>", "", desc_raw)
             desc = re.sub(r"\s+", " ", desc).strip()[:205]
             if not title:
