@@ -1262,10 +1262,11 @@
     const map = L.map("swiss-leaflet-map", {
       center: SWITZERLAND_CENTER,
       zoom: SWITZERLAND_ZOOM,
+      minZoom: 7,
       zoomControl: false,
       maxBounds: [
-        [45.1, 4.8],
-        [48.5, 11.6],
+        [45.35, 5.2],
+        [48.15, 11.1],
       ],
     });
     L.control.zoom({ position: "bottomright" }).addTo(map);
@@ -1588,13 +1589,16 @@
       return;
     }
 
+    const todayIso = toIsoDate(new Date());
     const sorted = [...items].sort((a, b) => {
       if (a.category !== "museum" && b.category === "museum") return -1;
       if (a.category === "museum" && b.category !== "museum") return 1;
       const aWiki = (a.tags || []).includes("wikidata.org") ? 1 : 0;
       const bWiki = (b.tags || []).includes("wikidata.org") ? 1 : 0;
       if (aWiki !== bWiki) return aWiki - bWiki;
-      return (a.start_date || "").localeCompare(b.start_date || "");
+      const aEff = a.start_date && a.start_date < todayIso ? todayIso : a.start_date || "";
+      const bEff = b.start_date && b.start_date < todayIso ? todayIso : b.start_date || "";
+      return aEff.localeCompare(bEff);
     });
 
     feed.innerHTML = sorted.map(renderCardHtml).join("");

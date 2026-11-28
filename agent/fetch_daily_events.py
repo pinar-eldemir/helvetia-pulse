@@ -320,6 +320,11 @@ def fetch_unige_agenda_ics(today: date) -> list[dict]:
             lng = round(6.1442 + ((idx % 4) - 1.5) * 0.0015, 4)
 
             is_film = bool(re.search(r"\b(film|cin[eé]|cinema|kino|projection|screening|documentaire)\b", f"{title} {desc}", re.I))
+            date_span = (
+                f"{start_dt.isoformat()} – {end_dt.isoformat()}"
+                if end_dt > start_dt
+                else start_dt.isoformat()
+            )
             results.append(
                 {
                     "id": slugify("GE", title),
@@ -330,7 +335,7 @@ def fetch_unige_agenda_ics(today: date) -> list[dict]:
                     "category": "film" if is_film else "academic",
                     "title": title,
                     "venue": loc[:95],
-                    "date_label": f"{start_dt.isoformat()} · UNIGE Geneva",
+                    "date_label": f"{date_span} · UNIGE Geneva",
                     "start_date": start_dt.isoformat(),
                     "end_date": end_dt.isoformat(),
                     "summary": desc,
