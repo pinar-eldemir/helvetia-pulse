@@ -190,12 +190,20 @@ def fetch_wikidata_swiss_museums(today: date) -> list[dict]:
         req = urllib.request.Request(
             url,
             headers={
-                "User-Agent": "HelvetiaPulseAtlas/2.0 (https://pinar-eldemir.github.io/helvetia-pulse/)",
+                "User-Agent": "HelvetiaPulseAtlas/2.2 (https://pinar-eldemir.github.io/helvetia-pulse/)",
                 "Accept": "application/sparql-results+json",
             },
         )
-        with urllib.request.urlopen(req, timeout=22) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
+        data = None
+        for attempt in range(2):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                break
+            except Exception:
+                if attempt == 1:
+                    raise
+                time.sleep(2)
 
         bindings = data.get("results", {}).get("bindings", [])
         for b in bindings:
