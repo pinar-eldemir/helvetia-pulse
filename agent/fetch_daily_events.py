@@ -44,6 +44,10 @@ PORTAL_GROUPS = {
         "kunstbulletin.ch", "agenda.ch", "luganoeventi.ch", "luganolac.ch",
         "kulturzueri.ch", "plateforme10.ch", "myswitzerland.com",
     ],
+    "film_and_festivals": [
+        "swissfilms.ch", "locarnofestival.ch", "cinematheque.ch",
+        "solothurnerfilmtage.ch", "kurzfilmtage.ch", "fifdh.org", "visionsdureel.ch",
+    ],
     "universities_and_science": [
         "myscience.ch", "usi.ch", "ethz.ch", "memento.epfl.ch", "uzh.ch",
         "unige.ch", "unil.ch", "unibe.ch", "unibas.ch", "unisg.ch",
@@ -112,8 +116,8 @@ def _build_schemas():
         city: str = Field(description="Swiss city or municipality hosting the event or museum.")
         lat: float = Field(description="WGS84 latitude in Switzerland (between 45.80 and 47.85).")
         lng: float = Field(description="WGS84 longitude in Switzerland (between 5.95 and 10.55).")
-        category: Literal["artistic", "academic", "networking", "museum"] = Field(
-            description="Category: artistic, academic, networking, or museum."
+        category: Literal["artistic", "film", "academic", "networking", "museum"] = Field(
+            description="Category: artistic, film (free screenings & film festivals), academic, networking, or museum."
         )
         title: str = Field(description="Official event title or museum name.")
         venue: str = Field(description="Venue name and street/campus in Switzerland.")
@@ -315,6 +319,7 @@ def fetch_unige_agenda_ics(today: date) -> list[dict]:
             lat = round(46.1992 + ((idx % 5) - 2) * 0.0013, 4)
             lng = round(6.1442 + ((idx % 4) - 1.5) * 0.0015, 4)
 
+            is_film = bool(re.search(r"\b(film|cin[eé]|cinema|kino|projection|screening|documentaire)\b", f"{title} {desc}", re.I))
             results.append(
                 {
                     "id": slugify("GE", title),
@@ -322,7 +327,7 @@ def fetch_unige_agenda_ics(today: date) -> list[dict]:
                     "city": "Geneva",
                     "lat": lat,
                     "lng": lng,
-                    "category": "academic",
+                    "category": "film" if is_film else "academic",
                     "title": title,
                     "venue": loc[:95],
                     "date_label": f"{start_dt.isoformat()} · UNIGE Geneva",
@@ -331,7 +336,7 @@ def fetch_unige_agenda_ics(today: date) -> list[dict]:
                     "summary": desc,
                     "price": "Free Entry",
                     "is_free": True,
-                    "tags": ["unige.ch", "Public Lecture", "Geneva"],
+                    "tags": ["unige.ch", "Free Screening" if is_film else "Public Lecture", "Geneva"],
                     "url": link if link.startswith("http") else "https://agenda.unige.ch/",
                 }
             )
@@ -361,6 +366,7 @@ def fetch_uzh_agenda_rss(today: date) -> list[dict]:
             lat = round(47.3747 + ((idx % 5) - 2) * 0.0012, 4)
             lng = round(8.5483 + ((idx % 3) - 1) * 0.0014, 4)
             start_iso = (today + timedelta(days=min(idx + 1, 10))).isoformat()
+            is_film = bool(re.search(r"\b(film|cin[eé]|cinema|kino|projection|screening|dokumentarfilm)\b", f"{title} {desc}", re.I))
             results.append(
                 {
                     "id": slugify("ZH", title),
@@ -368,7 +374,7 @@ def fetch_uzh_agenda_rss(today: date) -> list[dict]:
                     "city": "Zürich",
                     "lat": lat,
                     "lng": lng,
-                    "category": "academic",
+                    "category": "film" if is_film else "academic",
                     "title": title,
                     "venue": "University of Zurich (UZH), Zürich",
                     "date_label": f"{start_iso} · UZH Agenda",
@@ -377,7 +383,7 @@ def fetch_uzh_agenda_rss(today: date) -> list[dict]:
                     "summary": desc or "Public academic event hosted at the University of Zurich.",
                     "price": "Free Entry",
                     "is_free": True,
-                    "tags": ["uzh.ch", "Academic Lecture", "Free"],
+                    "tags": ["uzh.ch", "Free Screening" if is_film else "Academic Lecture", "Free"],
                     "url": link if link.startswith("http") else "https://www.agenda.uzh.ch/",
                 }
             )
@@ -408,7 +414,11 @@ def fetch_startupticker_rss(today: date) -> list[dict]:
                 link = (link_el.attrib.get("href") or link_el.text or "").strip()
             if not link:
                 link = "https://www.startupticker.ch/en/events"
-            desc_el = child_map.get("description") or child_map.get("summary") or child_map.get("content")
+            desc_el = child_map.get("description")
+            if desc_el is None:
+                desc_el = child_map.get("summary")
+            if desc_el is None:
+                desc_el = child_map.get("content")
             desc_raw = (desc_el.text if desc_el is not None and desc_el.text else "") or ""
             desc = re.sub(r"<[^>]+>", "", desc_raw)
             desc = re.sub(r"\s+", " ", desc).strip()[:205]
@@ -458,16 +468,18 @@ def run_gemini_search_agent(today: date, canton_coords: dict[str, tuple[float, f
     end_window = today + timedelta(days=30)
 
     art_sites = ", ".join(PORTAL_GROUPS["art_and_culture"])
+    film_sites = ", ".join(PORTAL_GROUPS["film_and_festivals"])
     uni_sites = ", ".join(PORTAL_GROUPS["universities_and_science"])
     net_sites = ", ".join(PORTAL_GROUPS["community_and_innovation"])
     mus_sites = ", ".join(PORTAL_GROUPS["museums_and_heritage"])
 
     regional_prompts = [
         (
-            "Swiss Art, Exhibitions & Museums Network",
-            f"Today is {today.isoformat()}. Search the web across Swiss cultural and museum portals "
-            f"({art_sites}, {mus_sites}) for real, verified upcoming events between {today.isoformat()} and {end_window.isoformat()}:\n"
+            "Swiss Art, Film Festivals & Museums Network",
+            f"Today is {today.isoformat()}. Search the web across Swiss cultural, cinema, and museum portals "
+            f"({art_sites}, {film_sites}, {mus_sites}) for real, verified upcoming events between {today.isoformat()} and {end_window.isoformat()}:\n"
             "- 'artistic': exhibitions, vernissages, concerts, theater & light festivals across Swiss cantons.\n"
+            "- 'film': free film screenings, university cine-clubs, open-air or archive screenings & Swiss film festivals.\n"
             "- 'museum': Swiss museums with BOTH general entrance fees in CHF / Swiss Museum Pass info / opening hours AND current special exhibitions.\n"
             "Return 8 to 12 diverse items across German, French, and Italian Switzerland with accurate WGS84 lat/lng coordinates and official https:// URLs.",
         ),
@@ -618,7 +630,7 @@ def validate_payload(payload: dict) -> None:
     codes = {c["code"] for c in cantons}
     assert codes == VALID_CANTONS, f"Canton mismatch: {VALID_CANTONS ^ codes}"
     categories = {i["category"] for i in items}
-    for req in ("artistic", "academic", "networking", "museum"):
+    for req in ("artistic", "film", "academic", "networking", "museum"):
         assert req in categories, f"Missing required category: {req}"
     for i in items:
         assert i["canton"] in VALID_CANTONS, f"Invalid canton code in item {i}"
@@ -646,7 +658,7 @@ def main() -> int:
         covered = {i["canton"] for i in existing["items"]}
         print(
             f"[ok] Offline validation passed: {len(existing['items'])} geolocated items across "
-            f"{len(covered)}/26 cantons, all 4 categories & museum entrances verified."
+            f"{len(covered)}/26 cantons, all 5 categories & museum entrances verified."
         )
         return 0
 

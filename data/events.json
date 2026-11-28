@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-28T18:45:46+01:00",
+    "last_updated": "2026-11-28T19:00:32+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + UNIGE/UZH/StartupTicker Live + Gemini Grounding",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 168,
+    "total_items": 180,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -15,6 +15,13 @@
       "kulturzueri.ch",
       "plateforme10.ch",
       "myswitzerland.com",
+      "swissfilms.ch",
+      "locarnofestival.ch",
+      "cinematheque.ch",
+      "solothurnerfilmtage.ch",
+      "kurzfilmtage.ch",
+      "fifdh.org",
+      "visionsdureel.ch",
       "myscience.ch",
       "usi.ch",
       "ethz.ch",
@@ -644,6 +651,28 @@
       "url": "https://kunsthalle-bern.ch/en/"
     },
     {
+      "id": "be-lichtspiel-kinemathek",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9389,
+      "lng": 7.4418,
+      "category": "film",
+      "title": "Lichtspiel / Kinemathek Bern — Living Cinema Archive & Short Reels",
+      "venue": "Sandrainstrasse 3, 3007 Bern",
+      "date_label": "Thu–Sun · Nov 28, 2026 – Feb 2027",
+      "start_date": "2026-11-28",
+      "end_date": "2027-02-28",
+      "summary": "Bern's beloved historic cinema archive screening rare Swiss documentary reels, experimental shorts, and open projector tours.",
+      "price": "Swiss Museum Pass Free / Reduced CHF 12",
+      "is_free": false,
+      "tags": [
+        "Cinema Archive",
+        "Swiss Museum Pass",
+        "Student Discount"
+      ],
+      "url": "https://lichtspiel.ch/en/"
+    },
+    {
       "id": "be-zentrum-paul-klee",
       "canton": "BE",
       "city": "Bern",
@@ -757,42 +786,6 @@
       }
     },
     {
-      "id": "be-kunsthalle-bern-cdba5b",
-      "canton": "BE",
-      "city": "Bern",
-      "lat": 46.9443,
-      "lng": 7.4494,
-      "category": "museum",
-      "title": "Kunsthalle Bern",
-      "venue": "Kunsthalle Bern, Bern",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Museum in the city of Bern, Switzerland in Bern (BE).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.kunsthalle-bern.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "be-open-air-museum-ballenberg-2feb78",
       "canton": "BE",
       "city": "Hofstetten bei Brienz",
@@ -816,6 +809,42 @@
         "wikidata.org"
       ],
       "url": "https://www.ballenberg.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-kunsthalle-bern-cdba5b",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9443,
+      "lng": 7.4494,
+      "category": "museum",
+      "title": "Kunsthalle Bern",
+      "venue": "Kunsthalle Bern, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in the city of Bern, Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kunsthalle-bern.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -1189,6 +1218,28 @@
       "url": "https://www.tinguely.ch/en.html"
     },
     {
+      "id": "bs-stadtkino-kunsthalle",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5538,
+      "lng": 7.5908,
+      "category": "film",
+      "title": "Stadtkino Basel @ Kunsthalle — Artist Films & Free Curator Talks",
+      "venue": "Klostergasse 5, 4051 Basel",
+      "date_label": "Daily · Nov 28, 2026 – Jan 31, 2027",
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-31",
+      "summary": "Acclaimed Basel repertory cinema next to Kunsthalle Basel presenting artist moving-image works, 35mm prints, and free introductory talks.",
+      "price": "Free Talks / Under-25 Reduced",
+      "is_free": true,
+      "tags": [
+        "Artist Film",
+        "Free Talks",
+        "Student Discount"
+      ],
+      "url": "https://www.stadtkinobasel.ch/"
+    },
+    {
       "id": "bs-beyeler-asawa",
       "canton": "BS",
       "city": "Riehen / Basel",
@@ -1341,42 +1392,6 @@
       }
     },
     {
-      "id": "bs-museum-tinguely-d6fa3f",
-      "canton": "BS",
-      "city": "Basel",
-      "lat": 47.5592,
-      "lng": 7.6122,
-      "category": "museum",
-      "title": "Museum Tinguely",
-      "venue": "Museum Tinguely, Basel",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.tinguely.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "bs-kunsthalle-basel-3a9cdb",
       "canton": "BS",
       "city": "Basel",
@@ -1400,6 +1415,42 @@
         "wikidata.org"
       ],
       "url": "http://www.kunsthallebasel.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-museum-tinguely-d6fa3f",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5592,
+      "lng": 7.6122,
+      "category": "museum",
+      "title": "Museum Tinguely",
+      "venue": "Museum Tinguely, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.tinguely.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -1485,42 +1536,6 @@
       }
     },
     {
-      "id": "bs-basel-historical-museum-4378b5",
-      "canton": "BS",
-      "city": "Basel",
-      "lat": 47.5544,
-      "lng": 7.5906,
-      "category": "museum",
-      "title": "Basel Historical Museum",
-      "venue": "Basel Historical Museum, Basel",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Historical museum in Basel (Switzerland) in Basel (BS).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.hmb.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "bs-swiss-architecture-museum-dfe585",
       "canton": "BS",
       "city": "Basel",
@@ -1580,6 +1595,42 @@
         "wikidata.org"
       ],
       "url": "http://www.papiermuseum.ch/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-basel-historical-museum-4378b5",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5544,
+      "lng": 7.5906,
+      "category": "museum",
+      "title": "Basel Historical Museum",
+      "venue": "Basel Historical Museum, Basel",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Historical museum in Basel (Switzerland) in Basel (BS).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.hmb.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -1817,6 +1868,28 @@
       "url": "https://www.ami.swiss/en/"
     },
     {
+      "id": "fr-fiff-fribourg-cinema",
+      "canton": "FR",
+      "city": "Fribourg",
+      "lat": 46.8054,
+      "lng": 7.1538,
+      "category": "film",
+      "title": "FIFF Fribourg International Film Festival — Cultural Screenings",
+      "venue": "Cinéma Rex, Boulevard de Pérolles 5, 1700 Fribourg",
+      "date_label": "Winter Cycle & March 2027 Festival · Fribourg",
+      "start_date": "2026-11-28",
+      "end_date": "2027-03-28",
+      "summary": "World cinema previews, free intercultural roundtables, and student screenings celebrating cinema from Asia, Africa, and Latin America.",
+      "price": "Free Roundtables / Student Rates",
+      "is_free": true,
+      "tags": [
+        "Film Festival",
+        "World Cinema",
+        "Student Discount"
+      ],
+      "url": "https://www.fiff.ch/en"
+    },
+    {
       "id": "fr-espace-jean-tinguely-niki",
       "canton": "FR",
       "city": "Fribourg",
@@ -1918,50 +1991,6 @@
         "Geneva"
       ],
       "url": "http://agenda.unige.ch/events/view/47415"
-    },
-    {
-      "id": "ge-secrets-from-putumayo-projection-cdfb3c",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1966,
-      "lng": 6.1419,
-      "category": "academic",
-      "title": "Secrets from Putumayo (projection)",
-      "venue": "Fonction:Cinéma Maison des Arts du Grütli Rue du Général-Dufour 16 1204 Genève",
-      "date_label": "2026-11-28 · UNIGE Geneva",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Projection publique du film \"Secrets from Putumayo\" (Aurélio Michiles, BR, 2020, 83’ vo st fr) Suivi d'une discussion Dans le cadre du cours public \"Amazonia/Amazônia: une histoire en films\" organisé par l",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47381"
-    },
-    {
-      "id": "ge-iracema-projection-827fae",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1979,
-      "lng": 6.1434,
-      "category": "academic",
-      "title": "IRACEMA (projection)",
-      "venue": "Fonction:Cinéma Maison des Arts du Grütli Rue du Général-Dufour 16 1204 Genève",
-      "date_label": "2026-11-28 · UNIGE Geneva",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Projection publique du film \"IRACEMA\" (Jorge Bodanzky et Orlando Senna, BR-RFA-FR, 1975, 91’, vo st fr) Suivi d'une discussion avec Nathalia Capellini (UNIL) Dans le cadre du cours public \"Amazonia/Amazôni",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47382"
     },
     {
       "id": "ge-exposition-photo-universit-diversit-202-2700bf",
@@ -2072,6 +2101,94 @@
         "Quartier des Bains"
       ],
       "url": "https://www.geneve.com/en/see-do/events/"
+    },
+    {
+      "id": "ge-fifdh-human-rights-film",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2016,
+      "lng": 6.1419,
+      "category": "film",
+      "title": "FIFDH Genève — Human Rights Film Festival & Free Impact Screenings",
+      "venue": "Maison des Arts du Grütli & Cinéma Bio, Genève",
+      "date_label": "Monthly Impact Screenings · Dec 2026 – Mar 2027",
+      "start_date": "2026-11-28",
+      "end_date": "2027-03-15",
+      "summary": "International documentary screenings paired with free UN & civil-society debates in the heart of Geneva ahead of the spring festival edition.",
+      "price": "Free Community Screenings & Forums",
+      "is_free": true,
+      "tags": [
+        "Documentary Festival",
+        "Free Entry",
+        "fifdh.org"
+      ],
+      "url": "https://fifdh.org/en/"
+    },
+    {
+      "id": "ge-secrets-from-putumayo-projection-cdfb3c",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
+      "lng": 6.1419,
+      "category": "film",
+      "title": "Secrets from Putumayo (projection)",
+      "venue": "Fonction:Cinéma Maison des Arts du Grütli Rue du Général-Dufour 16 1204 Genève",
+      "date_label": "2026-11-28 · UNIGE Geneva",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "summary": "Projection publique du film \"Secrets from Putumayo\" (Aurélio Michiles, BR, 2020, 83’ vo st fr) Suivi d'une discussion Dans le cadre du cours public \"Amazonia/Amazônia: une histoire en films\" organisé par l",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Free Screening",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47381"
+    },
+    {
+      "id": "ge-iracema-projection-827fae",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1979,
+      "lng": 6.1434,
+      "category": "film",
+      "title": "IRACEMA (projection)",
+      "venue": "Fonction:Cinéma Maison des Arts du Grütli Rue du Général-Dufour 16 1204 Genève",
+      "date_label": "2026-11-28 · UNIGE Geneva",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "summary": "Projection publique du film \"IRACEMA\" (Jorge Bodanzky et Orlando Senna, BR-RFA-FR, 1975, 91’, vo st fr) Suivi d'une discussion avec Nathalia Capellini (UNIL) Dans le cadre du cours public \"Amazonia/Amazôni",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Free Screening",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47382"
+    },
+    {
+      "id": "ge-unige-cineclub",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1988,
+      "lng": 6.1434,
+      "category": "film",
+      "title": "Ciné-Club Universitaire de Genève — Auteur Retrospective",
+      "venue": "Auditoire Piaget, Uni Dufour, Rue du Général-Dufour 24, Genève",
+      "date_label": "Mondays · Nov 30 – Dec 21, 2026 · 20:00 CET",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-21",
+      "summary": "University of Geneva's historic cinema club presenting thematic retrospectives on 35mm and DCP with printed critical essays.",
+      "price": "CHF 0–8 (Student Rate)",
+      "is_free": false,
+      "tags": [
+        "Ciné-Club",
+        "Student Discount",
+        "UNIGE"
+      ],
+      "url": "https://cineclub.unige.ch/"
     },
     {
       "id": "ge-cern-science-gateway",
@@ -2475,42 +2592,6 @@
       }
     },
     {
-      "id": "ge-microcosm-f07797",
-      "canton": "GE",
-      "city": "Meyrin",
-      "lat": 46.2326,
-      "lng": 6.0558,
-      "category": "museum",
-      "title": "Microcosm",
-      "venue": "Microcosm, Meyrin",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Museum at CERN in Meyrin (Switzerland) in Meyrin (GE).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://visits.web.cern.ch/microcosm",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "ge-international-museum-of-the-reformation-5d1110",
       "canton": "GE",
       "city": "Geneva",
@@ -2534,6 +2615,42 @@
         "wikidata.org"
       ],
       "url": "https://www.musee-reforme.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-microcosm-f07797",
+      "canton": "GE",
+      "city": "Meyrin",
+      "lat": 46.2326,
+      "lng": 6.0558,
+      "category": "museum",
+      "title": "Microcosm",
+      "venue": "Microcosm, Meyrin",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Museum at CERN in Meyrin (Switzerland) in Meyrin (GE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://visits.web.cern.ch/microcosm",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -2746,7 +2863,7 @@
       "date_label": "2026-12-05 · Chur",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "After the course, you will have: A developed business concept Knowledge about entrepreneurial tools for your business A guideline for your next steps towards a successful startup Furthermore you will gain ",
+      "summary": "Get your startup tool box12-week acceleration program for early-stage startup ideas",
       "price": "See Registration",
       "is_free": false,
       "tags": [
@@ -2984,42 +3101,6 @@
         "wikidata.org"
       ],
       "url": "http://www.mih.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ne-lat-nium-cantonal-archaeological-museum-1e68e1",
-      "canton": "NE",
-      "city": "Laténa",
-      "lat": 47.0072,
-      "lng": 6.9708,
-      "category": "museum",
-      "title": "Laténium, cantonal archaeological museum",
-      "venue": "Laténium, cantonal archaeological museum, Laténa",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Archaeology park and museum in Laténa in the canton of Laténa, Switzerland in Laténa (NE).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.latenium.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -3301,6 +3382,28 @@
       }
     },
     {
+      "id": "so-solothurner-filmtage",
+      "canton": "SO",
+      "city": "Solothurn",
+      "lat": 47.2079,
+      "lng": 7.5372,
+      "category": "film",
+      "title": "Solothurner Filmtage (Journées de Soleure) — 62nd Swiss Film Festival",
+      "venue": "Reithalle, Landhaus & Kino Palace, 4500 Solothurn",
+      "date_label": "Jan 20 – Jan 27, 2027 (Preview Nights Dec 2026)",
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-27",
+      "summary": "The central gathering of Swiss cinema showcasing Prix de Soleure nominees, documentary premieres, and free public 'Fokus' podium discussions.",
+      "price": "Free Podiums / Student Pass Available",
+      "is_free": true,
+      "tags": [
+        "Swiss Film Festival",
+        "Prix de Soleure",
+        "Free Discussions"
+      ],
+      "url": "https://www.solothurnerfilmtage.ch/en"
+    },
+    {
       "id": "so-kunstmuseum-solothurn",
       "canton": "SO",
       "city": "Solothurn",
@@ -3521,6 +3624,72 @@
         "luganoeventi.ch"
       ],
       "url": "https://www.luganolac.ch/en/"
+    },
+    {
+      "id": "ti-pala-cinema-locarno-2026",
+      "canton": "TI",
+      "city": "Locarno",
+      "lat": 46.1693,
+      "lng": 8.7954,
+      "category": "film",
+      "title": "PalaCinema Locarno — Locarno Film Festival Year-Round Screenings & Free Talks",
+      "venue": "PalaCinema, Piazza Remo Rossi 1, 6600 Locarno",
+      "date_label": "Weekly Screenings · Nov 2026 – Mar 2027",
+      "start_date": "2026-11-27",
+      "end_date": "2027-03-31",
+      "summary": "Home of the Locarno Film Festival hosting year-round auteur retrospectives, Locarno Kids family matinees, and free public director conversations.",
+      "price": "Free Talks / Screenings CHF 0–15",
+      "is_free": true,
+      "tags": [
+        "Film Festival",
+        "Free Talks",
+        "locarnofestival.ch"
+      ],
+      "url": "https://www.locarnofestival.ch/"
+    },
+    {
+      "id": "ti-castellinaria-bellinzona",
+      "canton": "TI",
+      "city": "Bellinzona",
+      "lat": 46.1972,
+      "lng": 9.0268,
+      "category": "film",
+      "title": "Castellinaria — Festival Internazionale del Cinema Giovane",
+      "venue": "Espocentro & Teatro Sociale, 6500 Bellinzona",
+      "date_label": "Festival & Echo Screenings · Nov – Dec 2026",
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-20",
+      "summary": "Ticino's flagship international youth and human-stories film festival featuring international premieres, jury debates, and free public roundtables.",
+      "price": "Free Panels / Reduced Student Pass",
+      "is_free": true,
+      "tags": [
+        "Film Festival",
+        "Student Discount",
+        "Bellinzona"
+      ],
+      "url": "https://www.castellinaria.ch/"
+    },
+    {
+      "id": "ti-usi-lugano-cineclub-2026",
+      "canton": "TI",
+      "city": "Lugano",
+      "lat": 46.0109,
+      "lng": 8.9581,
+      "category": "film",
+      "title": "USI Campus Ciné-Club & Studio Foce Independent Film Nights",
+      "venue": "USI Campus Lugano / Studio Foce, Via Foce 1, 6900 Lugano",
+      "date_label": "Wednesdays · Nov 28 – Dec 18, 2026 · 20:30 CET",
+      "start_date": "2026-11-28",
+      "end_date": "2026-12-18",
+      "summary": "Open original-language world cinema and documentary screenings in Lugano with post-screening discussions open to students, researchers, and residents.",
+      "price": "Free Entry (Campus Screenings)",
+      "is_free": true,
+      "tags": [
+        "Free Screening",
+        "Cine-Club",
+        "Lugano"
+      ],
+      "url": "https://www.luganoeventi.ch/en/"
     },
     {
       "id": "ti-masi-lugano",
@@ -3780,6 +3949,50 @@
         "Daily Evening"
       ],
       "url": "https://www.bo-noel.ch/"
+    },
+    {
+      "id": "vd-cinematheque-capitole",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5186,
+      "lng": 6.6368,
+      "category": "film",
+      "title": "Cinémathèque suisse @ Capitole Lausanne — Restored Classics & Free Gallery",
+      "venue": "Cinéma Capitole, Avenue du Théâtre 6, 1005 Lausanne",
+      "date_label": "Daily Screenings · Nov 2026 – Feb 2027",
+      "start_date": "2026-11-28",
+      "end_date": "2027-02-28",
+      "summary": "Switzerland's national film archive theater (869 seats) presenting restored world cinema masterpieces, filmmaker guests, and a free exhibition gallery.",
+      "price": "Free Foyer Gallery / Screenings CHF 10–15",
+      "is_free": true,
+      "tags": [
+        "Cinémathèque",
+        "Free Gallery",
+        "Student Discount"
+      ],
+      "url": "https://www.cinematheque.ch/"
+    },
+    {
+      "id": "vd-visions-du-reel-nyon",
+      "canton": "VD",
+      "city": "Nyon",
+      "lat": 46.3822,
+      "lng": 6.2398,
+      "category": "film",
+      "title": "Visions du Réel On Tour & Free Documentary Encounters",
+      "venue": "Usine à Gaz & Cinéma Capitole, 1260 Nyon",
+      "date_label": "Monthly Screenings · Dec 2026 – Apr 2027",
+      "start_date": "2026-11-29",
+      "end_date": "2027-04-25",
+      "summary": "Award-winning non-fiction films and free director Q&As hosted by Switzerland's flagship international documentary film festival in Nyon.",
+      "price": "Free Q&As / Under-26 Discounts",
+      "is_free": true,
+      "tags": [
+        "Documentary Festival",
+        "visionsdureel.ch",
+        "Student Discount"
+      ],
+      "url": "https://www.visionsdureel.ch/en/"
     },
     {
       "id": "vd-plateforme10-mcba",
@@ -4729,6 +4942,50 @@
       "url": "https://gs.ethz.ch/en/"
     },
     {
+      "id": "zh-eth-uzh-filmstelle",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3765,
+      "lng": 8.5479,
+      "category": "film",
+      "title": "Filmstelle VSETH / UZH — Campus 35mm & Arthouse Screenings",
+      "venue": "ETH Zürich Main Building, Auditorium Maximum (HG F 30)",
+      "date_label": "Tue & Thu · Nov 28 – Dec 19, 2026 · 19:30 CET",
+      "start_date": "2026-11-28",
+      "end_date": "2026-12-19",
+      "summary": "Historic student cinema commission at ETH and UZH screening curated 35mm classics, sci-fi essays, and festival gems in the Audimax.",
+      "price": "Free (Members) / CHF 7 Guests",
+      "is_free": true,
+      "tags": [
+        "Free / Student",
+        "35mm Cinema",
+        "ETH Zürich"
+      ],
+      "url": "https://www.filmstelle.ch/"
+    },
+    {
+      "id": "zh-kurzfilmtage-winterthur",
+      "canton": "ZH",
+      "city": "Winterthur",
+      "lat": 47.4984,
+      "lng": 8.7289,
+      "category": "film",
+      "title": "Internationale Kurzfilmtage Winterthur — Best-of & Free Filmmaker Talks",
+      "venue": "Casinotheater & Cameo Kino, Lagerplatz 19, 8400 Winterthur",
+      "date_label": "Season Highlights · Nov 28, 2026 – Jan 31, 2027",
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-31",
+      "summary": "Switzerland's premier short film festival institution presenting curated Swiss & international short-film reels and free industry conversations.",
+      "price": "Free Talks / Student Discounts",
+      "is_free": true,
+      "tags": [
+        "Short Film Festival",
+        "Free Talks",
+        "Winterthur"
+      ],
+      "url": "https://www.kurzfilmtage.ch/en"
+    },
+    {
       "id": "zh-kunsthaus-2026",
       "canton": "ZH",
       "city": "Zürich",
@@ -5063,42 +5320,6 @@
       }
     },
     {
-      "id": "zh-kunstmuseum-winterthur-86c955",
-      "canton": "ZH",
-      "city": "Winterthur",
-      "lat": 47.5014,
-      "lng": 8.7303,
-      "category": "museum",
-      "title": "Kunstmuseum Winterthur",
-      "venue": "Kunstmuseum Winterthur, Winterthur",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Art museum in Winterthur, Switzerland in Winterthur (ZH).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.kmw.ch/",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "zh-wasserkirche-edff23",
       "canton": "ZH",
       "city": "Zurich",
@@ -5158,6 +5379,42 @@
         "wikidata.org"
       ],
       "url": "http://www.fifamuseum.com/",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-kunstmuseum-winterthur-86c955",
+      "canton": "ZH",
+      "city": "Winterthur",
+      "lat": 47.5014,
+      "lng": 8.7303,
+      "category": "museum",
+      "title": "Kunstmuseum Winterthur",
+      "venue": "Kunstmuseum Winterthur, Winterthur",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art museum in Winterthur, Switzerland in Winterthur (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.kmw.ch/",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -5243,6 +5500,42 @@
       }
     },
     {
+      "id": "zh-haus-konstruktiv-465f86",
+      "canton": "ZH",
+      "city": "Zurich",
+      "lat": 47.3724,
+      "lng": 8.5322,
+      "category": "museum",
+      "title": "Haus Konstruktiv",
+      "venue": "Haus Konstruktiv, Zurich",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-28",
+      "end_date": "2027-05-27",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Art museum in the city of Zurich, Switzerland in Zurich (ZH).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.hauskonstruktiv.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
       "id": "zh-botanical-garden-of-the-university-of-z-ca816d",
       "canton": "ZH",
       "city": "Zurich",
@@ -5315,42 +5608,6 @@
       }
     },
     {
-      "id": "zh-haus-konstruktiv-465f86",
-      "canton": "ZH",
-      "city": "Zurich",
-      "lat": 47.3724,
-      "lng": 8.5322,
-      "category": "museum",
-      "title": "Haus Konstruktiv",
-      "venue": "Haus Konstruktiv, Zurich",
-      "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-11-28",
-      "end_date": "2027-05-27",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Art museum in the city of Zurich, Switzerland in Zurich (ZH).",
-      "price": "Swiss Museum Pass / Student Rates",
-      "is_free": false,
-      "tags": [
-        "Swiss Museum Pass",
-        "Student Discount",
-        "wikidata.org"
-      ],
-      "url": "https://www.hauskonstruktiv.ch",
-      "museum_details": {
-        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
-        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
-        "special_events": [
-          {
-            "title": "Permanent Collection & Seasonal Exhibitions",
-            "dates": "Ongoing 2026/27",
-            "note": "Check official museum agenda for guided tours & vernissages"
-          }
-        ]
-      }
-    },
-    {
       "id": "zh-impacthub-weekend-builders",
       "canton": "ZH",
       "city": "Zürich",
@@ -5384,7 +5641,7 @@
       "date_label": "2026-11-29 · Zürich",
       "start_date": "2026-11-29",
       "end_date": "2026-11-29",
-      "summary": "What makes India stand out? The country’s healthcare ecosystem was valued at around USD 300 billion in FY25 and is projected to reach USD 700 billion by 2030. With over 70,000 hospitals and a robust health",
+      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
       "price": "See Registration",
       "is_free": false,
       "tags": [
@@ -5405,7 +5662,7 @@
       "date_label": "2026-11-30 · Zürich",
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
-      "summary": "The countdown is on! Swiss startups developing innovative solutions in energy and environment have until August 15th to apply for a program designed to accelerate their growth and impact.Join a community o",
+      "summary": "Your startup investment-ready in six months The Energy &amp;amp; Environment Accelerator connects ambitious founders with the investors, industry leaders, talents and infrastructure they need to scale.Six ",
       "price": "See Registration",
       "is_free": false,
       "tags": [
@@ -5426,7 +5683,7 @@
       "date_label": "2026-12-03 · Zürich",
       "start_date": "2026-12-03",
       "end_date": "2026-12-03",
-      "summary": "In this training you will learn how to turn an idea into a promising startup. You train your entrepreneurial thinking and acting and prepare yourself theoretically as well as practically for the foundation",
+      "summary": "Do you have a fresh and innovative startup idea? Join this 12-week acceleration program together with 25 other participants and transform your idea into a promising business concept!",
       "price": "See Registration",
       "is_free": false,
       "tags": [
@@ -5469,7 +5726,7 @@
       "date_label": "2026-12-04 · Zürich",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "After the course, you will have: A developed business concept Knowledge about entrepreneurial tools for your business A guideline for your next steps towards a successful startup Furthermore you will gain ",
+      "summary": "Get your startup tool box12-week acceleration program for early-stage startup ideas",
       "price": "See Registration",
       "is_free": false,
       "tags": [
@@ -5490,7 +5747,7 @@
       "date_label": "2026-12-06 · Zürich",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "summary": "Build a startup in 10 weeks: from idea to real pitch Not a course. A startup experience.Form a team, test your idea with real users, and pitch in front of investors. Your journey from idea to investor pitc",
+      "summary": "Build a startup in 10 weeks",
       "price": "See Registration",
       "is_free": false,
       "tags": [

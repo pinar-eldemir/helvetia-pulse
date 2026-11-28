@@ -1,4 +1,4 @@
-/* Helvetia Pulse v2.0 — Real Swisstopo Map + SBB/CFF/FFS Routing + Swiss Perks + 4-Language UI (EN · DE · FR · IT) */
+/* Helvetia Pulse v2.1 — Real Swisstopo Map + SBB/CFF/FFS Routing + Swiss Perks + 4-Language UI + Trip List & Vector PDF Export */
 
 (() => {
   const SWITZERLAND_CENTER = [46.8182, 8.2275];
@@ -31,6 +31,42 @@
       },
     },
   };
+
+  // 32 Swiss Departure Stations & All 26 Canton Capitals for Trip Origin Selection
+  const SWISS_HUBS = [
+    { key: "lugano", label: "Lugano (TI)", sbb: "Lugano", canton: "TI", lat: 46.0037, lng: 8.9511 },
+    { key: "zurich", label: "Zürich HB (ZH)", sbb: "Zürich HB", canton: "ZH", lat: 47.3779, lng: 8.5403 },
+    { key: "geneva", label: "Genève Cornavin (GE)", sbb: "Genève", canton: "GE", lat: 46.2102, lng: 6.1424 },
+    { key: "basel", label: "Basel SBB (BS)", sbb: "Basel SBB", canton: "BS", lat: 47.5474, lng: 7.5896 },
+    { key: "bern", label: "Bern (BE)", sbb: "Bern", canton: "BE", lat: 46.9488, lng: 7.4391 },
+    { key: "lausanne", label: "Lausanne (VD)", sbb: "Lausanne", canton: "VD", lat: 46.5168, lng: 6.6291 },
+    { key: "lucerne", label: "Luzern (LU)", sbb: "Luzern", canton: "LU", lat: 47.0502, lng: 8.3102 },
+    { key: "stgallen", label: "St. Gallen (SG)", sbb: "St. Gallen", canton: "SG", lat: 47.4232, lng: 9.3698 },
+    { key: "winterthur", label: "Winterthur (ZH)", sbb: "Winterthur", canton: "ZH", lat: 47.5003, lng: 8.7241 },
+    { key: "bellinzona", label: "Bellinzona (TI)", sbb: "Bellinzona", canton: "TI", lat: 46.1954, lng: 9.0297 },
+    { key: "locarno", label: "Locarno (TI)", sbb: "Locarno", canton: "TI", lat: 46.1709, lng: 8.7995 },
+    { key: "zug", label: "Zug (ZG)", sbb: "Zug", canton: "ZG", lat: 47.1736, lng: 8.5155 },
+    { key: "fribourg", label: "Fribourg / Freiburg (FR)", sbb: "Fribourg/Freiburg", canton: "FR", lat: 46.8031, lng: 7.1512 },
+    { key: "neuchatel", label: "Neuchâtel (NE)", sbb: "Neuchâtel", canton: "NE", lat: 46.9967, lng: 6.9355 },
+    { key: "sion", label: "Sion (VS)", sbb: "Sion", canton: "VS", lat: 46.2274, lng: 7.3592 },
+    { key: "chur", label: "Chur (GR)", sbb: "Chur", canton: "GR", lat: 46.8531, lng: 9.5297 },
+    { key: "aarau", label: "Aarau (AG)", sbb: "Aarau", canton: "AG", lat: 47.3914, lng: 8.0513 },
+    { key: "biel", label: "Biel / Bienne (BE)", sbb: "Biel/Bienne", canton: "BE", lat: 47.1328, lng: 7.2429 },
+    { key: "solothurn", label: "Solothurn (SO)", sbb: "Solothurn", canton: "SO", lat: 47.2044, lng: 7.5426 },
+    { key: "schaffhausen", label: "Schaffhausen (SH)", sbb: "Schaffhausen", canton: "SH", lat: 47.6983, lng: 8.6327 },
+    { key: "frauenfeld", label: "Frauenfeld (TG)", sbb: "Frauenfeld", canton: "TG", lat: 47.5582, lng: 8.8964 },
+    { key: "liestal", label: "Liestal (BL)", sbb: "Liestal", canton: "BL", lat: 47.4844, lng: 7.7314 },
+    { key: "delemont", label: "Delémont (JU)", sbb: "Delémont", canton: "JU", lat: 47.3621, lng: 7.3502 },
+    { key: "schwyz", label: "Schwyz (SZ)", sbb: "Schwyz", canton: "SZ", lat: 47.0207, lng: 8.6531 },
+    { key: "altdorf", label: "Altdorf (UR)", sbb: "Altdorf UR", canton: "UR", lat: 46.8804, lng: 8.6444 },
+    { key: "sarnen", label: "Sarnen (OW)", sbb: "Sarnen", canton: "OW", lat: 46.8961, lng: 8.2453 },
+    { key: "stans", label: "Stans (NW)", sbb: "Stans", canton: "NW", lat: 46.9572, lng: 8.3661 },
+    { key: "glarus", label: "Glarus (GL)", sbb: "Glarus", canton: "GL", lat: 47.0405, lng: 9.0681 },
+    { key: "herisau", label: "Herisau (AR)", sbb: "Herisau", canton: "AR", lat: 47.3861, lng: 9.2791 },
+    { key: "appenzell", label: "Appenzell (AI)", sbb: "Appenzell", canton: "AI", lat: 47.3311, lng: 9.4086 },
+    { key: "davos", label: "Davos Platz (GR)", sbb: "Davos Platz", canton: "GR", lat: 46.7962, lng: 9.8214 },
+    { key: "stmoritz", label: "St. Moritz (GR)", sbb: "St. Moritz", canton: "GR", lat: 46.4979, lng: 9.8389 },
+  ];
 
   // Multilingual Canton Names (EN, DE, FR, IT)
   const CANTON_NAMES = {
@@ -86,14 +122,17 @@
       onSuffix: "on",
       catAll: "All Pillars",
       catArt: "Artistic Events",
+      catFilm: "Film & Festivals",
       catAca: "Academic Events",
       catNet: "Networking",
       catMus: "Museums & Entrances",
       badgeArt: "Artistic Event",
+      badgeFilm: "Film · Free & Festivals",
       badgeAca: "Academic Event",
       badgeNet: "Networking",
       badgeMus: "Museum · Entrance & Events",
       legArt: "Artistic",
+      legFilm: "Film",
       legAca: "Academic",
       legNet: "Networking",
       legMus: "Museums",
@@ -112,7 +151,7 @@
       hudSelectedSub: (n, cap) => `${n} curated listing${n === 1 ? "" : "s"} · Capital: ${cap}`,
       backAllCh: "← All Switzerland",
       allChTitle: "All Switzerland (26 Cantons)",
-      allChSub: "Click any venue's 'Map' or 'SBB' button, or click a canton to zoom in",
+      allChSub: "Save stops with '☆ Save', pick your departure city & download a PDF itinerary",
       allChDateSub: (d) => `What's happening across Switzerland on ${d}`,
       cantonSub: (name) => `Curated events & museums in ${name}`,
       cantonDateSub: (d, name) => `Listings active on ${d} in ${name}`,
@@ -120,12 +159,34 @@
       museumAdmHeader: "🎟 General Entrance & Admission",
       museumExHeader: "✨ Active Exhibitions & Museum Events",
       popupEntry: "Entry",
+      btnSave: "☆ Save",
+      btnSaved: "★ Saved",
       btnMap: "📍 Map",
       btnCal: "+ Cal",
       btnOfficial: "Official ↗",
       emptyTitle: "No events or open museums match this filter",
       emptyBody: "Try toggling off a perk filter, picking another date, or clicking Reset.",
-      footerMeta: "Helvetia Pulse · 26 Swiss Cantons · Official swisstopo Map, SBB/CFF/FFS Links & Daily Web Agent",
+      footerMeta: "Helvetia Pulse · 26 Swiss Cantons · Official swisstopo Map, SBB/CFF/FFS Links & PDF Trip Builder",
+      tripBtn: "My Trip PDF",
+      tripEyebrow: "SWISS CULTURAL & ACADEMIC TRIP BUILDER",
+      tripHeading: "My Swiss Itinerary & PDF Dossier",
+      tripOriginLabel: "📍 Starting Location (Departure Station / City)",
+      tripTitleLabel: "🏷️ PDF Dossier Title (Optional)",
+      tripTitlePlaceholder: "My Swiss Art, Science & Museum Route",
+      tripOptimize: "🧭 Optimize Route",
+      tripClear: "Clear All",
+      tripShare: "🔗 Copy Share Link",
+      tripCopied: "✓ Link Copied!",
+      tripExportIcs: "📅 Export All (.ics)",
+      tripDownloadPdf: "⬇ Download PDF Itinerary",
+      tripEmptyTitle: "Your Swiss Trip List is empty",
+      tripEmptyBody: "Click '☆ Save' on any event card or map pin, choose your departure station above, and export a custom Swiss PDF dossier.",
+      tripAddSample: "+ Add 3 Sample Highlights to Try",
+      tripSummary: (n, orig, km) =>
+        n === 0
+          ? `0 stops · Departure: ${orig}`
+          : `${n} stop${n === 1 ? "" : "s"} · Departure: ${orig} · Est. route: ~${km} km`,
+      tripStartPin: "Start",
     },
     de: {
       locale: "de-CH",
@@ -149,14 +210,17 @@
       onSuffix: "offen",
       catAll: "Alle Bereiche",
       catArt: "Kunst & Kultur",
+      catFilm: "Film & Festivals",
       catAca: "Wissenschaft",
       catNet: "Networking",
       catMus: "Museen & Eintritte",
       badgeArt: "Kunst & Kultur",
+      badgeFilm: "Film · Gratis & Festival",
       badgeAca: "Wissenschaft",
       badgeNet: "Networking",
       badgeMus: "Museum · Eintritt & Schau",
       legArt: "Kunst",
+      legFilm: "Film",
       legAca: "Akademisch",
       legNet: "Networking",
       legMus: "Museen",
@@ -175,7 +239,7 @@
       hudSelectedSub: (n, cap) => `${n} Einträge · Hauptort: ${cap}`,
       backAllCh: "← Ganze Schweiz",
       allChTitle: "Ganze Schweiz (26 Kantone)",
-      allChSub: "Klicke auf 'Karte', 'SBB' oder einen Kanton auf der Karte",
+      allChSub: "Mit '☆ Merken' Liste erstellen, Startort wählen & als PDF herunterladen",
       allChDateSub: (d) => `Aktivitäten in der ganzen Schweiz am ${d}`,
       cantonSub: (name) => `Kuratierte Events & Museen im Kanton ${name}`,
       cantonDateSub: (d, name) => `Aktiv am ${d} in ${name}`,
@@ -183,12 +247,32 @@
       museumAdmHeader: "🎟 Regulärer Eintritt & Preise",
       museumExHeader: "✨ Aktuelle Ausstellungen & Programm",
       popupEntry: "Eintritt",
+      btnSave: "☆ Merken",
+      btnSaved: "★ Gemerkt",
       btnMap: "📍 Karte",
       btnCal: "+ Kal",
       btnOfficial: "Webseite ↗",
       emptyTitle: "Keine passenden Events oder geöffneten Museen gefunden",
       emptyBody: "Versuche einen Filter zu deaktivieren oder klicke auf Zurücksetzen.",
-      footerMeta: "Helvetia Pulse · 26 Schweizer Kantone · Offizielle swisstopo-Karten, SBB-Fahrplan & Täglicher Agent",
+      footerMeta: "Helvetia Pulse · 26 Schweizer Kantone · swisstopo-Karten, SBB-Fahrplan & PDF-Reiseplaner",
+      tripBtn: "Meine Route PDF",
+      tripEyebrow: "SCHWEIZER KULTUR- & FORSCHUNGS-ROUTENPLANER",
+      tripHeading: "Meine Schweizer Route & PDF-Dossier",
+      tripOriginLabel: "📍 Startort (Abfahrtsbahnhof / Stadt)",
+      tripTitleLabel: "🏷️ Titel für das PDF-Dossier (Optional)",
+      tripTitlePlaceholder: "Meine Schweizer Kunst-, Uni- & Museumsroute",
+      tripOptimize: "🧭 Route optimieren",
+      tripClear: "Alle löschen",
+      tripShare: "🔗 Link kopieren",
+      tripCopied: "✓ Kopiert!",
+      tripExportIcs: "📅 Alle als .ics",
+      tripDownloadPdf: "⬇ PDF-Reiseplan herunterladen",
+      tripEmptyTitle: "Deine Routenliste ist noch leer",
+      tripEmptyBody: "Klicke bei Events oder Museen auf '☆ Merken', wähle oben deinen Startbahnhof und lade dein PDF-Dossier herunter.",
+      tripAddSample: "+ 3 Beispiel-Stationen testen",
+      tripSummary: (n, orig, km) =>
+        n === 0 ? `0 Stationen · Start: ${orig}` : `${n} Station${n === 1 ? "" : "en"} · Start: ${orig} · Distanz: ~${km} km`,
+      tripStartPin: "Start",
     },
     fr: {
       locale: "fr-CH",
@@ -212,14 +296,17 @@
       onSuffix: "dispo",
       catAll: "Tous les piliers",
       catArt: "Arts & Culture",
+      catFilm: "Cinéma & Festivals",
       catAca: "Académique",
       catNet: "Réseautage",
       catMus: "Musées & Entrées",
       badgeArt: "Événement artistique",
+      badgeFilm: "Cinéma · Gratuit & Festival",
       badgeAca: "Événement académique",
       badgeNet: "Réseautage",
       badgeMus: "Musée · Entrée & Expos",
       legArt: "Arts",
+      legFilm: "Cinéma",
       legAca: "Académique",
       legNet: "Réseautage",
       legMus: "Musées",
@@ -238,7 +325,7 @@
       hudSelectedSub: (n, cap) => `${n} sélection${n === 1 ? "" : "s"} · Chef-lieu : ${cap}`,
       backAllCh: "← Toute la Suisse",
       allChTitle: "Toute la Suisse (26 cantons)",
-      allChSub: "Cliquez sur 'Carte', 'CFF' ou sur un canton pour zoomer",
+      allChSub: "Ajoutez vos favoris ('☆ Sauver'), choisissez votre gare de départ & téléchargez le PDF",
       allChDateSub: (d) => `Au programme en Suisse le ${d}`,
       cantonSub: (name) => `Événements & musées dans le canton de ${name}`,
       cantonDateSub: (d, name) => `Au programme le ${d} (${name})`,
@@ -246,12 +333,32 @@
       museumAdmHeader: "🎟 Tarifs d'entrée & Horaires",
       museumExHeader: "✨ Expositions & Événements en cours",
       popupEntry: "Tarif",
+      btnSave: "☆ Sauver",
+      btnSaved: "★ Ajouté",
       btnMap: "📍 Carte",
       btnCal: "+ Cal",
       btnOfficial: "Site officiel ↗",
       emptyTitle: "Aucun événement ou musée ouvert pour ce filtre",
       emptyBody: "Essayez une autre date ou cliquez sur Réinitialiser.",
-      footerMeta: "Helvetia Pulse · 26 cantons suisses · Cartes swisstopo, horaires CFF & Agent quotidien",
+      footerMeta: "Helvetia Pulse · 26 cantons suisses · Cartes swisstopo, horaires CFF & Itinéraire PDF",
+      tripBtn: "Mon Parcours PDF",
+      tripEyebrow: "PLANIFICATEUR CULTUREL & ACADÉMIQUE SUISSE",
+      tripHeading: "Mon Itinéraire Suisse & Dossier PDF",
+      tripOriginLabel: "📍 Lieu de départ (Gare / Ville)",
+      tripTitleLabel: "🏷️ Titre du dossier PDF (Optionnel)",
+      tripTitlePlaceholder: "Mon parcours suisse : arts, sciences & musées",
+      tripOptimize: "🧭 Optimiser le trajet",
+      tripClear: "Tout effacer",
+      tripShare: "🔗 Copier le lien",
+      tripCopied: "✓ Lien copié !",
+      tripExportIcs: "📅 Exporter (.ics)",
+      tripDownloadPdf: "⬇ Télécharger l'itinéraire PDF",
+      tripEmptyTitle: "Votre liste d'itinéraire est vide",
+      tripEmptyBody: "Cliquez sur '☆ Sauver' sur les événements ou musées, choisissez votre ville de départ et exportez votre PDF.",
+      tripAddSample: "+ Tester avec 3 étapes suisses",
+      tripSummary: (n, orig, km) =>
+        n === 0 ? `0 étape · Départ : ${orig}` : `${n} étape${n === 1 ? "" : "s"} · Départ : ${orig} · Trajet : ~${km} km`,
+      tripStartPin: "Départ",
     },
     it: {
       locale: "it-CH",
@@ -275,14 +382,17 @@
       onSuffix: "attivi",
       catAll: "Tutti i pilastri",
       catArt: "Arte & Cultura",
+      catFilm: "Cinema & Festival",
       catAca: "Università & Ricerca",
       catNet: "Networking",
       catMus: "Musei & Ingressi",
       badgeArt: "Evento artistico",
+      badgeFilm: "Cinema · Gratis & Festival",
       badgeAca: "Evento accademico",
       badgeNet: "Networking",
       badgeMus: "Museo · Ingresso & Mostre",
       legArt: "Arte",
+      legFilm: "Cinema",
       legAca: "Accademia",
       legNet: "Networking",
       legMus: "Musei",
@@ -301,7 +411,7 @@
       hudSelectedSub: (n, cap) => `${n} risultat${n === 1 ? "o" : "i"} · Capoluogo: ${cap}`,
       backAllCh: "← Tutta la Svizzera",
       allChTitle: "Tutta la Svizzera (26 cantoni)",
-      allChSub: "Clicca su 'Mappa', 'FFS' o su un cantone per ingrandire",
+      allChSub: "Salva le tappe con '☆ Salva', scegli la città di partenza e scarica il PDF",
       allChDateSub: (d) => `In programma in Svizzera il ${d}`,
       cantonSub: (name) => `Eventi e musei nel Cantone ${name}`,
       cantonDateSub: (d, name) => `Attivi il ${d} (${name})`,
@@ -309,20 +419,41 @@
       museumAdmHeader: "🎟 Ingresso generale & Orari",
       museumExHeader: "✨ Mostre ed eventi in corso",
       popupEntry: "Ingresso",
+      btnSave: "☆ Salva",
+      btnSaved: "★ Salvato",
       btnMap: "📍 Mappa",
       btnCal: "+ Cal",
       btnOfficial: "Sito ufficiale ↗",
       emptyTitle: "Nessun evento o museo aperto corrisponde ai filtri",
       emptyBody: "Prova a cambiare data o clicca su Reimposta.",
-      footerMeta: "Helvetia Pulse · 26 cantoni svizzeri · Mappe swisstopo, orari FFS e Agente quotidiano",
+      footerMeta: "Helvetia Pulse · 26 cantoni svizzeri · Mappe swisstopo, orari FFS e Itinerario PDF",
+      tripBtn: "Mio Itinerario PDF",
+      tripEyebrow: "PIANIFICATORE CULTURALE E ACCADEMICO SVIZZERO",
+      tripHeading: "Il Mio Itinerario Svizzero & Dossier PDF",
+      tripOriginLabel: "📍 Luogo di partenza (Stazione / Città)",
+      tripTitleLabel: "🏷️ Titolo del dossier PDF (Opzionale)",
+      tripTitlePlaceholder: "Il mio itinerario svizzero: arte, ricerca e musei",
+      tripOptimize: "🧭 Ottimizza percorso",
+      tripClear: "Svuota tutto",
+      tripShare: "🔗 Copia link",
+      tripCopied: "✓ Link copiato!",
+      tripExportIcs: "📅 Esporta (.ics)",
+      tripDownloadPdf: "⬇ Scarica Itinerario PDF",
+      tripEmptyTitle: "La tua lista è ancora vuota",
+      tripEmptyBody: "Clicca su '☆ Salva' su qualsiasi evento o museo, scegli la tua città di partenza qui sopra e scarica il dossier PDF.",
+      tripAddSample: "+ Prova con 3 tappe consigliate",
+      tripSummary: (n, orig, km) =>
+        n === 0 ? `0 tappe · Partenza: ${orig}` : `${n} tapp${n === 1 ? "a" : "e"} · Partenza: ${orig} · Percorso: ~${km} km`,
+      tripStartPin: "Partenza",
     },
   };
 
   const CATEGORY_STYLE = {
-    artistic: { icon: "🎨", pinClass: "pin-artistic" },
-    academic: { icon: "🎓", pinClass: "pin-academic" },
-    networking: { icon: "🤝", pinClass: "pin-networking" },
-    museum: { icon: "🏛️", pinClass: "pin-museum" },
+    artistic: { icon: "🎨", pinClass: "pin-artistic", rgb: [225, 29, 72] },
+    film: { icon: "🎬", pinClass: "pin-film", rgb: [124, 58, 237] },
+    academic: { icon: "🎓", pinClass: "pin-academic", rgb: [37, 99, 235] },
+    networking: { icon: "🤝", pinClass: "pin-networking", rgb: [5, 150, 105] },
+    museum: { icon: "🏛️", pinClass: "pin-museum", rgb: [217, 119, 6] },
   };
 
   const state = {
@@ -330,18 +461,27 @@
     meta: {},
     cantons: [],
     cantonByCode: new Map(),
+    cantonGeoJson: null,
     items: [],
+    itemById: new Map(),
     selectedCanton: null,
     selectedCategory: "all",
     selectedDate: null,
-    activePerks: new Set(), // "free", "museum-pass", "student", "free-evening"
+    activePerks: new Set(),
     searchQuery: "",
+
+    // Personal Trip List & Origin State
+    savedIds: [],
+    originKey: "lugano",
+    customGpsOrigin: null,
+    tripTitle: "",
 
     map: null,
     activeTileKey: "swisstopo-light",
     activeTileLayer: null,
     cantonGeoLayer: null,
     cantonLayerByCode: new Map(),
+    routeLayer: null,
     markersLayer: null,
     markerById: new Map(),
   };
@@ -358,13 +498,34 @@
     return state.cantonByCode.get(code)?.name || code;
   }
 
-  function buildSbbUrl(item) {
-    // Official SBB/CFF/FFS timetable compatibility deep-link pre-filling destination
-    const sbbLang = state.lang; // "en", "de", "fr", "it" all supported natively on sbb.ch!
+  function getActiveOrigin() {
+    if (state.originKey === "gps" && state.customGpsOrigin) {
+      return state.customGpsOrigin;
+    }
+    return SWISS_HUBS.find((h) => h.key === state.originKey) || SWISS_HUBS[0];
+  }
+
+  function cleanDestName(item) {
     const rawDest = item.city && item.city !== item.canton ? `${item.city}, ${item.venue}` : item.venue || item.city;
-    // Keep clean street/station or city destination without parenthetical notes
-    const cleaned = String(rawDest || "Bern").replace(/\([^)]*\)/g, "").trim();
-    return `https://www.sbb.ch/${sbbLang}/buying/pages/fahrplan/fahrplan.xhtml?nach=${encodeURIComponent(cleaned)}`;
+    return String(rawDest || "Bern").replace(/\([^)]*\)/g, "").trim();
+  }
+
+  function buildSbbUrl(item, fromStation = "") {
+    const sbbLang = state.lang;
+    const dest = cleanDestName(item);
+    const originParam = fromStation ? `von=${encodeURIComponent(fromStation)}&` : "";
+    return `https://www.sbb.ch/${sbbLang}/buying/pages/fahrplan/fahrplan.xhtml?${originParam}nach=${encodeURIComponent(dest)}`;
+  }
+
+  function haversineKm(lat1, lng1, lat2, lng2) {
+    const toRad = (deg) => (deg * Math.PI) / 180;
+    const R = 6371;
+    const dLat = toRad(lat2 - lat1);
+    const dLng = toRad(lng2 - lng1);
+    const a =
+      Math.sin(dLat / 2) ** 2 +
+      Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   }
 
   function matchesPerk(item, perk) {
@@ -397,6 +558,7 @@
   async function init() {
     initLang();
     initTheme();
+    initTripState();
     bindUI();
 
     try {
@@ -411,15 +573,31 @@
 
       state.meta = payload.meta || {};
       state.cantons = payload.cantons || [];
+      state.cantonGeoJson = geojson;
       state.items = payload.items || [];
+      state.itemById.clear();
+      for (const it of state.items) {
+        state.itemById.set(it.id, it);
+      }
       for (const c of state.cantons) {
         state.cantonByCode.set(c.code, c);
       }
 
+      // Prune any stale IDs no longer in dataset
+      state.savedIds = state.savedIds.filter((id) => state.itemById.has(id));
+      persistTripState();
+
+      populateOriginSelect();
       applyStaticTranslations();
       renderCantonQuickStrip();
       initLeafletMap(geojson);
       refreshAll();
+
+      // Auto-open Trip Modal if shared via ?trip=... URL
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("trip") && state.savedIds.length > 0) {
+        openTripModal();
+      }
     } catch (err) {
       console.error("Helvetia Pulse init error:", err);
       document.getElementById("events-list").innerHTML = `
@@ -471,6 +649,273 @@
     document.getElementById("theme-label").textContent = isDark ? tr.light : tr.dark;
   }
 
+  function initTripState() {
+    try {
+      const savedOrigin = localStorage.getItem("helvetia-trip-origin");
+      if (savedOrigin && SWISS_HUBS.some((h) => h.key === savedOrigin)) {
+        state.originKey = savedOrigin;
+      }
+      const savedTitle = localStorage.getItem("helvetia-trip-title");
+      if (savedTitle) {
+        state.tripTitle = savedTitle;
+      }
+      const params = new URLSearchParams(window.location.search);
+      const urlTrip = params.get("trip");
+      const urlOrigin = params.get("from");
+      if (urlOrigin && SWISS_HUBS.some((h) => h.key === urlOrigin)) {
+        state.originKey = urlOrigin;
+      }
+      if (urlTrip) {
+        state.savedIds = [...new Set(urlTrip.split(",").map((s) => s.trim()).filter(Boolean))];
+      } else {
+        const raw = localStorage.getItem("helvetia-trip-ids");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            state.savedIds = [...new Set(parsed.map(String))];
+          }
+        }
+      }
+    } catch (_) {
+      state.savedIds = [];
+    }
+  }
+
+  function persistTripState() {
+    try {
+      localStorage.setItem("helvetia-trip-ids", JSON.stringify(state.savedIds));
+      if (state.originKey !== "gps") {
+        localStorage.setItem("helvetia-trip-origin", state.originKey);
+      }
+      localStorage.setItem("helvetia-trip-title", state.tripTitle || "");
+    } catch (_) {
+      // Ignore storage quota errors
+    }
+  }
+
+  function populateOriginSelect() {
+    const sel = document.getElementById("trip-origin-select");
+    const opts = SWISS_HUBS.map(
+      (h) => `<option value="${escapeHtml(h.key)}" ${state.originKey === h.key ? "selected" : ""}>${escapeHtml(h.label)}</option>`
+    );
+    if (state.customGpsOrigin) {
+      opts.unshift(
+        `<option value="gps" ${state.originKey === "gps" ? "selected" : ""}>${escapeHtml(state.customGpsOrigin.label)}</option>`
+      );
+    }
+    sel.innerHTML = opts.join("");
+    document.getElementById("trip-title-input").value = state.tripTitle || "";
+  }
+
+  function toggleSavedItem(id) {
+    if (!state.itemById.has(id)) return;
+    const idx = state.savedIds.indexOf(id);
+    if (idx >= 0) {
+      state.savedIds.splice(idx, 1);
+    } else {
+      state.savedIds.push(id);
+    }
+    persistTripState();
+    updateTripBadge();
+    renderTripModalList();
+    refreshAll();
+  }
+
+  function updateTripBadge() {
+    const count = state.savedIds.length;
+    document.getElementById("trip-count-badge").textContent = String(count);
+    document.getElementById("open-trip-modal").classList.toggle("has-items", count > 0);
+  }
+
+  function openTripModal() {
+    renderTripModalList();
+    document.getElementById("trip-modal").classList.remove("hidden");
+  }
+
+  function optimizeTripOrder() {
+    if (state.savedIds.length < 2) return;
+    const origin = getActiveOrigin();
+    const remaining = state.savedIds.map((id) => state.itemById.get(id)).filter(Boolean);
+    const ordered = [];
+    let curLat = origin.lat;
+    let curLng = origin.lng;
+
+    while (remaining.length > 0) {
+      let bestIdx = 0;
+      let bestDist = Infinity;
+      for (let i = 0; i < remaining.length; i++) {
+        const d = haversineKm(curLat, curLng, remaining[i].lat, remaining[i].lng);
+        if (d < bestDist) {
+          bestDist = d;
+          bestIdx = i;
+        }
+      }
+      const chosen = remaining.splice(bestIdx, 1)[0];
+      ordered.push(chosen.id);
+      curLat = chosen.lat;
+      curLng = chosen.lng;
+    }
+
+    state.savedIds = ordered;
+    persistTripState();
+    renderTripModalList();
+    refreshAll();
+  }
+
+  function computeTripLegs() {
+    const origin = getActiveOrigin();
+    const stops = state.savedIds.map((id) => state.itemById.get(id)).filter(Boolean);
+    let totalKm = 0;
+    let prevLat = origin.lat;
+    let prevLng = origin.lng;
+    let prevSbb = origin.sbb;
+    let prevLabel = origin.label;
+
+    const legs = stops.map((item, idx) => {
+      const airKm = haversineKm(prevLat, prevLng, item.lat, item.lng);
+      // Approximate rail/road factor (~1.24x straight-line Alpine terrain)
+      const estKm = Math.max(1, Math.round(airKm * 1.24));
+      totalKm += estKm;
+      const leg = {
+        index: idx + 1,
+        item,
+        fromLabel: prevLabel,
+        fromSbb: prevSbb,
+        estKm,
+        sbbUrl: buildSbbUrl(item, prevSbb),
+      };
+      prevLat = item.lat;
+      prevLng = item.lng;
+      prevSbb = cleanDestName(item);
+      prevLabel = `${item.city} (${item.canton})`;
+      return leg;
+    });
+
+    return { origin, legs, totalKm };
+  }
+
+  function renderTripModalList() {
+    const tr = t();
+    const { origin, legs, totalKm } = computeTripLegs();
+    document.getElementById("trip-summary-bar").textContent = tr.tripSummary(legs.length, origin.label, totalKm);
+
+    const hasItems = legs.length > 0;
+    document.getElementById("trip-optimize-btn").disabled = legs.length < 2;
+    document.getElementById("trip-clear-btn").classList.toggle("hidden", !hasItems);
+    document.getElementById("share-trip-link-btn").disabled = !hasItems;
+    document.getElementById("export-trip-ics-btn").disabled = !hasItems;
+    document.getElementById("download-trip-pdf-btn").disabled = !hasItems;
+
+    const listEl = document.getElementById("trip-items-list");
+    if (!hasItems) {
+      listEl.innerHTML = `
+        <div class="trip-empty-state">
+          <h4>${escapeHtml(tr.tripEmptyTitle)}</h4>
+          <p>${escapeHtml(tr.tripEmptyBody)}</p>
+          <button class="trip-secondary-btn trip-sample-btn" type="button">${escapeHtml(tr.tripAddSample)}</button>
+        </div>
+      `;
+      const sampleBtn = listEl.querySelector(".trip-sample-btn");
+      if (sampleBtn) {
+        sampleBtn.addEventListener("click", () => {
+          const picks = [];
+          for (const cat of ["artistic", "film", "academic", "museum"]) {
+            const candidate = state.items.find((it) => it.category === cat && !(it.tags || []).includes("wikidata.org"));
+            if (candidate) picks.push(candidate.id);
+          }
+          state.savedIds = picks;
+          optimizeTripOrder();
+          updateTripBadge();
+          renderTripModalList();
+          refreshAll();
+        });
+      }
+      return;
+    }
+
+    listEl.innerHTML = legs
+      .map(
+        ({ index, item, fromLabel, estKm, sbbUrl }) => `
+        <div class="trip-stop-card">
+          <div class="trip-stop-left">
+            <span class="trip-step-num">${index}</span>
+            <div class="trip-stop-info">
+              <h4>${escapeHtml(item.title)}</h4>
+              <div class="trip-stop-meta">
+                <strong>${escapeHtml(item.city)} (${escapeHtml(item.canton)})</strong> · ${escapeHtml(item.venue)} · ${escapeHtml(item.date_label)}
+              </div>
+              <div class="trip-leg-bar">
+                <span>🚆 ${escapeHtml(fromLabel)} → ${escapeHtml(item.city)} (~${estKm} km)</span>
+                <a class="trip-leg-sbb" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tr.railBrand)} ↗</a>
+              </div>
+            </div>
+          </div>
+          <div class="trip-stop-controls">
+            <button class="trip-icon-btn" data-act="up" data-idx="${index - 1}" type="button" ${index === 1 ? "disabled" : ""} title="Move up">↑</button>
+            <button class="trip-icon-btn" data-act="down" data-idx="${index - 1}" type="button" ${index === legs.length ? "disabled" : ""} title="Move down">↓</button>
+            <button class="trip-icon-btn" data-act="remove" data-idx="${index - 1}" type="button" title="Remove">✕</button>
+          </div>
+        </div>
+      `
+      )
+      .join("");
+
+    listEl.querySelectorAll(".trip-icon-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.idx);
+        const act = btn.dataset.act;
+        if (act === "remove") {
+          state.savedIds.splice(idx, 1);
+        } else if (act === "up" && idx > 0) {
+          [state.savedIds[idx - 1], state.savedIds[idx]] = [state.savedIds[idx], state.savedIds[idx - 1]];
+        } else if (act === "down" && idx < state.savedIds.length - 1) {
+          [state.savedIds[idx + 1], state.savedIds[idx]] = [state.savedIds[idx], state.savedIds[idx + 1]];
+        }
+        persistTripState();
+        updateTripBadge();
+        renderTripModalList();
+        refreshAll();
+      });
+    });
+  }
+
+  function renderTripRouteOnMap() {
+    if (!state.routeLayer) return;
+    state.routeLayer.clearLayers();
+    if (!state.savedIds.length) return;
+
+    const tr = t();
+    const { origin, legs } = computeTripLegs();
+    if (!legs.length) return;
+
+    const coords = [[origin.lat, origin.lng], ...legs.map((l) => [l.item.lat, l.item.lng])];
+
+    // Subtle white halo + crisp Swiss-red dashed route line
+    L.polyline(coords, {
+      color: "#ffffff",
+      weight: 5.5,
+      opacity: 0.75,
+      interactive: false,
+    }).addTo(state.routeLayer);
+
+    L.polyline(coords, {
+      color: "#d91f18",
+      weight: 3,
+      dashArray: "7 6",
+      opacity: 0.95,
+      interactive: false,
+    }).addTo(state.routeLayer);
+
+    // Departure Station Marker
+    const originIcon = L.divIcon({
+      className: "pulse-marker-wrap",
+      html: `<div class="origin-marker-pill">🏠 ${escapeHtml(tr.tripStartPin)}: ${escapeHtml(origin.sbb)}</div>`,
+      iconSize: [120, 26],
+      iconAnchor: [60, 13],
+    });
+    L.marker([origin.lat, origin.lng], { icon: originIcon, zIndexOffset: 900 }).addTo(state.routeLayer);
+  }
+
   function applyStaticTranslations() {
     const tr = t();
     document.getElementById("i18n-swiss-tag").textContent = tr.swissTag;
@@ -482,6 +927,7 @@
 
     document.getElementById("i18n-cat-all").textContent = tr.catAll;
     document.getElementById("i18n-cat-artistic").textContent = tr.catArt;
+    document.getElementById("i18n-cat-film").textContent = tr.catFilm;
     document.getElementById("i18n-cat-academic").textContent = tr.catAca;
     document.getElementById("i18n-cat-networking").textContent = tr.catNet;
     document.getElementById("i18n-cat-museum").textContent = tr.catMus;
@@ -496,6 +942,7 @@
     document.getElementById("clear-canton-btn").textContent = tr.backAllCh;
 
     document.getElementById("i18n-leg-art").textContent = tr.legArt;
+    document.getElementById("i18n-leg-film").textContent = tr.legFilm;
     document.getElementById("i18n-leg-aca").textContent = tr.legAca;
     document.getElementById("i18n-leg-net").textContent = tr.legNet;
     document.getElementById("i18n-leg-mus").textContent = tr.legMus;
@@ -504,9 +951,24 @@
     document.getElementById("i18n-footer-made").textContent = tr.madeBy;
     document.getElementById("i18n-footer-meta").textContent = tr.footerMeta;
 
+    // Trip Builder Modal Translations
+    document.getElementById("i18n-trip-btn").textContent = tr.tripBtn;
+    document.getElementById("i18n-trip-eyebrow").textContent = tr.tripEyebrow;
+    document.getElementById("trip-modal-heading").textContent = tr.tripHeading;
+    document.getElementById("i18n-trip-origin-label").textContent = tr.tripOriginLabel;
+    document.getElementById("i18n-trip-title-label").textContent = tr.tripTitleLabel;
+    document.getElementById("trip-title-input").placeholder = tr.tripTitlePlaceholder;
+    document.getElementById("trip-optimize-btn").textContent = tr.tripOptimize;
+    document.getElementById("trip-clear-btn").textContent = tr.tripClear;
+    document.getElementById("share-trip-link-btn").textContent = tr.tripShare;
+    document.getElementById("export-trip-ics-btn").textContent = tr.tripExportIcs;
+    document.getElementById("download-trip-pdf-btn").textContent = tr.tripDownloadPdf;
+
+    updateTripBadge();
     syncThemeButton();
     renderAgentHeader();
     renderDailyRibbon();
+    renderTripModalList();
   }
 
   function bindUI() {
@@ -585,12 +1047,100 @@
       setMapTileStyle(btn.dataset.style);
     });
 
+    // Agent Modal
     const modal = document.getElementById("agent-modal");
     document.getElementById("open-agent-modal").addEventListener("click", () => modal.classList.remove("hidden"));
     document.getElementById("close-agent-modal").addEventListener("click", () => modal.classList.add("hidden"));
     modal.addEventListener("click", (e) => {
       if (e.target === modal) modal.classList.add("hidden");
     });
+
+    // Trip Builder & PDF Modal
+    const tripModal = document.getElementById("trip-modal");
+    document.getElementById("open-trip-modal").addEventListener("click", openTripModal);
+    document.getElementById("close-trip-modal").addEventListener("click", () => tripModal.classList.add("hidden"));
+    tripModal.addEventListener("click", (e) => {
+      if (e.target === tripModal) tripModal.classList.add("hidden");
+    });
+
+    document.getElementById("trip-origin-select").addEventListener("change", (e) => {
+      state.originKey = e.target.value;
+      persistTripState();
+      renderTripModalList();
+      renderTripRouteOnMap();
+    });
+
+    document.getElementById("trip-gps-btn").addEventListener("click", () => {
+      if (!navigator.geolocation) return;
+      const gpsBtn = document.getElementById("trip-gps-btn");
+      gpsBtn.textContent = "⏳…";
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          gpsBtn.textContent = "📍 GPS";
+          const lat = pos.coords.latitude;
+          const lng = pos.coords.longitude;
+          // Find nearest Swiss hub for clean SBB station naming
+          let nearest = SWISS_HUBS[0];
+          let minD = Infinity;
+          for (const h of SWISS_HUBS) {
+            const d = haversineKm(lat, lng, h.lat, h.lng);
+            if (d < minD) {
+              minD = d;
+              nearest = h;
+            }
+          }
+          state.customGpsOrigin = {
+            key: "gps",
+            label: `GPS · Near ${nearest.label}`,
+            sbb: nearest.sbb,
+            canton: nearest.canton,
+            lat,
+            lng,
+          };
+          state.originKey = "gps";
+          populateOriginSelect();
+          renderTripModalList();
+          renderTripRouteOnMap();
+        },
+        () => {
+          gpsBtn.textContent = "📍 GPS";
+        },
+        { timeout: 8000 }
+      );
+    });
+
+    document.getElementById("trip-title-input").addEventListener("input", (e) => {
+      state.tripTitle = e.target.value;
+      persistTripState();
+    });
+
+    document.getElementById("trip-optimize-btn").addEventListener("click", optimizeTripOrder);
+
+    document.getElementById("trip-clear-btn").addEventListener("click", () => {
+      state.savedIds = [];
+      persistTripState();
+      updateTripBadge();
+      renderTripModalList();
+      refreshAll();
+    });
+
+    document.getElementById("share-trip-link-btn").addEventListener("click", () => {
+      if (!state.savedIds.length) return;
+      const url = new URL(window.location.href);
+      url.searchParams.set("trip", state.savedIds.join(","));
+      if (state.originKey && state.originKey !== "gps") {
+        url.searchParams.set("from", state.originKey);
+      }
+      navigator.clipboard?.writeText(url.toString());
+      const btn = document.getElementById("share-trip-link-btn");
+      btn.textContent = t().tripCopied;
+      setTimeout(() => {
+        btn.textContent = t().tripShare;
+      }, 2000);
+    });
+
+    document.getElementById("export-trip-ics-btn").addEventListener("click", downloadCombinedTripICS);
+    document.getElementById("download-trip-pdf-btn").addEventListener("click", downloadTripPdf);
   }
 
   function renderAgentHeader() {
@@ -754,7 +1304,23 @@
       }).addTo(map);
     }
 
+    state.routeLayer = L.layerGroup().addTo(map);
     state.markersLayer = L.layerGroup().addTo(map);
+
+    map.on("popupopen", (ev) => {
+      const el = ev.popup.getElement();
+      if (!el) return;
+      const saveBtn = el.querySelector(".popup-save-btn");
+      if (saveBtn) {
+        saveBtn.addEventListener("click", () => {
+          const id = saveBtn.dataset.id;
+          toggleSavedItem(id);
+          const isNowSaved = state.savedIds.includes(id);
+          saveBtn.classList.toggle("saved", isNowSaved);
+          saveBtn.textContent = isNowSaved ? t().btnSaved : t().btnSave;
+        });
+      }
+    });
 
     map.on("click", () => {
       if (state.selectedCanton) {
@@ -885,6 +1451,7 @@
   function categoryBadgeLabel(cat) {
     const tr = t();
     if (cat === "artistic") return tr.badgeArt;
+    if (cat === "film") return tr.badgeFilm;
     if (cat === "academic") return tr.badgeAca;
     if (cat === "networking") return tr.badgeNet;
     if (cat === "museum") return tr.badgeMus;
@@ -894,12 +1461,13 @@
   function refreshAll() {
     const tr = t();
     const baseItems = state.items.filter((it) => matchesFilters(it, true, false));
-    const counts = { all: baseItems.length, artistic: 0, academic: 0, networking: 0, museum: 0 };
+    const counts = { all: baseItems.length, artistic: 0, film: 0, academic: 0, networking: 0, museum: 0 };
     for (const it of baseItems) {
       if (counts[it.category] !== undefined) counts[it.category]++;
     }
     document.getElementById("count-all").textContent = counts.all;
     document.getElementById("count-artistic").textContent = counts.artistic;
+    document.getElementById("count-film").textContent = counts.film;
     document.getElementById("count-academic").textContent = counts.academic;
     document.getElementById("count-networking").textContent = counts.networking;
     document.getElementById("count-museum").textContent = counts.museum;
@@ -908,6 +1476,7 @@
 
     document.getElementById("stat-total").textContent = filtered.length;
     document.getElementById("stat-artistic").textContent = filtered.filter((i) => i.category === "artistic").length;
+    document.getElementById("stat-film").textContent = filtered.filter((i) => i.category === "film").length;
     document.getElementById("stat-academic").textContent = filtered.filter((i) => i.category === "academic").length;
     document.getElementById("stat-networking").textContent = filtered.filter((i) => i.category === "networking").length;
     document.getElementById("stat-museum").textContent = filtered.filter((i) => i.category === "museum").length;
@@ -940,6 +1509,7 @@
 
     updateHudDefault();
     styleCantonPolygons();
+    renderTripRouteOnMap();
     renderMapMarkers(filtered);
     renderFeedCards(filtered);
   }
@@ -947,6 +1517,7 @@
   function renderMapMarkers(items) {
     if (!state.markersLayer) return;
     const tr = t();
+    const origin = getActiveOrigin();
     state.markersLayer.clearLayers();
     state.markerById.clear();
 
@@ -963,10 +1534,14 @@
       const lat = item.lat + Math.sin(angle) * offsetRadius;
       const lng = item.lng + Math.cos(angle) * offsetRadius;
 
+      const savedOrderIdx = state.savedIds.indexOf(item.id);
+      const isSaved = savedOrderIdx >= 0;
+      const orderBadgeHtml = isSaved ? `<b class="pin-order-badge">${savedOrderIdx + 1}</b>` : "";
+
       const styleMeta = CATEGORY_STYLE[item.category] || CATEGORY_STYLE.artistic;
       const icon = L.divIcon({
         className: "pulse-marker-wrap",
-        html: `<div class="pulse-pin ${styleMeta.pinClass}"><span>${styleMeta.icon}</span></div>`,
+        html: `<div class="pulse-pin ${styleMeta.pinClass}"><span>${styleMeta.icon}</span>${orderBadgeHtml}</div>`,
         iconSize: [28, 28],
         iconAnchor: [14, 28],
         popupAnchor: [0, -26],
@@ -977,7 +1552,7 @@
           ? `<p><strong>🎟 ${escapeHtml(tr.popupEntry)}:</strong> ${escapeHtml(item.museum_details.general_entrance)}</p>`
           : `<p><strong>🎟 ${escapeHtml(tr.popupEntry)}:</strong> ${escapeHtml(item.price)}</p>`;
 
-      const sbbUrl = buildSbbUrl(item);
+      const sbbUrl = buildSbbUrl(item, isSaved ? origin.sbb : "");
       const popupHtml = `
         <div class="map-popup">
           <span class="cat-badge ${escapeHtml(item.category)}">${escapeHtml(categoryBadgeLabel(item.category))}</span>
@@ -986,13 +1561,16 @@
           <p>🕒 ${escapeHtml(item.date_label)}</p>
           ${admissionLine}
           <div class="popup-btns">
+            <button class="popup-save-btn ${isSaved ? "saved" : ""}" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(isSaved ? tr.btnSaved : tr.btnSave)}</button>
             <a class="popup-sbb" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer">🚆 ${escapeHtml(tr.railBrand)}</a>
             <a class="popup-cta" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tr.btnOfficial)}</a>
           </div>
         </div>
       `;
 
-      const marker = L.marker([lat, lng], { icon }).bindPopup(popupHtml, { maxWidth: 310 });
+      const marker = L.marker([lat, lng], { icon, zIndexOffset: isSaved ? 600 : 0 }).bindPopup(popupHtml, {
+        maxWidth: 325,
+      });
       marker.addTo(state.markersLayer);
       state.markerById.set(item.id, marker);
     }
@@ -1013,7 +1591,6 @@
     const sorted = [...items].sort((a, b) => {
       if (a.category !== "museum" && b.category === "museum") return -1;
       if (a.category === "museum" && b.category !== "museum") return 1;
-      // Keep flagship hand-curated museums above generic Wikidata entries
       const aWiki = (a.tags || []).includes("wikidata.org") ? 1 : 0;
       const bWiki = (b.tags || []).includes("wikidata.org") ? 1 : 0;
       if (aWiki !== bWiki) return aWiki - bWiki;
@@ -1024,6 +1601,10 @@
 
     feed.querySelectorAll(".canton-loc-btn").forEach((btn) => {
       btn.addEventListener("click", () => selectCanton(btn.dataset.canton));
+    });
+
+    feed.querySelectorAll(".save-trip-btn").forEach((btn) => {
+      btn.addEventListener("click", () => toggleSavedItem(btn.dataset.id));
     });
 
     feed.querySelectorAll(".map-fly-btn").forEach((btn) => {
@@ -1048,7 +1629,9 @@
 
   function renderCardHtml(item) {
     const tr = t();
-    const sbbUrl = buildSbbUrl(item);
+    const isSaved = state.savedIds.includes(item.id);
+    const origin = getActiveOrigin();
+    const sbbUrl = buildSbbUrl(item, isSaved ? origin.sbb : "");
     const museumHtml =
       item.category === "museum" && item.museum_details
         ? `
@@ -1104,6 +1687,7 @@
             ${(item.tags || []).map((tag) => `<span class="tag-chip">${escapeHtml(tag)}</span>`).join("")}
           </div>
           <div class="card-btns">
+            <button class="save-trip-btn ${isSaved ? "saved" : ""}" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(isSaved ? tr.btnSaved : tr.btnSave)}</button>
             <a class="sbb-btn" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer" title="Open SBB/CFF/FFS timetable to ${escapeHtml(item.city)}">🚆 ${escapeHtml(tr.railBrand)}</a>
             <button class="map-fly-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnMap)}</button>
             <button class="cal-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnCal)}</button>
@@ -1133,15 +1717,356 @@
       "END:VCALENDAR",
     ].join("\r\n");
 
-    const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+    triggerBlobDownload(ics, "text/calendar;charset=utf-8", `${item.id}.ics`);
+  }
+
+  function downloadCombinedTripICS() {
+    const { legs } = computeTripLegs();
+    if (!legs.length) return;
+    const events = legs.map(({ item }) => {
+      const startRaw = (item.start_date || "2026-12-01").replace(/-/g, "");
+      const endRaw = (item.end_date || item.start_date || "2026-12-01").replace(/-/g, "");
+      return [
+        "BEGIN:VEVENT",
+        `UID:${item.id}@helvetia-pulse.ch`,
+        `DTSTART;VALUE=DATE:${startRaw}`,
+        `DTEND;VALUE=DATE:${endRaw}`,
+        `SUMMARY:${item.title} (${item.canton})`,
+        `LOCATION:${item.venue}, ${item.city}, Switzerland`,
+        `DESCRIPTION:${(item.summary || "").replace(/\n/g, " ")} — ${item.url}`,
+        `URL:${item.url}`,
+        "END:VEVENT",
+      ].join("\r\n");
+    });
+
+    const ics = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//Helvetia Pulse//Swiss Trip Route//EN",
+      ...events,
+      "END:VCALENDAR",
+    ].join("\r\n");
+    triggerBlobDownload(ics, "text/calendar;charset=utf-8", "helvetia-pulse-trip.ics");
+  }
+
+  function triggerBlobDownload(content, mime, filename) {
+    const blob = new Blob([content], { type: mime });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `${item.id}.ics`;
+    a.download = filename;
     document.body.appendChild(a);
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
+  }
+
+  // ==================== VECTOR SWISS PDF GENERATOR (jsPDF) ====================
+  function pdfSafe(str) {
+    return String(str ?? "")
+      .replace(/[–—]/g, "-")
+      .replace(/[→➔]/g, "->")
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/…/g, "...")
+      .replace(/ı/g, "i")
+      .replace(/İ/g, "I")
+      .replace(/ğ/g, "g")
+      .replace(/Ğ/g, "G")
+      .replace(/ş/g, "s")
+      .replace(/Ş/g, "S")
+      // Keep WinAnsi / Latin-1 printable characters (accents ü, ö, ä, é, è, à, ç, ·, etc.), strip emojis
+      .replace(/[^\x20-\x7E\xA0-\xFF]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function drawSwissVectorMapOnPdf(doc, boxX, boxY, boxW, boxH, origin, legs) {
+    // Framed cartographic overview box
+    doc.setFillColor(246, 248, 252);
+    doc.setDrawColor(203, 213, 225);
+    doc.setLineWidth(0.35);
+    doc.roundedRect(boxX, boxY, boxW, boxH, 2.5, 2.5, "FD");
+
+    // Swiss WGS84 bounding box with cos(46.8 deg) aspect ratio preservation
+    const minLng = 5.88;
+    const maxLng = 10.56;
+    const minLat = 45.78;
+    const maxLat = 47.84;
+    const cosLat = Math.cos((46.81 * Math.PI) / 180);
+
+    const geoW = (maxLng - minLng) * cosLat;
+    const geoH = maxLat - minLat;
+    const padX = 8;
+    const padY = 6;
+    const availW = boxW - padX * 2;
+    const availH = boxH - padY * 2;
+    const scale = Math.min(availW / geoW, availH / geoH);
+    const drawW = geoW * scale;
+    const drawH = geoH * scale;
+    const offsetX = boxX + (boxW - drawW) / 2;
+    const offsetY = boxY + (boxH - drawH) / 2;
+
+    const project = (lat, lng) => [
+      offsetX + (lng - minLng) * cosLat * scale,
+      offsetY + (maxLat - lat) * scale,
+    ];
+
+    // Render 26 Swiss Canton outlines from loaded GeoJSON
+    if (state.cantonGeoJson && Array.isArray(state.cantonGeoJson.features)) {
+      doc.setDrawColor(203, 213, 225);
+      doc.setFillColor(255, 255, 255);
+      doc.setLineWidth(0.22);
+
+      for (const feat of state.cantonGeoJson.features) {
+        const geom = feat.geometry;
+        if (!geom) continue;
+        const polys = geom.type === "Polygon" ? [geom.coordinates] : geom.type === "MultiPolygon" ? geom.coordinates : [];
+        for (const poly of polys) {
+          const outer = poly[0];
+          if (!outer || outer.length < 4) continue;
+          const step = Math.max(1, Math.floor(outer.length / 55));
+          const pts = [];
+          for (let i = 0; i < outer.length; i += step) {
+            pts.push(project(outer[i][1], outer[i][0]));
+          }
+          if (pts.length < 3) continue;
+          const deltas = [];
+          for (let i = 1; i < pts.length; i++) {
+            deltas.push([pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]]);
+          }
+          doc.lines(deltas, pts[0][0], pts[0][1], [1, 1], "FD", true);
+        }
+      }
+    }
+
+    // Caption in top-left of map box
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(6.8);
+    doc.setTextColor(100, 116, 139);
+    doc.text("SWISS ROUTE OVERVIEW (26 CANTONS)", boxX + 3.5, boxY + 4.8);
+
+    // Draw connected crimson route segments: Origin -> Stop 1 -> Stop 2 ...
+    const allPts = [
+      { pt: project(origin.lat, origin.lng), label: pdfSafe(origin.sbb), isOrigin: true, num: 0 },
+      ...legs.map((l) => ({
+        pt: project(l.item.lat, l.item.lng),
+        label: pdfSafe(l.item.city),
+        isOrigin: false,
+        num: l.index,
+      })),
+    ];
+
+    doc.setDrawColor(217, 31, 24);
+    doc.setLineWidth(0.75);
+    for (let i = 1; i < allPts.length; i++) {
+      doc.line(allPts[i - 1].pt[0], allPts[i - 1].pt[1], allPts[i].pt[0], allPts[i].pt[1]);
+    }
+
+    // Plot Origin & Numbered Stop Nodes
+    for (const node of allPts) {
+      const [px, py] = node.pt;
+      if (node.isOrigin) {
+        doc.setFillColor(15, 23, 42);
+        doc.setDrawColor(255, 255, 255);
+        doc.setLineWidth(0.5);
+        doc.circle(px, py, 2.5, "FD");
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(5.5);
+        doc.setTextColor(255, 255, 255);
+        doc.text("S", px, py + 0.65, { align: "center" });
+
+        doc.setFontSize(6.6);
+        doc.setTextColor(15, 23, 42);
+        doc.text(`Start: ${node.label}`, px + 3.2, py + 0.8);
+      } else {
+        doc.setFillColor(217, 31, 24);
+        doc.setDrawColor(255, 255, 255);
+        doc.setLineWidth(0.45);
+        doc.circle(px, py, 2.5, "FD");
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(5.8);
+        doc.setTextColor(255, 255, 255);
+        doc.text(String(node.num), px, py + 0.7, { align: "center" });
+      }
+    }
+  }
+
+  function downloadTripPdf() {
+    const { origin, legs, totalKm } = computeTripLegs();
+    if (!legs.length) return;
+
+    const jspdfNs = window.jspdf;
+    if (!jspdfNs || !jspdfNs.jsPDF) {
+      window.print();
+      return;
+    }
+
+    const tr = t();
+    const doc = new jspdfNs.jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
+    const pageW = 210;
+    const pageH = 297;
+    const margin = 14;
+    const contentW = pageW - margin * 2;
+
+    // 1. Swiss Crimson Top Banner
+    doc.setFillColor(217, 31, 24);
+    doc.rect(0, 0, pageW, 30, "F");
+
+    // Swiss Emblem Vector Square + Cross
+    doc.setFillColor(255, 255, 255);
+    doc.roundedRect(margin, 6.5, 11, 11, 2, 2, "F");
+    doc.setFillColor(217, 31, 24);
+    doc.rect(margin + 2.5, 10.7, 6, 2.6, "F");
+    doc.rect(margin + 4.2, 9, 2.6, 6, "F");
+
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(7.5);
+    doc.setTextColor(255, 228, 228);
+    doc.text("HELVETIA PULSE  |  26 SWISS CANTONS CULTURAL & ACADEMIC ATLAS", margin + 14.5, 10.2);
+
+    const rawTitle = (state.tripTitle || "").trim() || tr.tripHeading;
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(14.5);
+    doc.setTextColor(255, 255, 255);
+    doc.text(pdfSafe(rawTitle).slice(0, 62), margin + 14.5, 16.8);
+
+    const todayNice = new Date().toLocaleDateString(tr.locale, {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+    });
+    const subMeta = `Departure: ${pdfSafe(origin.label)}   |   Stops: ${legs.length}   |   Est. Distance: ~${totalKm} km   |   Generated: ${pdfSafe(todayNice)}`;
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(8);
+    doc.setTextColor(255, 242, 242);
+    doc.text(subMeta, margin, 25.2);
+
+    // 2. Vector Cartographic Route Map Panel
+    let cursorY = 35;
+    drawSwissVectorMapOnPdf(doc, margin, cursorY, contentW, 54, origin, legs);
+    cursorY += 60;
+
+    // 3. Numbered Leg-by-Leg Itinerary Cards
+    for (const leg of legs) {
+      const { index, item, fromLabel, estKm, sbbUrl } = leg;
+      const catMeta = CATEGORY_STYLE[item.category] || CATEGORY_STYLE.artistic;
+
+      const titleLines = doc.splitTextToSize(`${index}. ${pdfSafe(item.title)}`, contentW - 44);
+      const summaryLines = doc.splitTextToSize(pdfSafe(item.summary), contentW - 12);
+      const admText =
+        item.category === "museum" && item.museum_details
+          ? `${pdfSafe(item.museum_details.general_entrance)}  |  ${pdfSafe(item.museum_details.opening_hours)}`
+          : `Admission: ${pdfSafe(item.price)}`;
+      const admLines = doc.splitTextToSize(admText, contentW - 12);
+
+      const cardH =
+        16 +
+        titleLines.length * 4.8 +
+        summaryLines.length * 3.9 +
+        admLines.length * 3.8 +
+        10;
+
+      if (cursorY + cardH > pageH - 18) {
+        doc.addPage();
+        cursorY = 16;
+      }
+
+      // Card background & border
+      doc.setFillColor(255, 255, 255);
+      doc.setDrawColor(226, 232, 240);
+      doc.setLineWidth(0.35);
+      doc.roundedRect(margin, cursorY, contentW, cardH, 2.2, 2.2, "FD");
+
+      // Category left accent bar
+      doc.setFillColor(catMeta.rgb[0], catMeta.rgb[1], catMeta.rgb[2]);
+      doc.rect(margin, cursorY + 2, 2.2, cardH - 4, "F");
+
+      let innerY = cursorY + 5.8;
+
+      // Top badge line: Category + Canton/City + Dates
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(7.2);
+      doc.setTextColor(catMeta.rgb[0], catMeta.rgb[1], catMeta.rgb[2]);
+      const pillLabel = `${pdfSafe(categoryBadgeLabel(item.category)).toUpperCase()}  |  ${pdfSafe(item.canton)} - ${pdfSafe(item.city)}`;
+      doc.text(pillLabel, margin + 5, innerY);
+
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(7.2);
+      doc.setTextColor(100, 116, 139);
+      doc.text(pdfSafe(item.date_label), pageW - margin - 4, innerY, { align: "right" });
+
+      innerY += 5.2;
+
+      // Stop Title
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(10.5);
+      doc.setTextColor(15, 23, 42);
+      doc.text(titleLines, margin + 5, innerY);
+      innerY += titleLines.length * 4.8 + 0.6;
+
+      // Venue line
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(7.8);
+      doc.setTextColor(71, 85, 105);
+      doc.text(`Venue: ${pdfSafe(item.venue)}`, margin + 5, innerY);
+      innerY += 4.2;
+
+      // Summary
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(7.8);
+      doc.setTextColor(51, 65, 85);
+      doc.text(summaryLines, margin + 5, innerY);
+      innerY += summaryLines.length * 3.9 + 0.8;
+
+      // Admission / Museum Pass strip
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(7.4);
+      doc.setTextColor(100, 116, 139);
+      doc.text(admLines, margin + 5, innerY);
+      innerY += admLines.length * 3.8 + 2.2;
+
+      // Transit Leg + Clickable SBB & Official URLs
+      doc.setDrawColor(241, 245, 249);
+      doc.setLineWidth(0.25);
+      doc.line(margin + 5, innerY - 2.6, pageW - margin - 4, innerY - 2.6);
+
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(7.5);
+      doc.setTextColor(217, 31, 24);
+      const legText = `Leg ${index}: ${pdfSafe(fromLabel)} -> ${pdfSafe(item.city)} (~${estKm} km)  [${tr.railBrand} Timetable]`;
+      doc.textWithLink(legText, margin + 5, innerY + 1, { url: sbbUrl });
+
+      if (item.url && /^https?:\/\//i.test(item.url)) {
+        doc.setTextColor(37, 99, 235);
+        const offLabel = "[Official Page ->]";
+        const wOff = doc.getTextWidth(offLabel);
+        doc.textWithLink(offLabel, pageW - margin - 4 - wOff, innerY + 1, { url: item.url });
+      }
+
+      cursorY += cardH + 4.2;
+    }
+
+    // 4. Stamp Page Footers
+    const totalPages = doc.getNumberOfPages();
+    for (let p = 1; p <= totalPages; p++) {
+      doc.setPage(p);
+      doc.setDrawColor(226, 232, 240);
+      doc.setLineWidth(0.25);
+      doc.line(margin, pageH - 11, pageW - margin, pageH - 11);
+
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(7.2);
+      doc.setTextColor(100, 116, 139);
+      doc.text(
+        "Helvetia Pulse  |  https://pinar-eldemir.github.io/helvetia-pulse/  |  Made by Pinar Eldemir",
+        margin,
+        pageH - 6.8
+      );
+      doc.text(`Page ${p} / ${totalPages}`, pageW - margin, pageH - 6.8, { align: "right" });
+    }
+
+    doc.save("helvetia-pulse-itinerary.pdf");
   }
 
   function escapeHtml(str) {

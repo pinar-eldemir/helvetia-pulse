@@ -12,9 +12,10 @@ Helvetia Pulse combines an official **`swisstopo` WMTS + Leaflet 1.9.4 geographi
 
 ---
 
-## ✨ Key Features (v2.0)
+## ✨ Key Features (v2.1)
 
-- **🗺️ Official `swisstopo` Cartography:** Switch seamlessly between `swisstopo` Light, `swisstopo` Color, and Dark Atlas tiles with interactive 26-canton WGS84 boundaries and geolocated pins.
+- **🗺️ Personal Swiss Trip Builder & Vector PDF Itinerary:** Save favorite events & museums (`☆ Save`), pick your **starting Swiss station/city** (or live GPS), auto-optimize your geographic route across cantons, preview the connected route line on the map, and **download a vector Swiss PDF dossier** (`helvetia-pulse-itinerary.pdf`) with a 26-canton route map and clickable leg-by-leg `SBB / CFF / FFS` links.
+- **🏔️ Official `swisstopo` Cartography:** Switch seamlessly between `swisstopo` Light, `swisstopo` Color, and Dark Atlas tiles with interactive 26-canton WGS84 boundaries and geolocated pins.
 - **🌐 4-Language Swiss Interface (`EN · DE · FR · IT`):** Full interface and canton localization across English, Deutsch, Français, and Italiano.
 - **🚆 SBB / CFF / FFS One-Click Train Routing:** Every card and map popup links directly to the SBB timetable (`sbb.ch/{lang}/...`) pre-filled with the venue and city in your active language.
 - **🎫 Smart Swiss Admission & Pass Filters:** Multi-select filters for **Free Entry**, **Swiss Museum Pass / Raiffeisen**, **Student / Under-26**, and **Free Evening Hours**, alongside a 14-day Daily Schedule Ribbon (respecting weekly museum closing days) and `.ics` calendar export.
@@ -22,12 +23,13 @@ Helvetia Pulse combines an official **`swisstopo` WMTS + Leaflet 1.9.4 geographi
 
 ---
 
-## 🏛️ Four Curated Pillars Across All 26 Cantons
+## 🏛️ Five Curated Pillars Across All 26 Cantons
 
 1. **🎨 Artistic Events:** Exhibitions, vernissages, light-art festivals, symphony & contemporary art showcases.
-2. **🎓 Academic Events:** Public lectures, scientific congresses, and symposia across USI, ETH Zürich, EPFL, UZH, UNIGE, UNIL, UniBern, UniBasel, HSG, IHEID, SNSF, and SAGW.
-3. **🤝 Networking Events:** Startup pitches, Venture Kick / Innosuisse briefings, Impact Hub apéros, foraus policy salons & builder meetups.
-4. **🏛️ Museums (Events & General Entrances):** Dual-view cards displaying **general admission prices in CHF, Swiss Museum Pass acceptance & opening hours** alongside **current special exhibitions and guided tours**.
+2. **🎬 Film & Festivals:** Free film screenings, university ciné-clubs (ETH/UZH Filmstelle, UNIGE CCU, USI Lugano), Cinémathèque suisse, and major Swiss film festivals (Locarno, Solothurn, Winterthur Kurzfilmtage, Visions du Réel, FIFDH, FIFF, Castellinaria).
+3. **🎓 Academic Events:** Public lectures, scientific congresses, and symposia across USI, ETH Zürich, EPFL, UZH, UNIGE, UNIL, UniBern, UniBasel, HSG, IHEID, SNSF, and SAGW.
+4. **🤝 Networking Events:** Startup pitches, Venture Kick / Innosuisse briefings, Impact Hub apéros, foraus policy salons & builder meetups.
+5. **🏛️ Museums (Events & General Entrances):** Dual-view cards displaying **general admission prices in CHF, Swiss Museum Pass acceptance & opening hours** alongside **current special exhibitions and guided tours**.
 
 ---
 

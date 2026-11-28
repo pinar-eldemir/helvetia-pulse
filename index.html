@@ -14,11 +14,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
 
-  <!-- Leaflet 1.9.4 Real Map Engine -->
+  <!-- Leaflet 1.9.4 Real Map Engine + jsPDF 2.5.2 Vector PDF Engine -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <link rel="stylesheet" href="styles.css" />
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js" crossorigin="anonymous" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -42,6 +43,13 @@
     </div>
 
     <div class="topbar-right">
+      <!-- Personal Cultural Trip & PDF Builder Trigger -->
+      <button id="open-trip-modal" class="trip-pill-btn" type="button" title="Build your Swiss itinerary, pick departure city &amp; download PDF">
+        <span class="trip-pill-icon">★</span>
+        <span id="i18n-trip-btn">My Trip PDF</span>
+        <span class="trip-count-badge" id="trip-count-badge">0</span>
+      </button>
+
       <!-- 4-Language Swiss Switcher (EN · DE · FR · IT) -->
       <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Interface language">
         <button class="lang-btn active" data-lang="en" type="button" title="English">EN</button>
@@ -97,6 +105,11 @@
         <span class="cat-swatch swatch-artistic"></span>
         <span id="i18n-cat-artistic">Artistic Events</span>
         <span class="tab-badge" id="count-artistic">0</span>
+      </button>
+      <button class="cat-tab" data-category="film" type="button">
+        <span class="cat-swatch swatch-film"></span>
+        <span id="i18n-cat-film">Film &amp; Festivals</span>
+        <span class="tab-badge" id="count-film">0</span>
       </button>
       <button class="cat-tab" data-category="academic" type="button">
         <span class="cat-swatch swatch-academic"></span>
@@ -165,6 +178,7 @@
         <div class="map-bottom-dock">
           <div class="pin-legend">
             <span><i class="pin-dot swatch-artistic"></i><span id="i18n-leg-art">Artistic</span> (<b id="stat-artistic">0</b>)</span>
+            <span><i class="pin-dot swatch-film"></i><span id="i18n-leg-film">Film</span> (<b id="stat-film">0</b>)</span>
             <span><i class="pin-dot swatch-academic"></i><span id="i18n-leg-aca">Academic</span> (<b id="stat-academic">0</b>)</span>
             <span><i class="pin-dot swatch-networking"></i><span id="i18n-leg-net">Networking</span> (<b id="stat-networking">0</b>)</span>
             <span><i class="pin-dot swatch-museum"></i><span id="i18n-leg-mus">Museums</span> (<b id="stat-museum">0</b>)</span>
@@ -253,6 +267,58 @@
             <span>Monitored Swiss Portals &amp; Open Data Feeds:</span>
             <div id="agent-sources-list" class="tags-wrap"></div>
           </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Personal Swiss Trip Planner & Vector PDF Export Modal -->
+  <div id="trip-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="trip-modal-heading">
+    <div class="modal-dialog trip-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="hud-eyebrow" id="i18n-trip-eyebrow">SWISS CULTURAL &amp; ACADEMIC TRIP BUILDER</span>
+          <h3 id="trip-modal-heading">My Swiss Itinerary &amp; PDF Dossier</h3>
+        </div>
+        <button id="close-trip-modal" class="close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-content trip-modal-body">
+        <!-- Step 1 & 2 Controls: Choose Departure Location + Custom Dossier Title -->
+        <div class="trip-controls-grid">
+          <div class="trip-field">
+            <label for="trip-origin-select" id="i18n-trip-origin-label">📍 Starting Location (Departure Station / City)</label>
+            <div class="trip-origin-row">
+              <select id="trip-origin-select"></select>
+              <button id="trip-gps-btn" class="trip-secondary-btn" type="button" title="Use my current GPS coordinates">📍 GPS</button>
+            </div>
+          </div>
+
+          <div class="trip-field">
+            <label for="trip-title-input" id="i18n-trip-title-label">🏷️ PDF Dossier Title (Optional)</label>
+            <input id="trip-title-input" type="text" maxlength="70" placeholder="My Swiss Art, Science &amp; Museum Route" />
+          </div>
+        </div>
+
+        <!-- Route Summary & Smart Actions Bar -->
+        <div class="trip-toolbar">
+          <div id="trip-summary-bar" class="trip-summary-text">0 stops selected · Add events or museums using ☆ Save</div>
+          <div class="trip-toolbar-actions">
+            <button id="trip-optimize-btn" class="trip-secondary-btn" type="button">🧭 Optimize Route</button>
+            <button id="trip-clear-btn" class="trip-clear-link" type="button">Clear All</button>
+          </div>
+        </div>
+
+        <!-- Saved Stops List -->
+        <div id="trip-items-list" class="trip-items-list"></div>
+
+        <!-- Export Footer: Share Link, Combined .ics, and Instant Vector PDF -->
+        <div class="trip-modal-footer">
+          <div class="trip-footer-left">
+            <button id="share-trip-link-btn" class="trip-secondary-btn" type="button">🔗 Copy Share Link</button>
+            <button id="export-trip-ics-btn" class="trip-secondary-btn" type="button">📅 Export All (.ics)</button>
+          </div>
+          <button id="download-trip-pdf-btn" class="trip-pdf-cta" type="button">⬇ Download PDF Itinerary</button>
         </div>
       </div>
     </div>
