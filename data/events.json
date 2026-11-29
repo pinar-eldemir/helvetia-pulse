@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-29T11:12:41+01:00",
+    "last_updated": "2026-11-29T11:14:24+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 236,
+    "total_items": 238,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "29 Nov – 06 Dec 2026",
-    "generated_at": "2026-11-29T11:12:41+01:00",
-    "total_active_this_week": 209,
+    "generated_at": "2026-11-29T11:14:24+01:00",
+    "total_active_this_week": 211,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -1187,6 +1187,42 @@
         "wikidata.org"
       ],
       "url": "https://www.alpinesmuseum.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-botanical-garden-bern-df4402",
+      "canton": "BE",
+      "city": "Bern",
+      "lat": 46.9527,
+      "lng": 7.4449,
+      "category": "museum",
+      "title": "Botanical Garden Bern",
+      "venue": "Botanical Garden Bern, Bern",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-29",
+      "end_date": "2027-05-28",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Botanical garden located in Bern, the capital city of Switzerland in Bern (BE).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.boga.unibe.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
@@ -5417,6 +5453,42 @@
         "wikidata.org"
       ],
       "url": "http://www.museejenisch.ch",
+      "museum_details": {
+        "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
+        "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",
+        "special_events": [
+          {
+            "title": "Permanent Collection & Seasonal Exhibitions",
+            "dates": "Ongoing 2026/27",
+            "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vd-nyon-roman-museum-e78623",
+      "canton": "VD",
+      "city": "Nyon",
+      "lat": 46.3816,
+      "lng": 6.2405,
+      "category": "museum",
+      "title": "Nyon Roman Museum",
+      "venue": "Nyon Roman Museum, Nyon",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-11-29",
+      "end_date": "2027-05-28",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Archaeological Museum in Nyon in the canton of Vaud, Switzerland in Nyon (VD).",
+      "price": "Swiss Museum Pass / Student Rates",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Student Discount",
+        "wikidata.org"
+      ],
+      "url": "https://www.mrn.ch",
       "museum_details": {
         "general_entrance": "Standard adult & reduced student/under-26 rates · Swiss Museum Pass & Raiffeisen MemberPlus accepted at participating houses (see official site)",
         "opening_hours": "Typical Swiss museum hours Tue–Sun 10:00–17:00 (Mon closed; verify seasonal hours on official website)",

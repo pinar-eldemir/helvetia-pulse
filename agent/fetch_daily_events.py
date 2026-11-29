@@ -177,11 +177,11 @@ def fetch_wikidata_swiss_museums(today: date) -> list[dict]:
       ?muni wdt:P131* ?canton .
       ?canton wdt:P300 ?isoCode .
       FILTER(STRSTARTS(?isoCode, "CH-") && STRLEN(?isoCode) = 5)
-      FILTER(?sitelinks >= 4)
+      FILTER(?sitelinks >= 6)
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en,de,fr,it". }
     }
     ORDER BY DESC(?sitelinks)
-    LIMIT 165
+    LIMIT 110
     """
     url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"format": "json", "query": sparql})
     results: list[dict] = []
@@ -470,7 +470,7 @@ def fetch_startupticker_rss(today: date) -> list[dict]:
 
 def fetch_epfl_memento_api(today: date) -> list[dict]:
     """Zero-key live harvester for EPFL public events across Lausanne, Geneva, Sion, Neuchâtel & Fribourg."""
-    url = "https://memento.epfl.ch/api/v1/events/?format=json&period=upcoming&limit=60"
+    url = "https://memento.epfl.ch/api/v1/events/?format=json&limit=60"
     results: list[dict] = []
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "HelvetiaPulseAtlas/4.0"})
