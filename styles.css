@@ -424,6 +424,42 @@ body {
   font-weight: 500;
 }
 
+.daily-picker-wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.quick-date-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.qdate-btn {
+  padding: 0.3rem 0.68rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.qdate-btn:hover {
+  border-color: var(--swiss-red);
+  color: var(--text);
+}
+
+.qdate-btn.active {
+  background: var(--swiss-red);
+  border-color: var(--swiss-red);
+  color: #ffffff;
+}
+
 .date-picker-label {
   display: inline-flex;
   align-items: center;
@@ -643,6 +679,98 @@ body {
   background: var(--film-bg);
   border-color: var(--film);
   color: var(--film);
+}
+
+.radius-explorer {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.22rem 0.38rem 0.22rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.radius-icon {
+  font-size: 0.78rem;
+}
+
+#radius-hub-select {
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  max-width: 122px;
+  outline: none;
+  cursor: pointer;
+}
+
+.radius-btn {
+  padding: 0.24rem 0.5rem;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.69rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.radius-btn:hover {
+  color: var(--text);
+}
+
+.radius-btn.active {
+  background: var(--text);
+  color: var(--bg-surface);
+}
+
+.free-today-pill {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  background: rgba(5, 150, 105, 0.15);
+  border: 1px solid var(--networking);
+  color: var(--networking);
+}
+
+.dist-km-pill {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+
+.live-sbb-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.14rem 0.48rem;
+  border-radius: 6px;
+  background: var(--swiss-red-soft);
+  color: var(--swiss-red);
+  font-weight: 700;
+}
+
+.popup-live-train {
+  margin-top: 0.35rem !important;
+  padding: 0.26rem 0.48rem;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem !important;
+  color: var(--text) !important;
 }
 
 .surprise-btn {

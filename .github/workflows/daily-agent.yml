@@ -39,10 +39,10 @@ jobs:
         run: |
           git config user.name "helvetia-pulse-agent[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json
+          git add data/events.json data/weekly_digest.json
           if git diff --staged --quiet; then
             echo "No changes to data/events.json today."
           else
-            git commit -m "chore(agent): daily Swiss 26-canton events & museums sync"
+            git commit -m "chore(agent): daily Swiss 26-canton events, museums & weekly digest sync"
             git push
           fi

@@ -16,12 +16,12 @@
 
   <!-- Leaflet 1.9.4 Real Map Engine + jsPDF 2.5.2 Vector PDF Engine -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=1795890214" />
+  <link rel="stylesheet" href="styles.css?v=1795946851" />
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" crossorigin="anonymous" defer></script>
-  <script src="app.js?v=1795890214" defer></script>
+  <script src="app.js?v=1795946851" defer></script>
 </head>
 <body>
   <!-- Elevated Glass Header -->
@@ -44,6 +44,12 @@
     </div>
 
     <div class="topbar-right">
+      <!-- Auto-Curated Weekly Top-10 Swiss Digest Trigger -->
+      <button id="open-digest-modal" class="nav-action-pill" type="button" title="View this week's curated Top-10 spotlight across Switzerland &amp; copy social roundup">
+        <span>📰</span>
+        <span id="i18n-digest-btn">Weekly Top 10</span>
+      </button>
+
       <!-- Live Swiss Cultural Pulse Insights Trigger -->
       <button id="open-insights-modal" class="nav-action-pill" type="button" title="Explore live charts across all 26 cantons &amp; 5 pillars">
         <span>📊</span>
@@ -94,6 +100,10 @@
         <span class="daily-caption" id="active-date-caption">Showing all upcoming &amp; ongoing listings — pick any day to see what's on</span>
       </div>
       <div class="daily-picker-wrap">
+        <div class="quick-date-pills" id="quick-date-pills" role="group" aria-label="Spontaneous date filters">
+          <button class="qdate-btn" data-qdate="today" type="button" id="i18n-qdate-today">⚡ Today</button>
+          <button class="qdate-btn" data-qdate="weekend" type="button" id="i18n-qdate-weekend">🥂 This Weekend</button>
+        </div>
         <label for="custom-date-input" class="date-picker-label">
           <span id="i18n-jump-date">📅 Jump to date</span>
           <input id="custom-date-input" type="date" />
@@ -148,6 +158,15 @@
         <button class="toggle-chip" data-perk="student" type="button" id="i18n-perk-student" title="Student / Under-26 reduced or free admission">🎓 Student / U26</button>
         <button class="toggle-chip" data-perk="free-evening" type="button" id="i18n-perk-evening" title="Free Wednesday/Thursday/Friday evening museum admission">🌙 Free Evening</button>
         <button class="toggle-chip" data-perk="indoor" type="button" id="i18n-perk-indoor" title="Cozy indoor museums, cinemas, auditoriums &amp; galleries for rainy or cold days">☔ Indoor Picks</button>
+      </div>
+
+      <div class="radius-explorer" id="radius-explorer" role="group" aria-label="Swiss day-trip radius explorer">
+        <span class="radius-icon" title="Filter within 15/30/60 km &amp; compute live SBB train times from this city">📍</span>
+        <select id="radius-hub-select" aria-label="Center Swiss hub"></select>
+        <button class="radius-btn active" data-km="0" type="button" id="i18n-rad-off">All CH</button>
+        <button class="radius-btn" data-km="15" type="button">15 km</button>
+        <button class="radius-btn" data-km="30" type="button">30 km</button>
+        <button class="radius-btn" data-km="60" type="button">60 km</button>
       </div>
 
       <button id="surprise-me-btn" class="surprise-btn" type="button" title="Fly across Switzerland to a random curated exhibition, film screening, talk or museum">
@@ -476,6 +495,32 @@
             <button id="submit-github-btn" class="trip-pdf-cta" type="submit">🚀 Submit to Public Atlas Queue ↗</button>
           </div>
         </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auto-Generated "This Week in Switzerland" Top-10 Digest Modal -->
+  <div id="digest-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="digest-modal-heading">
+    <div class="modal-dialog trip-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="hud-eyebrow" id="i18n-digest-eyebrow">AUTO-CURATED WEEKLY SWISS ROUNDUP</span>
+          <h3 id="digest-modal-heading">This Week in Switzerland — Top 10 Spotlight</h3>
+        </div>
+        <button id="close-digest-modal" class="close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-content trip-modal-body">
+        <div class="trip-toolbar">
+          <div id="digest-sub-meta" class="trip-summary-text">10 cross-canton highlights across all 5 pillars</div>
+        </div>
+
+        <div id="digest-items-list" class="trip-items-list"></div>
+
+        <div class="trip-modal-footer">
+          <button id="digest-add-all-btn" class="trip-secondary-btn" type="button">★ Add All 10 to My Trip</button>
+          <button id="copy-digest-post-btn" class="trip-pdf-cta" type="button">📋 Copy Weekly Social Digest</button>
+        </div>
       </div>
     </div>
   </div>

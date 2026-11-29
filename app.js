@@ -144,6 +144,18 @@
       surpriseBtn: "Surprise Me",
       insightsBtn: "Pulse Insights",
       submitBtn: "Submit Event",
+      digestBtn: "Weekly Top 10",
+      qdateToday: "⚡ Today",
+      qdateWeekend: "🥂 This Weekend",
+      radOff: "All CH",
+      freeTodayTag: "✦ Free Today",
+      freeEveningTodayTag: "🌙 Free Evening Today",
+      weekendCaption: (lbl) => `Showing events, screenings & open museums this weekend (${lbl})`,
+      digestEyebrow: "AUTO-CURATED WEEKLY SWISS ROUNDUP",
+      digestHeading: "This Week in Switzerland — Top 10 Spotlight",
+      digestAddAll: "★ Add All 10 to My Trip",
+      digestCopyPost: "📋 Copy Weekly Social Digest",
+      digestCopied: "✓ Weekly Digest Copied!",
       insEyebrow: "LIVE SWISS CULTURAL & SCIENTIFIC ANALYTICS",
       insHeading: "Swiss Cultural Pulse — Live Atlas Insights",
       insTotal: "Active Listings",
@@ -251,6 +263,18 @@
       surpriseBtn: "Überrasch mich",
       insightsBtn: "Pulse-Statistik",
       submitBtn: "Event melden",
+      digestBtn: "Wochen-Top-10",
+      qdateToday: "⚡ Heute",
+      qdateWeekend: "🥂 Wochenende",
+      radOff: "Ganze CH",
+      freeTodayTag: "✦ Heute gratis",
+      freeEveningTodayTag: "🌙 Gratis-Abend heute",
+      weekendCaption: (lbl) => `Events, Kino & geöffnete Museen an diesem Wochenende (${lbl})`,
+      digestEyebrow: "KURATIERTE SCHWEIZER WOCHENAUSWAHL",
+      digestHeading: "Diese Woche in der Schweiz — Top 10",
+      digestAddAll: "★ Alle 10 zur Route",
+      digestCopyPost: "📋 Wochen-Post kopieren",
+      digestCopied: "✓ Kopiert!",
       insEyebrow: "SCHWEIZER KULTUR- & WISSENSCHAFTS-ANALYTIK",
       insHeading: "Swiss Cultural Pulse — Live-Einblicke",
       insTotal: "Aktive Einträge",
@@ -356,6 +380,18 @@
       surpriseBtn: "Surprenez-moi",
       insightsBtn: "Statistiques",
       submitBtn: "Proposer",
+      digestBtn: "Top 10 Hebdo",
+      qdateToday: "⚡ Aujourd'hui",
+      qdateWeekend: "🥂 Ce week-end",
+      radOff: "Toute CH",
+      freeTodayTag: "✦ Gratuit aujourd'hui",
+      freeEveningTodayTag: "🌙 Nocturne gratuite ce soir",
+      weekendCaption: (lbl) => `Événements, cinéma & musées ouverts ce week-end (${lbl})`,
+      digestEyebrow: "SÉLECTION HEBDOMADAIRE SUISSE",
+      digestHeading: "Cette semaine en Suisse — Top 10",
+      digestAddAll: "★ Ajouter les 10 au parcours",
+      digestCopyPost: "📋 Copier le post hebdo",
+      digestCopied: "✓ Copié !",
       insEyebrow: "ANALYTIQUE CULTURELLE & SCIENTIFIQUE SUISSE",
       insHeading: "Swiss Cultural Pulse — Aperçu en direct",
       insTotal: "Entrées actives",
@@ -461,6 +497,18 @@
       surpriseBtn: "Sorprendimi",
       insightsBtn: "Statistiche",
       submitBtn: "Proponi",
+      digestBtn: "Top 10 Settimana",
+      qdateToday: "⚡ Oggi",
+      qdateWeekend: "🥂 Questo weekend",
+      radOff: "Tutta CH",
+      freeTodayTag: "✦ Gratis oggi",
+      freeEveningTodayTag: "🌙 Sera gratuita oggi",
+      weekendCaption: (lbl) => `Eventi, cinema e musei aperti questo weekend (${lbl})`,
+      digestEyebrow: "SELEZIONE SETTIMANALE SVIZZERA",
+      digestHeading: "Questa settimana in Svizzera — Top 10",
+      digestAddAll: "★ Aggiungi tutte le 10",
+      digestCopyPost: "📋 Copia post settimanale",
+      digestCopied: "✓ Copiato!",
       insEyebrow: "ANALISI CULTURALE E SCIENTIFICA SVIZZERA",
       insHeading: "Swiss Cultural Pulse — Statistiche Live",
       insTotal: "Eventi e musei attivi",
@@ -552,7 +600,12 @@
     customGpsOrigin: null,
     tripTitle: "",
     weatherCache: new Map(),
+    sbbConnCache: new Map(),
     lastSurpriseId: null,
+    weeklyDigest: null,
+    weekendMode: false,
+    radiusKm: 0,
+    radiusLayer: null,
 
     map: null,
     activeTileKey: "swisstopo-light",
@@ -657,6 +710,7 @@
       const geojson = geoRes && geoRes.ok ? await geoRes.json() : null;
 
       state.meta = payload.meta || {};
+      state.weeklyDigest = payload.weekly_digest || null;
       state.cantons = payload.cantons || [];
       state.cantonGeoJson = geojson;
       const communityItems = loadCommunityItems();
@@ -783,6 +837,7 @@
 
   function populateOriginSelect() {
     const sel = document.getElementById("trip-origin-select");
+    const radSel = document.getElementById("radius-hub-select");
     const opts = SWISS_HUBS.map(
       (h) => `<option value="${escapeHtml(h.key)}" ${state.originKey === h.key ? "selected" : ""}>${escapeHtml(h.label)}</option>`
     );
@@ -791,7 +846,9 @@
         `<option value="gps" ${state.originKey === "gps" ? "selected" : ""}>${escapeHtml(state.customGpsOrigin.label)}</option>`
       );
     }
-    sel.innerHTML = opts.join("");
+    const html = opts.join("");
+    sel.innerHTML = html;
+    if (radSel) radSel.innerHTML = html;
     document.getElementById("trip-title-input").value = state.tripTitle || "";
   }
 
@@ -850,6 +907,14 @@
     refreshAll();
   }
 
+  function cleanStationQuery(item) {
+    if (item.city && item.city !== item.canton) {
+      return String(item.city).split("/")[0].trim();
+    }
+    const c = state.cantonByCode.get(item.canton);
+    return c ? c.capital : "Bern";
+  }
+
   function computeTripLegs() {
     const origin = getActiveOrigin();
     const stops = state.savedIds.map((id) => state.itemById.get(id)).filter(Boolean);
@@ -857,24 +922,30 @@
     let prevLat = origin.lat;
     let prevLng = origin.lng;
     let prevSbb = origin.sbb;
+    let prevStation = origin.sbb;
     let prevLabel = origin.label;
 
     const legs = stops.map((item, idx) => {
       const airKm = haversineKm(prevLat, prevLng, item.lat, item.lng);
-      // Approximate rail/road factor (~1.24x straight-line Alpine terrain)
       const estKm = Math.max(1, Math.round(airKm * 1.24));
       totalKm += estKm;
+      const toStation = cleanStationQuery(item);
+      const connKey = `${prevStation}->${toStation}`;
       const leg = {
         index: idx + 1,
         item,
         fromLabel: prevLabel,
         fromSbb: prevSbb,
+        fromStation: prevStation,
+        toStation,
+        connKey,
         estKm,
         sbbUrl: buildSbbUrl(item, prevSbb),
       };
       prevLat = item.lat;
       prevLng = item.lng;
       prevSbb = cleanDestName(item);
+      prevStation = toStation;
       prevLabel = `${item.city} (${item.canton})`;
       return leg;
     });
@@ -922,8 +993,12 @@
     }
 
     listEl.innerHTML = legs
-      .map(
-        ({ index, item, fromLabel, estKm, sbbUrl }) => `
+      .map(({ index, item, fromLabel, connKey, estKm, sbbUrl }) => {
+        const cached = state.sbbConnCache.get(connKey);
+        const liveHtml = cached
+          ? `<span class="live-sbb-chip" data-conn-key="${escapeHtml(connKey)}">🚆 ${escapeHtml(cached.summary)}</span>`
+          : `<span class="live-sbb-chip" data-conn-key="${escapeHtml(connKey)}">🚆 ${escapeHtml(fromLabel)} → ${escapeHtml(item.city)} (~${estKm} km)</span>`;
+        return `
         <div class="trip-stop-card">
           <div class="trip-stop-left">
             <span class="trip-step-num">${index}</span>
@@ -933,7 +1008,7 @@
                 <strong>${escapeHtml(item.city)} (${escapeHtml(item.canton)})</strong> · ${escapeHtml(item.venue)} · ${escapeHtml(item.date_label)}
               </div>
               <div class="trip-leg-bar">
-                <span>🚆 ${escapeHtml(fromLabel)} → ${escapeHtml(item.city)} (~${estKm} km)</span>
+                ${liveHtml}
                 <a class="trip-leg-sbb" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tr.railBrand)} ↗</a>
               </div>
             </div>
@@ -944,9 +1019,19 @@
             <button class="trip-icon-btn" data-act="remove" data-idx="${index - 1}" type="button" title="Remove">✕</button>
           </div>
         </div>
-      `
-      )
+      `;
+      })
       .join("");
+
+    // Asynchronously enrich each leg with live transport.opendata.ch SBB connection times
+    for (const leg of legs) {
+      fetchLiveSbbConnection(leg.fromStation, leg.toStation, leg.estKm).then((conn) => {
+        if (!conn) return;
+        listEl.querySelectorAll(`[data-conn-key="${CSS.escape ? CSS.escape(leg.connKey) : leg.connKey}"]`).forEach((el) => {
+          el.textContent = `🚆 ${conn.summary}`;
+        });
+      });
+    }
 
     listEl.querySelectorAll(".trip-icon-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1029,6 +1114,16 @@
 
     document.getElementById("i18n-insights-btn").textContent = tr.insightsBtn;
     document.getElementById("i18n-submit-btn").textContent = tr.submitBtn;
+    document.getElementById("i18n-digest-btn").textContent = tr.digestBtn;
+    document.getElementById("i18n-qdate-today").textContent = tr.qdateToday;
+    document.getElementById("i18n-qdate-weekend").textContent = tr.qdateWeekend;
+    document.getElementById("i18n-rad-off").textContent = tr.radOff;
+
+    // Weekly Digest Modal Translations
+    document.getElementById("i18n-digest-eyebrow").textContent = tr.digestEyebrow;
+    document.getElementById("digest-modal-heading").textContent = tr.digestHeading;
+    document.getElementById("digest-add-all-btn").textContent = tr.digestAddAll;
+    document.getElementById("copy-digest-post-btn").textContent = tr.digestCopyPost;
 
     // Insights Modal Translations
     document.getElementById("i18n-insights-eyebrow").textContent = tr.insEyebrow;
@@ -1126,8 +1221,55 @@
 
     const dateInput = document.getElementById("custom-date-input");
     dateInput.addEventListener("change", () => {
+      state.weekendMode = false;
       state.selectedDate = dateInput.value || null;
       renderDailyRibbon();
+      refreshAll();
+    });
+
+    document.getElementById("quick-date-pills").addEventListener("click", (e) => {
+      const btn = e.target.closest(".qdate-btn");
+      if (!btn) return;
+      const mode = btn.dataset.qdate;
+      const todayIso = toIsoDate(new Date());
+      if (mode === "today") {
+        if (state.selectedDate === todayIso && !state.weekendMode) {
+          state.selectedDate = null;
+        } else {
+          state.weekendMode = false;
+          state.selectedDate = todayIso;
+        }
+        dateInput.value = state.selectedDate || "";
+      } else if (mode === "weekend") {
+        state.weekendMode = !state.weekendMode;
+        if (state.weekendMode) {
+          state.selectedDate = null;
+          dateInput.value = "";
+        }
+      }
+      renderDailyRibbon();
+      refreshAll();
+    });
+
+    document.getElementById("radius-hub-select").addEventListener("change", (e) => {
+      state.originKey = e.target.value;
+      document.getElementById("trip-origin-select").value = state.originKey;
+      persistTripState();
+      renderTripModalList();
+      refreshWeatherHud(state.selectedCanton);
+      refreshAll();
+    });
+
+    document.getElementById("radius-explorer").addEventListener("click", (e) => {
+      const btn = e.target.closest(".radius-btn");
+      if (!btn) return;
+      const km = Number(btn.dataset.km || 0);
+      state.radiusKm = km;
+      if (km > 0) {
+        state.selectedCanton = null;
+      } else if (state.map) {
+        state.map.flyTo(SWITZERLAND_CENTER, SWITZERLAND_ZOOM, { duration: 0.65 });
+      }
       refreshAll();
     });
 
@@ -1135,6 +1277,8 @@
       state.selectedCanton = null;
       state.selectedCategory = "all";
       state.selectedDate = null;
+      state.weekendMode = false;
+      state.radiusKm = 0;
       state.activePerks.clear();
       state.searchQuery = "";
       searchInput.value = "";
@@ -1176,10 +1320,13 @@
 
     document.getElementById("trip-origin-select").addEventListener("change", (e) => {
       state.originKey = e.target.value;
+      const radSel = document.getElementById("radius-hub-select");
+      if (radSel) radSel.value = state.originKey;
       persistTripState();
       renderTripModalList();
       renderTripRouteOnMap();
       refreshWeatherHud(state.selectedCanton);
+      if (state.radiusKm > 0) refreshAll();
     });
 
     document.getElementById("trip-gps-btn").addEventListener("click", () => {
@@ -1284,6 +1431,40 @@
       e.preventDefault();
       handleCommunitySubmit(true);
     });
+
+    // Weekly Top-10 Digest Modal
+    const digestModal = document.getElementById("digest-modal");
+    document.getElementById("open-digest-modal").addEventListener("click", () => {
+      renderDigestModal();
+      digestModal.classList.remove("hidden");
+    });
+    document.getElementById("close-digest-modal").addEventListener("click", () => digestModal.classList.add("hidden"));
+    digestModal.addEventListener("click", (e) => {
+      if (e.target === digestModal) digestModal.classList.add("hidden");
+    });
+
+    document.getElementById("digest-add-all-btn").addEventListener("click", () => {
+      const digest = getOrBuildWeeklyDigest();
+      for (const h of digest.highlights) {
+        if (state.itemById.has(h.id) && !state.savedIds.includes(h.id)) {
+          state.savedIds.push(h.id);
+        }
+      }
+      optimizeTripOrder();
+      updateTripBadge();
+      digestModal.classList.add("hidden");
+      openTripModal();
+    });
+
+    document.getElementById("copy-digest-post-btn").addEventListener("click", () => {
+      const digest = getOrBuildWeeklyDigest();
+      navigator.clipboard?.writeText(digest.social_post || "");
+      const btn = document.getElementById("copy-digest-post-btn");
+      btn.textContent = t().digestCopied;
+      setTimeout(() => {
+        btn.textContent = t().digestCopyPost;
+      }, 2000);
+    });
   }
 
   function renderAgentHeader() {
@@ -1333,7 +1514,7 @@
     const pills = [];
     const totalAll = state.items.length;
     pills.push(`
-      <button class="day-pill all-days-pill ${!state.selectedDate ? "active" : ""}" data-date="" type="button">
+      <button class="day-pill all-days-pill ${!state.selectedDate && !state.weekendMode ? "active" : ""}" data-date="" type="button">
         <span class="day-dow">${escapeHtml(tr.overview)}</span>
         <span class="day-num">${escapeHtml(tr.allDates)}</span>
         <span class="day-count">${totalAll} ${escapeHtml(tr.activeSuffix)}</span>
@@ -1362,6 +1543,7 @@
     strip.querySelectorAll(".day-pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         const val = btn.dataset.date || null;
+        state.weekendMode = false;
         state.selectedDate = val;
         document.getElementById("custom-date-input").value = val || "";
         renderDailyRibbon();
@@ -1369,8 +1551,15 @@
       });
     });
 
+    const todayIso = toIsoDate(today);
+    document.getElementById("i18n-qdate-today").classList.toggle("active", state.selectedDate === todayIso && !state.weekendMode);
+    document.getElementById("i18n-qdate-weekend").classList.toggle("active", state.weekendMode);
+
     const caption = document.getElementById("active-date-caption");
-    if (state.selectedDate) {
+    if (state.weekendMode) {
+      const wkDates = getWeekendDates();
+      caption.textContent = tr.weekendCaption(wkDates.join(" & "));
+    } else if (state.selectedDate) {
       const [yy, mm, dd] = state.selectedDate.split("-").map(Number);
       const nice = new Date(yy, mm - 1, dd).toLocaleDateString(tr.locale, {
         weekday: "long",
@@ -1448,6 +1637,7 @@
       }).addTo(map);
     }
 
+    state.radiusLayer = L.layerGroup().addTo(map);
     state.routeLayer = L.layerGroup().addTo(map);
     state.markersLayer = L.layerGroup().addTo(map);
 
@@ -1462,6 +1652,15 @@
           const isNowSaved = state.savedIds.includes(id);
           saveBtn.classList.toggle("saved", isNowSaved);
           saveBtn.textContent = isNowSaved ? t().btnSaved : t().btnSave;
+        });
+      }
+      const trainEl = el.querySelector(".popup-live-train");
+      if (trainEl && trainEl.dataset.city) {
+        const orig = getActiveOrigin();
+        fetchLiveSbbConnection(orig.sbb, trainEl.dataset.city, 0).then((conn) => {
+          if (conn) {
+            trainEl.textContent = `🚆 ${orig.sbb}: ${conn.summary}`;
+          }
         });
       }
     });
@@ -1566,7 +1765,12 @@
   function matchesFilters(item, ignoreCategory = false, ignoreCanton = false) {
     if (!ignoreCanton && state.selectedCanton && item.canton !== state.selectedCanton) return false;
     if (!ignoreCategory && state.selectedCategory !== "all" && item.category !== state.selectedCategory) return false;
+    if (state.weekendMode && !isActiveOnWeekend(item)) return false;
     if (state.selectedDate && !isActiveOnDate(item, state.selectedDate)) return false;
+    if (state.radiusKm > 0) {
+      const orig = getActiveOrigin();
+      if (haversineKm(orig.lat, orig.lng, item.lat, item.lng) > state.radiusKm) return false;
+    }
 
     for (const perk of state.activePerks) {
       if (!matchesPerk(item, perk)) return false;
@@ -1633,10 +1837,16 @@
     });
     document.getElementById("clear-canton-btn").classList.toggle("hidden", !state.selectedCanton);
 
+    document.querySelectorAll(".radius-btn").forEach((b) => {
+      b.classList.toggle("active", Number(b.dataset.km || 0) === state.radiusKm);
+    });
+
     const anyFilter =
       state.selectedCanton ||
       state.selectedCategory !== "all" ||
       state.selectedDate ||
+      state.weekendMode ||
+      state.radiusKm > 0 ||
       state.activePerks.size > 0 ||
       state.searchQuery;
     document.getElementById("reset-filters-btn").classList.toggle("hidden", !anyFilter);
@@ -1647,6 +1857,10 @@
       document.getElementById("feed-subtitle").textContent = state.selectedDate
         ? tr.cantonDateSub(state.selectedDate, cName)
         : tr.cantonSub(cName);
+    } else if (state.radiusKm > 0) {
+      const orig = getActiveOrigin();
+      document.getElementById("feed-title").textContent = `≤ ${state.radiusKm} km · ${orig.label}`;
+      document.getElementById("feed-subtitle").textContent = `Sorted closest-first around ${orig.label}`;
     } else {
       document.getElementById("feed-title").textContent = tr.allChTitle;
       document.getElementById("feed-subtitle").textContent = state.selectedDate
@@ -1656,6 +1870,7 @@
 
     updateHudDefault();
     styleCantonPolygons();
+    renderRadiusCircleOnMap();
     renderTripRouteOnMap();
     renderMapMarkers(filtered);
     renderFeedCards(filtered);
@@ -1699,7 +1914,8 @@
           ? `<p><strong>🎟 ${escapeHtml(tr.popupEntry)}:</strong> ${escapeHtml(item.museum_details.general_entrance)}</p>`
           : `<p><strong>🎟 ${escapeHtml(tr.popupEntry)}:</strong> ${escapeHtml(item.price)}</p>`;
 
-      const sbbUrl = buildSbbUrl(item, isSaved ? origin.sbb : "");
+      const sbbUrl = buildSbbUrl(item, origin.sbb);
+      const stQuery = cleanStationQuery(item);
       const popupHtml = `
         <div class="map-popup">
           <span class="cat-badge ${escapeHtml(item.category)}">${escapeHtml(categoryBadgeLabel(item.category))}</span>
@@ -1707,6 +1923,7 @@
           <p>📍 ${escapeHtml(item.venue)} (${escapeHtml(item.canton)})</p>
           <p>🕒 ${escapeHtml(item.date_label)}</p>
           ${admissionLine}
+          <p class="popup-live-train" data-city="${escapeHtml(stQuery)}">🚆 ${escapeHtml(origin.sbb)} → ${escapeHtml(stQuery)} (${escapeHtml(tr.railBrand)})</p>
           <div class="popup-btns">
             <button class="popup-save-btn ${isSaved ? "saved" : ""}" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(isSaved ? tr.btnSaved : tr.btnSave)}</button>
             <a class="popup-sbb" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer">🚆 ${escapeHtml(tr.railBrand)}</a>
@@ -1736,7 +1953,11 @@
     }
 
     const todayIso = toIsoDate(new Date());
+    const orig = getActiveOrigin();
     const sorted = [...items].sort((a, b) => {
+      if (state.radiusKm > 0) {
+        return haversineKm(orig.lat, orig.lng, a.lat, a.lng) - haversineKm(orig.lat, orig.lng, b.lat, b.lng);
+      }
       if (a.category !== "museum" && b.category === "museum") return -1;
       if (a.category === "museum" && b.category !== "museum") return 1;
       const aWiki = (a.tags || []).includes("wikidata.org") ? 1 : 0;
@@ -1813,6 +2034,13 @@
       </div>`
         : "";
 
+    const freeTodayBadge = getFreeTodayBadge(item);
+    const distKm = haversineKm(origin.lat, origin.lng, item.lat, item.lng);
+    const distHtml =
+      state.radiusKm > 0
+        ? `<span class="dist-km-pill">📍 ${distKm < 10 ? distKm.toFixed(1) : Math.round(distKm)} km</span>`
+        : "";
+
     return `
       <article class="event-card cat-${escapeHtml(item.category)}" data-card-id="${escapeHtml(item.id)}">
         <div class="card-top">
@@ -1821,6 +2049,8 @@
             <button class="canton-loc-btn" data-canton="${escapeHtml(item.canton)}" type="button">
               ${escapeHtml(item.canton)} · ${escapeHtml(item.city)}
             </button>
+            ${distHtml}
+            ${freeTodayBadge ? `<span class="free-today-pill">${escapeHtml(freeTodayBadge)}</span>` : ""}
           </div>
           <span class="card-date">${escapeHtml(item.date_label)}</span>
         </div>
@@ -2042,9 +2272,14 @@
     }
   }
 
-  function downloadTripPdf() {
+  async function downloadTripPdf() {
     const { origin, legs, totalKm } = computeTripLegs();
     if (!legs.length) return;
+
+    // Ensure live SBB train times are prefetched before stamping PDF legs
+    await Promise.all(
+      legs.map((l) => fetchLiveSbbConnection(l.fromStation, l.toStation, l.estKm).catch(() => null))
+    );
 
     const jspdfNs = window.jspdf;
     if (!jspdfNs || !jspdfNs.jsPDF) {
@@ -2187,9 +2422,11 @@
       doc.line(margin + 5, innerY - 2.6, pageW - margin - 4, innerY - 2.6);
 
       doc.setFont("helvetica", "bold");
-      doc.setFontSize(7.5);
+      doc.setFontSize(7.4);
       doc.setTextColor(217, 31, 24);
-      const legText = `Leg ${index}: ${pdfSafe(fromLabel)} -> ${pdfSafe(item.city)} (~${estKm} km)  [${tr.railBrand} Timetable]`;
+      const liveConn = state.sbbConnCache.get(leg.connKey);
+      const connDetail = liveConn ? pdfSafe(liveConn.summary) : `${pdfSafe(fromLabel)} -> ${pdfSafe(item.city)} (~${estKm} km)`;
+      const legText = `Leg ${index}: ${connDetail}  [${tr.railBrand} Timetable]`;
       doc.textWithLink(legText, margin + 5, innerY + 1, { url: sbbUrl });
 
       if (item.url && /^https?:\/\//i.test(item.url)) {
@@ -2604,6 +2841,211 @@
         setTimeout(() => marker.openPopup(), 450);
       }
     }, 650);
+  }
+
+  // ==================== v4.0: LIVE SBB API, RADIUS RING, FREE TODAY & WEEKLY DIGEST ====================
+  function getWeekendDates() {
+    const now = new Date();
+    now.setHours(0, 0, 0, 0);
+    const dow = now.getDay(); // 0=Sun, 6=Sat
+    if (dow === 0) {
+      return [toIsoDate(now)];
+    }
+    if (dow === 6) {
+      return [toIsoDate(now), toIsoDate(new Date(now.getTime() + 86400000))];
+    }
+    const daysToSat = 6 - dow;
+    const sat = new Date(now.getTime() + daysToSat * 86400000);
+    const sun = new Date(sat.getTime() + 86400000);
+    return [toIsoDate(sat), toIsoDate(sun)];
+  }
+
+  function isActiveOnWeekend(item) {
+    const wk = getWeekendDates();
+    return wk.some((iso) => isActiveOnDate(item, iso));
+  }
+
+  function getFreeTodayBadge(item) {
+    const tr = t();
+    const now = new Date();
+    now.setHours(0, 0, 0, 0);
+    const todayIso = toIsoDate(now);
+    if (!isActiveOnDate(item, todayIso)) return "";
+
+    const dow = now.getDay();
+    const dom = now.getDate();
+    const admBlob = `${item.price || ""} ${item.museum_details?.general_entrance || ""}`.toLowerCase();
+
+    // Check weekday-specific museum free evenings / free days
+    if (dow === 3 && /wed(nesday)?[^.|]*free|free[^.|]*wed(nesday)?/i.test(admBlob)) {
+      return tr.freeEveningTodayTag;
+    }
+    if (dow === 4 && (!/first thu/i.test(admBlob) || dom <= 7) && /thu(rsday)?[^.|]*free|free[^.|]*thu(rsday)?/i.test(admBlob)) {
+      return tr.freeEveningTodayTag;
+    }
+    if (dow === 5 && /fri(day)?[^.|]*free|free[^.|]*fri(day)?/i.test(admBlob)) {
+      return tr.freeEveningTodayTag;
+    }
+    if (dow === 6 && /sat(urday)?[^.|]*free|free[^.|]*sat(urday)?/i.test(admBlob)) {
+      return tr.freeTodayTag;
+    }
+    if (dow === 0 && (!/first sun/i.test(admBlob) || dom <= 7) && /sun(day)?[^.|]*free|free[^.|]*sun(day)?/i.test(admBlob)) {
+      return tr.freeTodayTag;
+    }
+    if (item.is_free) {
+      return tr.freeTodayTag;
+    }
+    return "";
+  }
+
+  function renderRadiusCircleOnMap() {
+    if (!state.radiusLayer) return;
+    state.radiusLayer.clearLayers();
+    if (!state.radiusKm || !state.map) return;
+
+    const orig = getActiveOrigin();
+    const circle = L.circle([orig.lat, orig.lng], {
+      radius: state.radiusKm * 1000,
+      color: "#d91f18",
+      weight: 2,
+      dashArray: "6 5",
+      fillColor: "#d91f18",
+      fillOpacity: 0.07,
+      interactive: false,
+    }).addTo(state.radiusLayer);
+
+    const hubIcon = L.divIcon({
+      className: "pulse-marker-wrap",
+      html: `<div class="origin-marker-pill">📍 ${escapeHtml(orig.sbb)} (${state.radiusKm} km)</div>`,
+      iconSize: [130, 26],
+      iconAnchor: [65, 13],
+    });
+    L.marker([orig.lat, orig.lng], { icon: hubIcon, zIndexOffset: 880 }).addTo(state.radiusLayer);
+
+    const targetZoom = state.radiusKm <= 15 ? 11 : state.radiusKm <= 30 ? 10 : 9;
+    state.map.setView([orig.lat, orig.lng], targetZoom, { animate: true });
+    void circle;
+  }
+
+  function formatSbbDuration(rawDur) {
+    // rawDur format from transport.opendata.ch: "00d01:52:00"
+    const m = String(rawDur || "").match(/(\d+)d(\d{2}):(\d{2})/);
+    if (!m) return "";
+    const hours = Number(m[1]) * 24 + Number(m[2]);
+    const mins = Number(m[3]);
+    return hours > 0 ? `${hours}h ${String(mins).padStart(2, "0")}m` : `${mins}m`;
+  }
+
+  async function fetchLiveSbbConnection(fromStation, toStation, estKm = 0) {
+    const cleanFrom = String(fromStation || "").trim();
+    const cleanTo = String(toStation || "").trim();
+    if (!cleanFrom || !cleanTo) return null;
+    const key = `${cleanFrom}->${cleanTo}`;
+    if (state.sbbConnCache.has(key)) {
+      return state.sbbConnCache.get(key);
+    }
+    if (cleanFrom.toLowerCase() === cleanTo.toLowerCase()) {
+      const localEntry = {
+        summary: `${cleanTo} local transit / walk${estKm ? ` (~${estKm} km)` : ""}`,
+      };
+      state.sbbConnCache.set(key, localEntry);
+      return localEntry;
+    }
+
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 4500);
+      const url = `https://transport.opendata.ch/v1/connections?from=${encodeURIComponent(cleanFrom)}&to=${encodeURIComponent(cleanTo)}&limit=1`;
+      const res = await fetch(url, { signal: ctrl.signal });
+      clearTimeout(timer);
+      if (!res.ok) return null;
+      const data = await res.json();
+      const conn = data?.connections?.[0];
+      if (!conn) return null;
+
+      const dep = String(conn.from?.departure || "").slice(11, 16);
+      const arr = String(conn.to?.arrival || "").slice(11, 16);
+      const dur = formatSbbDuration(conn.duration);
+      const line = (conn.products && conn.products[0]) || "SBB";
+      const summary = `${line} · ${dep} → ${arr}${dur ? ` (${dur})` : ""}`;
+      const entry = { line, dep, arr, dur, summary };
+      state.sbbConnCache.set(key, entry);
+      return entry;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function getOrBuildWeeklyDigest() {
+    if (state.weeklyDigest && Array.isArray(state.weeklyDigest.highlights) && state.weeklyDigest.highlights.length) {
+      return state.weeklyDigest;
+    }
+    const picks = [];
+    for (const cat of ["artistic", "film", "academic", "networking", "museum"]) {
+      const matches = state.items.filter((i) => i.category === cat && !(i.tags || []).includes("wikidata.org")).slice(0, 2);
+      picks.push(...matches);
+    }
+    return {
+      window_label: "Next 7 Days Across Switzerland",
+      highlights: picks,
+      social_post: picks.map((p, i) => `${i + 1}. [${p.canton} · ${p.city}] ${p.title}`).join("\n"),
+    };
+  }
+
+  function renderDigestModal() {
+    const tr = t();
+    const orig = getActiveOrigin();
+    const digest = getOrBuildWeeklyDigest();
+    document.getElementById("digest-sub-meta").textContent = `${digest.window_label || "This Week"} · ${digest.highlights.length} cross-canton highlights`;
+
+    const listEl = document.getElementById("digest-items-list");
+    listEl.innerHTML = digest.highlights
+      .map((h, idx) => {
+        const fullItem = state.itemById.get(h.id) || h;
+        const isSaved = state.savedIds.includes(h.id);
+        const sbbUrl = buildSbbUrl(fullItem, orig.sbb);
+        return `
+        <div class="trip-stop-card">
+          <div class="trip-stop-left">
+            <span class="trip-step-num">${idx + 1}</span>
+            <div class="trip-stop-info">
+              <h4>${escapeHtml(h.title)}</h4>
+              <div class="trip-stop-meta">
+                <span class="cat-badge ${escapeHtml(h.category)}">${escapeHtml(categoryBadgeLabel(h.category))}</span>
+                · <strong>${escapeHtml(h.city)} (${escapeHtml(h.canton)})</strong> · ${escapeHtml(h.price)}
+              </div>
+              <div class="trip-leg-bar">
+                <span>🕒 ${escapeHtml(h.date_label)}</span>
+                <a class="trip-leg-sbb" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer">🚆 ${escapeHtml(tr.railBrand)} ↗</a>
+              </div>
+            </div>
+          </div>
+          <div class="trip-stop-controls">
+            <button class="save-trip-btn digest-save-btn ${isSaved ? "saved" : ""}" data-id="${escapeHtml(h.id)}" type="button">${escapeHtml(isSaved ? tr.btnSaved : tr.btnSave)}</button>
+            <button class="map-fly-btn digest-fly-btn" data-id="${escapeHtml(h.id)}" type="button">${escapeHtml(tr.btnMap)}</button>
+          </div>
+        </div>
+      `;
+      })
+      .join("");
+
+    listEl.querySelectorAll(".digest-save-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        toggleSavedItem(btn.dataset.id);
+        renderDigestModal();
+      });
+    });
+
+    listEl.querySelectorAll(".digest-fly-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.getElementById("digest-modal").classList.add("hidden");
+        const marker = state.markerById.get(btn.dataset.id);
+        if (marker && state.map) {
+          state.map.flyTo(marker.getLatLng(), 13, { duration: 0.7 });
+          setTimeout(() => marker.openPopup(), 420);
+        }
+      });
+    });
   }
 
   function escapeHtml(str) {
