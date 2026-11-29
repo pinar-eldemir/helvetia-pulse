@@ -470,18 +470,18 @@ def fetch_startupticker_rss(today: date) -> list[dict]:
 
 def fetch_epfl_memento_api(today: date) -> list[dict]:
     """Zero-key live harvester for EPFL public events across Lausanne, Geneva, Sion, Neuchâtel & Fribourg."""
-    url = "https://memento.epfl.ch/api/v1/events/?format=json&is_internal=false&limit=40"
+    url = "https://memento.epfl.ch/api/v1/events/?format=json&period=upcoming&limit=60"
     results: list[dict] = []
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "HelvetiaPulseAtlas/4.0"})
         with urllib.request.urlopen(req, timeout=14) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
 
-        horizon = today + timedelta(days=45)
+        horizon = today + timedelta(days=60)
         for idx, ev in enumerate(payload.get("results", [])):
-            if len(results) >= 26:
+            if len(results) >= 28:
                 break
-            if ev.get("canceled") or ev.get("is_internal"):
+            if ev.get("canceled"):
                 continue
             title = (ev.get("title") or "").strip()
             if not title:
