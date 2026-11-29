@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-29T11:36:42+01:00",
+    "last_updated": "2026-11-29T15:22:00+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 239,
+    "total_items": 241,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "29 Nov – 06 Dec 2026",
-    "generated_at": "2026-11-29T11:36:42+01:00",
-    "total_active_this_week": 201,
+    "generated_at": "2026-11-29T15:22:00+01:00",
+    "total_active_this_week": 203,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -6016,6 +6016,28 @@
       "url": "https://www.myscience.ch/events/id145345-exkursion_zum_tierheim-universitaet_konstanz"
     },
     {
+      "id": "zh-29-11-2026-14-00-familien-workshops-jah-b2befc",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3747,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "29.11.2026, 14:00: Familien-Workshops: Jahreszeiten aus tierischer Sicht",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-02 · UZH Agenda",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69150"
+    },
+    {
       "id": "zh-uzh-public-ringvorlesung",
       "canton": "ZH",
       "city": "Zürich",
@@ -6082,6 +6104,28 @@
       "url": "https://www.myscience.ch/events/id145346-understanding_deep_vision_models_and_its_benefits-universitaet_konstanz"
     },
     {
+      "id": "zh-29-11-2026-14-30-abgesagt-ber-die-macht-a573c5",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "29.11.2026, 14:30: ABGESAGT Über die Macht von Namen, Sprache und Selbstdefinition",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-03 · UZH Agenda",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "summary": "Black Stammtisch mit Walesca Frank und Armelle Ako; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68148"
+    },
+    {
       "id": "zh-eth-venture-challenge",
       "canton": "ZH",
       "city": "Zürich",
@@ -6126,18 +6170,18 @@
       "url": "https://www.sik-isea.ch/en/"
     },
     {
-      "id": "zh-29-11-2026-14-00-familien-workshops-jah-b2befc",
+      "id": "zh-29-11-2026-17-00-adventskonzert-camerat-d6c5f5",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3771,
       "lng": 8.5483,
       "category": "academic",
-      "title": "29.11.2026, 14:00: Familien-Workshops: Jahreszeiten aus tierischer Sicht",
+      "title": "29.11.2026, 17:00: Adventskonzert Camerata Academica Zürich",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-04 · UZH Agenda",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
+      "summary": "Kammerorchester Camerata Academica Zürich Musikalische Leitung: István-Zsolt Nagy; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: G-201",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6145,7 +6189,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69150"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69385"
     },
     {
       "id": "zh-empa-eawag-science-academy",
@@ -6174,28 +6218,6 @@
       "url": "https://www.empa.ch/web/s604/events"
     },
     {
-      "id": "zh-29-11-2026-14-30-abgesagt-ber-die-macht-a573c5",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "29.11.2026, 14:30: ABGESAGT Über die Macht von Namen, Sprache und Selbstdefinition",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-05 · UZH Agenda",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "summary": "Black Stammtisch mit Walesca Frank und Armelle Ako; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68148"
-    },
-    {
       "id": "zh-campus-economics-rapperswil-30-nov-info-f49e29",
       "canton": "ZH",
       "city": "Zürich",
@@ -6218,18 +6240,18 @@
       "url": "https://www.myscience.ch/events/id145369-infoabend_master_management_und_recht-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-29-11-2026-17-00-adventskonzert-camerat-d6c5f5",
+      "id": "zh-30-11-2026-10-15-vortrag-from-egypt-to--933b74",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5469,
+      "lat": 47.3723,
+      "lng": 8.5497,
       "category": "academic",
-      "title": "29.11.2026, 17:00: Adventskonzert Camerata Academica Zürich",
+      "title": "30.11.2026, 10:15: Vortrag: From Egypt to China: Zoroastrian Textual Traces in Late Antiquity",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-06 · UZH Agenda",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "summary": "Kammerorchester Camerata Academica Zürich Musikalische Leitung: István-Zsolt Nagy; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: G-201",
+      "date_label": "2026-12-05 · UZH Agenda",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "Dr. Milad Abedi (Universität Innsbruck); Ort: KOL, Rämistrasse 71, 8001 Zürich; Raum: F-117",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6237,7 +6259,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69385"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69326"
     },
     {
       "id": "zh-research-management-media-konstanz-germ-ff78e8",
@@ -6262,39 +6284,17 @@
       "url": "https://www.myscience.ch/events/id145287-datahelpdesk-beratung_zum_forschungsdatenmanagement-universitaet_konstanz"
     },
     {
-      "id": "zh-30-11-2026-10-15-vortrag-from-egypt-to--933b74",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "30.11.2026, 10:15: Vortrag: From Egypt to China: Zoroastrian Textual Traces in Late Antiquity",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-07 · UZH Agenda",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "summary": "Dr. Milad Abedi (Universität Innsbruck); Ort: KOL, Rämistrasse 71, 8001 Zürich; Raum: F-117",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69326"
-    },
-    {
       "id": "zh-30-11-2026-11-00-blutspendetage-uzh-zen-24943d",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5497,
+      "lat": 47.3735,
+      "lng": 8.5469,
       "category": "academic",
       "title": "30.11.2026, 11:00: Blutspendetage UZH Zentrum",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-08 · UZH Agenda",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
+      "date_label": "2026-12-06 · UZH Agenda",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
       "summary": "Ort: KOL-K Küch, Rämistrasse 71, 8006 Zürich",
       "price": "Free Entry",
       "is_free": true,
@@ -6304,6 +6304,50 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69431"
+    },
+    {
+      "id": "zh-30-11-2026-13-00-mechanisms-of-dna-end--699383",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3747,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "30.11.2026, 13:00: Mechanisms of DNA end processing for DSB repair",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-07 · UZH Agenda",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Petr Cejka, IRB Bellinzona; Ort: Y80, Strickhofstrasse 40a, 8057 Zürich; Raum: F 101",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=65526"
+    },
+    {
+      "id": "zh-30-11-2026-16-00-6-vauz-vorstandssitzun-38a7e4",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "30.11.2026, 16:00: 6. VAUZ Vorstandssitzung / Board Meeting with VAUZ xmas Dinner @ Hot Pasta",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-08 · UZH Agenda",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "Association of Academic Mid-Level Faculty of the University of Zurich; Ort: KO2-F-152 EV, Kollegiengebäude 2 (KO2), Stock F, Karl Schmid-Strasse 4, 8006 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=65547"
     },
     {
       "id": "zh-campus-health-rapperswil-30-nov-infoabe-662a1b",
