@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-29T11:14:24+01:00",
+    "last_updated": "2026-11-29T11:33:35+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 238,
+    "total_items": 239,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "29 Nov – 06 Dec 2026",
-    "generated_at": "2026-11-29T11:14:24+01:00",
-    "total_active_this_week": 211,
+    "generated_at": "2026-11-29T11:33:35+01:00",
+    "total_active_this_week": 202,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -79,26 +79,26 @@
         "url": "https://www.bo-noel.ch/"
       },
       {
-        "id": "ti-pala-cinema-locarno-2026",
-        "canton": "TI",
-        "city": "Locarno",
+        "id": "lu-stattkino-bourbaki",
+        "canton": "LU",
+        "city": "Lucerne",
         "category": "film",
-        "title": "PalaCinema Locarno — Locarno Film Festival Year-Round Screenings & Free Talks",
-        "venue": "PalaCinema, Piazza Remo Rossi 1, 6600 Locarno",
-        "date_label": "Weekly Screenings · Nov 2026 – Mar 2027",
-        "price": "Free Talks / Screenings CHF 0–15",
-        "url": "https://www.locarnofestival.ch/"
+        "title": "stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema",
+        "venue": "Löwenplatz 11, 6004 Luzern",
+        "date_label": "Daily · Nov 28, 2026 – Mar 15, 2027",
+        "price": "Reduced Student & Under-26 Rates",
+        "url": "https://www.stattkino.ch/"
       },
       {
-        "id": "be-lichtspiel-kinemathek",
-        "canton": "BE",
-        "city": "Bern",
+        "id": "sg-kinok-lokremise",
+        "canton": "SG",
+        "city": "St. Gallen",
         "category": "film",
-        "title": "Lichtspiel / Kinemathek Bern — Living Cinema Archive & Short Reels",
-        "venue": "Sandrainstrasse 3, 3007 Bern",
-        "date_label": "Thu–Sun · Nov 28, 2026 – Feb 2027",
-        "price": "Swiss Museum Pass Free / Reduced CHF 12",
-        "url": "https://lichtspiel.ch/en/"
+        "title": "Kinok — Cinema in der Lokremise St. Gallen",
+        "venue": "Grünbergstrasse 7, 9000 St. Gallen",
+        "date_label": "Daily Arthouse & Doc Screenings · 2026/27",
+        "price": "CHF 12–17 (Student Discount)",
+        "url": "https://www.kinok.ch/"
       },
       {
         "id": "ge-enqu-ter-sur-la-violence-aux-fronti-res-d415f0",
@@ -167,7 +167,7 @@
         "url": "https://www.fondationbeyeler.ch/en/"
       }
     ],
-    "social_post": "This Week Across Switzerland's 26 Cantons (29 Nov – 06 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [TI · Locarno] PalaCinema Locarno — Locarno Film Festival Year-Round Screenings & Free Talks — Free Talks / Screenings CHF 0–15\n4. 🎬 [BE · Bern] Lichtspiel / Kinemathek Bern — Living Cinema Archive & Short Reels — Swiss Museum Pass Free / Reduced CHF 12\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] ETH AI Center Research Tea & Multimodal Agents Seminar — Free Entry\n7. 🤝 [TI · Lugano] Impact Hub Ticino — Creative & Sustainable Innovators Apéro — Free (RSVP)\n8. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+    "social_post": "This Week Across Switzerland's 26 Cantons (29 Nov – 06 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] ETH AI Center Research Tea & Multimodal Agents Seminar — Free Entry\n7. 🤝 [TI · Lugano] Impact Hub Ticino — Creative & Sustainable Innovators Apéro — Free (RSVP)\n8. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
   },
   "cantons": [
     {
@@ -492,12 +492,12 @@
       "lat": 47.4758,
       "lng": 8.3069,
       "category": "film",
-      "title": "Fantoche — International Animation Film Festival Best-Of Tour",
+      "title": "Fantoche — 25th International Animation Film Festival Baden",
       "venue": "Royal Baden & Kino Trafo, Bahnhofstrasse 39, 5400 Baden",
-      "date_label": "Monthly Best-Of Reels · Dec 2026 – Mar 2027",
-      "start_date": "2026-11-29",
-      "end_date": "2027-03-30",
-      "summary": "Curated Swiss and international animated short-film programs, studio talks, and artist reels hosted in Baden.",
+      "date_label": "Sep 7 – Sep 12, 2027 · Official Dates",
+      "start_date": "2027-09-07",
+      "end_date": "2027-09-12",
+      "summary": "Switzerland's flagship international animation film festival in Baden showcasing global animated features, short competitions, and artist talks.",
       "price": "Free Artist Talks / Reduced U26",
       "is_free": true,
       "tags": [
@@ -506,42 +506,6 @@
         "Baden"
       ],
       "url": "https://fantoche.ch/en"
-    },
-    {
-      "id": "ag-aargauer-kunsthaus",
-      "canton": "AG",
-      "city": "Aarau",
-      "lat": 47.3908,
-      "lng": 8.0468,
-      "category": "museum",
-      "title": "Aargauer Kunsthaus",
-      "venue": "Aargauerplatz, 5001 Aarau",
-      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
-      "start_date": "2026-11-28",
-      "end_date": "2027-01-10",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Herzog & de Meuron-expanded museum holding the most comprehensive public survey of Swiss art from 1750 to today.",
-      "price": "CHF 17 / Thu Evening Free",
-      "is_free": false,
-      "tags": [
-        "Swiss Art",
-        "Herzog & de Meuron",
-        "Auswahl 26"
-      ],
-      "url": "https://www.aargauerkunsthaus.ch/en/",
-      "museum_details": {
-        "general_entrance": "Adults CHF 17 · Students under 26 CHF 12 · Under 17 Free · Free entry Thursdays 17:00–20:00 · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Auswahl 26 — Annual Exhibition of Aargau Artists",
-            "dates": "Opens Nov 28, 2026 – Jan 2027",
-            "note": "Jury-selected contemporary Swiss works"
-          }
-        ]
-      }
     },
     {
       "id": "ag-fort-reuenthal-0a7e13",
@@ -647,6 +611,42 @@
             "title": "Permanent Collection & Seasonal Exhibitions",
             "dates": "Ongoing 2026/27",
             "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag-aargauer-kunsthaus",
+      "canton": "AG",
+      "city": "Aarau",
+      "lat": 47.3908,
+      "lng": 8.0468,
+      "category": "museum",
+      "title": "Aargauer Kunsthaus",
+      "venue": "Aargauerplatz, 5001 Aarau",
+      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-10",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Herzog & de Meuron-expanded museum holding the most comprehensive public survey of Swiss art from 1750 to today.",
+      "price": "CHF 17 / Thu Evening Free",
+      "is_free": false,
+      "tags": [
+        "Swiss Art",
+        "Herzog & de Meuron",
+        "Auswahl 26"
+      ],
+      "url": "https://www.aargauerkunsthaus.ch/en/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 17 · Students under 26 CHF 12 · Under 17 Free · Free entry Thursdays 17:00–20:00 · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Auswahl 26 — Annual Exhibition of Aargau Artists",
+            "dates": "Opens Nov 28, 2026 – Jan 2027",
+            "note": "Jury-selected contemporary Swiss works"
           }
         ]
       }
@@ -821,8 +821,8 @@
       "category": "film",
       "title": "Lichtspiel / Kinemathek Bern — Living Cinema Archive & Short Reels",
       "venue": "Sandrainstrasse 3, 3007 Bern",
-      "date_label": "Thu–Sun · Nov 28, 2026 – Feb 2027",
-      "start_date": "2026-11-28",
+      "date_label": "Thu–Sun Archive Screenings · Nov 2026 – Feb 2027",
+      "start_date": "2026-11-29",
       "end_date": "2027-02-28",
       "summary": "Bern's beloved historic cinema archive screening rare Swiss documentary reels, experimental shorts, and open projector tours.",
       "price": "Swiss Museum Pass Free / Reduced CHF 12",
@@ -1468,8 +1468,8 @@
       "category": "film",
       "title": "Stadtkino Basel @ Kunsthalle — Artist Films & Free Curator Talks",
       "venue": "Klostergasse 5, 4051 Basel",
-      "date_label": "Daily · Nov 28, 2026 – Jan 31, 2027",
-      "start_date": "2026-11-28",
+      "date_label": "Daily Repertory Program · Nov 2026 – Jan 2027",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-31",
       "summary": "Acclaimed Basel repertory cinema next to Kunsthalle Basel presenting artist moving-image works, 35mm prints, and free introductory talks.",
       "price": "Free Talks / Under-25 Reduced",
@@ -2160,12 +2160,12 @@
       "lat": 46.8054,
       "lng": 7.1538,
       "category": "film",
-      "title": "FIFF Fribourg International Film Festival — Cultural Screenings",
-      "venue": "Cinéma Rex, Boulevard de Pérolles 5, 1700 Fribourg",
-      "date_label": "Winter Cycle & March 2027 Festival · Fribourg",
-      "start_date": "2026-11-28",
-      "end_date": "2027-03-28",
-      "summary": "World cinema previews, free intercultural roundtables, and student screenings celebrating cinema from Asia, Africa, and Latin America.",
+      "title": "FIFF — 41st Fribourg International Film Festival",
+      "venue": "Cinéma Rex & Arena Cinemas, 1700 Fribourg",
+      "date_label": "Mar 12 – Mar 21, 2027 · Official Dates",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-21",
+      "summary": "Acclaimed international film festival celebrating cinema from Asia, Africa, and Latin America with free intercultural roundtables and student passes.",
       "price": "Free Roundtables / Student Rates",
       "is_free": true,
       "tags": [
@@ -2675,50 +2675,6 @@
       "url": "https://centre.ch/en/"
     },
     {
-      "id": "ge-fifdh-human-rights-film",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2016,
-      "lng": 6.1419,
-      "category": "film",
-      "title": "FIFDH Genève — Human Rights Film Festival & Free Impact Screenings",
-      "venue": "Maison des Arts du Grütli & Cinéma Bio, Genève",
-      "date_label": "Monthly Impact Screenings · Dec 2026 – Mar 2027",
-      "start_date": "2026-11-28",
-      "end_date": "2027-03-15",
-      "summary": "International documentary screenings paired with free UN & civil-society debates in the heart of Geneva ahead of the spring festival edition.",
-      "price": "Free Community Screenings & Forums",
-      "is_free": true,
-      "tags": [
-        "Documentary Festival",
-        "Free Entry",
-        "fifdh.org"
-      ],
-      "url": "https://fifdh.org/en/"
-    },
-    {
-      "id": "ge-giff-digital-cinema",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1998,
-      "lng": 6.1402,
-      "category": "film",
-      "title": "GIFF — Geneva International Film Festival & Immersive XR Encounters",
-      "venue": "Maison Communale de Plainpalais, Rue de Carouge 52, Genève",
-      "date_label": "Year-Round Screenings & XR Labs · 2026/27",
-      "start_date": "2026-11-28",
-      "end_date": "2027-03-31",
-      "summary": "Switzerland's pioneering festival bridging cinema, television series, and immersive digital/XR installations with free public talks.",
-      "price": "Free Talks / Student Rates",
-      "is_free": true,
-      "tags": [
-        "Film Festival",
-        "XR & Digital Art",
-        "Geneva"
-      ],
-      "url": "https://www.giff.ch/en/"
-    },
-    {
       "id": "ge-unige-cineclub",
       "canton": "GE",
       "city": "Geneva",
@@ -2739,6 +2695,50 @@
         "UNIGE"
       ],
       "url": "https://cineclub.unige.ch/"
+    },
+    {
+      "id": "ge-fifdh-human-rights-film",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2016,
+      "lng": 6.1419,
+      "category": "film",
+      "title": "FIFDH Genève — 25th International Film Festival & Forum on Human Rights",
+      "venue": "Maison des Arts du Grütli & Alhambra, Genève",
+      "date_label": "Mar 5 – Mar 14, 2027 · Official Dates",
+      "start_date": "2027-03-05",
+      "end_date": "2027-03-14",
+      "summary": "Geneva's flagship human-rights documentary festival pairing international film premieres with free public UN and civil-society debates.",
+      "price": "Free Forums / Reduced Student Tickets",
+      "is_free": true,
+      "tags": [
+        "Documentary Festival",
+        "Free Forums",
+        "fifdh.org"
+      ],
+      "url": "https://fifdh.org/en/"
+    },
+    {
+      "id": "ge-giff-digital-cinema",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1998,
+      "lng": 6.1402,
+      "category": "film",
+      "title": "GIFF — Geneva International Film Festival (33rd Edition)",
+      "venue": "Maison Communale de Plainpalais, Rue de Carouge 52, Genève",
+      "date_label": "Late Oct – Early Nov 2027 (2026 Ended Nov 8)",
+      "start_date": "2027-10-29",
+      "end_date": "2027-11-07",
+      "summary": "Switzerland's pioneering annual autumn festival bridging cinema, television series, and immersive XR installations (2026 edition ran Oct 30–Nov 8).",
+      "price": "Free Talks / Student Rates",
+      "is_free": true,
+      "tags": [
+        "Film Festival",
+        "XR & Digital Art",
+        "Geneva"
+      ],
+      "url": "https://www.giff.ch/en/"
     },
     {
       "id": "ge-cern-science-gateway",
@@ -3366,42 +3366,6 @@
       "url": "https://www.slf.ch/en/"
     },
     {
-      "id": "gr-buendner-kunstmuseum",
-      "canton": "GR",
-      "city": "Chur",
-      "lat": 46.8521,
-      "lng": 9.5308,
-      "category": "museum",
-      "title": "Bündner Kunstmuseum Chur",
-      "venue": "Bahnhofstrasse 35, 7000 Chur",
-      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
-      "start_date": "2026-11-28",
-      "end_date": "2027-02-07",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Barozzi Veiga architectural gem combining Villa Planta with minimalist subterranean galleries celebrating Giacometti, Kirchner, and Alpine art.",
-      "price": "CHF 15 / Under 16 Free",
-      "is_free": false,
-      "tags": [
-        "Alpine Modernism",
-        "Giacometti",
-        "Architecture"
-      ],
-      "url": "https://kunstmuseum.gr.ch/en",
-      "museum_details": {
-        "general_entrance": "Adults CHF 15 · Reduced CHF 12 · Under 16 Free · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Jahresausstellung der Bündner Künstlerinnen und Künstler",
-            "dates": "Opens Nov 28, 2026 – Jan 2027",
-            "note": "Annual Graubünden artists showcase"
-          }
-        ]
-      }
-    },
-    {
       "id": "gr-nietzsche-haus-sils-maria-c2e5ce",
       "canton": "GR",
       "city": "Sils im Engadin/Segl",
@@ -3433,6 +3397,42 @@
             "title": "Permanent Collection & Seasonal Exhibitions",
             "dates": "Ongoing 2026/27",
             "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gr-buendner-kunstmuseum",
+      "canton": "GR",
+      "city": "Chur",
+      "lat": 46.8521,
+      "lng": 9.5308,
+      "category": "museum",
+      "title": "Bündner Kunstmuseum Chur",
+      "venue": "Bahnhofstrasse 35, 7000 Chur",
+      "date_label": "Tue–Sun · 10:00–17:00 (Thu to 20:00)",
+      "start_date": "2026-11-28",
+      "end_date": "2027-02-07",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Barozzi Veiga architectural gem combining Villa Planta with minimalist subterranean galleries celebrating Giacometti, Kirchner, and Alpine art.",
+      "price": "CHF 15 / Under 16 Free",
+      "is_free": false,
+      "tags": [
+        "Alpine Modernism",
+        "Giacometti",
+        "Architecture"
+      ],
+      "url": "https://kunstmuseum.gr.ch/en",
+      "museum_details": {
+        "general_entrance": "Adults CHF 15 · Reduced CHF 12 · Under 16 Free · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Thu 10:00–20:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Jahresausstellung der Bündner Künstlerinnen und Künstler",
+            "dates": "Opens Nov 28, 2026 – Jan 2027",
+            "note": "Annual Graubünden artists showcase"
           }
         ]
       }
@@ -3686,13 +3686,13 @@
       "lat": 46.9912,
       "lng": 6.9324,
       "category": "film",
-      "title": "NIFFF Extended — Neuchâtel Fantastic Film & Imaging Symposia",
-      "venue": "Théâtre du Passage, Passage Maximilien-de-Meuron 4, Neuchâtel",
-      "date_label": "Winter Screenings & Free Symposia · 2026/27",
-      "start_date": "2026-11-29",
-      "end_date": "2027-03-15",
-      "summary": "Genre cinema screenings and free Imaging the Future game/visual-culture conferences organized by NIFFF.",
-      "price": "Free Conferences / Screenings CHF 12–16",
+      "title": "NIFFF — 26th Neuchâtel International Fantastic Film Festival",
+      "venue": "Théâtre du Passage & Place des Halles, Neuchâtel",
+      "date_label": "Jul 2 – Jul 10, 2027 · Official Dates",
+      "start_date": "2027-07-02",
+      "end_date": "2027-07-10",
+      "summary": "Major Swiss summer festival dedicated to fantastic cinema, Asian cinema, and free 'Imaging the Future' digital-culture symposia.",
+      "price": "Free Symposia / Screenings CHF 12–16",
       "is_free": true,
       "tags": [
         "Film Festival",
@@ -4166,8 +4166,8 @@
       "category": "film",
       "title": "Solothurner Filmtage (Journées de Soleure) — 62nd Swiss Film Festival",
       "venue": "Reithalle, Landhaus & Kino Palace, 4500 Solothurn",
-      "date_label": "Jan 20 – Jan 27, 2027 (Preview Nights Dec 2026)",
-      "start_date": "2026-11-28",
+      "date_label": "Jan 20 – Jan 27, 2027 · Official Dates",
+      "start_date": "2027-01-20",
       "end_date": "2027-01-27",
       "summary": "The central gathering of Swiss cinema showcasing Prix de Soleure nominees, documentary premieres, and free public 'Fokus' podium discussions.",
       "price": "Free Podiums / Student Pass Available",
@@ -4178,42 +4178,6 @@
         "Free Discussions"
       ],
       "url": "https://www.solothurnerfilmtage.ch/en"
-    },
-    {
-      "id": "so-kunstmuseum-solothurn",
-      "canton": "SO",
-      "city": "Solothurn",
-      "lat": 47.2098,
-      "lng": 7.5364,
-      "category": "museum",
-      "title": "Kunstmuseum Solothurn",
-      "venue": "Werkhofstrasse 30, 4500 Solothurn",
-      "date_label": "Tue–Sun · 11:00–17:00",
-      "start_date": "2026-11-28",
-      "end_date": "2027-01-17",
-      "closed_weekdays": [
-        1
-      ],
-      "summary": "Celebrated fine-arts collection featuring Cuno Amiet, Ferdinand Hodler, Meret Oppenheim, and Holbein's Solothurn Madonna.",
-      "price": "Free Collection Entry",
-      "is_free": true,
-      "tags": [
-        "Free Collection",
-        "Hodler & Oppenheim",
-        "Solothurn"
-      ],
-      "url": "https://www.kunstmuseum-so.ch/",
-      "museum_details": {
-        "general_entrance": "Free General Entrance to the Permanent Collection · Special Temporary Exhibitions CHF 15 · Swiss Museum Pass accepted",
-        "opening_hours": "Tue–Fri 11:00–17:00 · Sat & Sun 10:00–17:00 · Mon closed",
-        "special_events": [
-          {
-            "title": "Jahresausstellung der Solothurner Künstlerinnen und Künstler",
-            "dates": "Opens Nov 28, 2026 – Jan 2027",
-            "note": "Annual regional art showcase"
-          }
-        ]
-      }
     },
     {
       "id": "so-art-museum-building-622714",
@@ -4283,6 +4247,42 @@
             "title": "Permanent Collection & Seasonal Exhibitions",
             "dates": "Ongoing 2026/27",
             "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "so-kunstmuseum-solothurn",
+      "canton": "SO",
+      "city": "Solothurn",
+      "lat": 47.2098,
+      "lng": 7.5364,
+      "category": "museum",
+      "title": "Kunstmuseum Solothurn",
+      "venue": "Werkhofstrasse 30, 4500 Solothurn",
+      "date_label": "Tue–Sun · 11:00–17:00",
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-17",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Celebrated fine-arts collection featuring Cuno Amiet, Ferdinand Hodler, Meret Oppenheim, and Holbein's Solothurn Madonna.",
+      "price": "Free Collection Entry",
+      "is_free": true,
+      "tags": [
+        "Free Collection",
+        "Hodler & Oppenheim",
+        "Solothurn"
+      ],
+      "url": "https://www.kunstmuseum-so.ch/",
+      "museum_details": {
+        "general_entrance": "Free General Entrance to the Permanent Collection · Special Temporary Exhibitions CHF 15 · Swiss Museum Pass accepted",
+        "opening_hours": "Tue–Fri 11:00–17:00 · Sat & Sun 10:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Jahresausstellung der Solothurner Künstlerinnen und Künstler",
+            "dates": "Opens Nov 28, 2026 – Jan 2027",
+            "note": "Annual regional art showcase"
           }
         ]
       }
@@ -4518,17 +4518,61 @@
       "lat": 46.1693,
       "lng": 8.7954,
       "category": "film",
-      "title": "PalaCinema Locarno — Locarno Film Festival Year-Round Screenings & Free Talks",
+      "title": "PalaCinema Locarno — Year-Round Repertory & Arthouse Cinema",
       "venue": "PalaCinema, Piazza Remo Rossi 1, 6600 Locarno",
-      "date_label": "Weekly Screenings · Nov 2026 – Mar 2027",
-      "start_date": "2026-11-27",
+      "date_label": "Year-Round Cinema · Check Daily Program",
+      "start_date": "2026-11-29",
       "end_date": "2027-03-31",
-      "summary": "Home of the Locarno Film Festival hosting year-round auteur retrospectives, Locarno Kids family matinees, and free public director conversations.",
-      "price": "Free Talks / Screenings CHF 0–15",
+      "summary": "Year-round cinema rooms at Locarno's PalaCinema screening original-language arthouse premieres, retrospectives, and Locarno Kids matinees.",
+      "price": "Screenings CHF 12–16 / Free Talks",
+      "is_free": false,
+      "tags": [
+        "Year-Round Cinema",
+        "Arthouse",
+        "Locarno"
+      ],
+      "url": "https://www.palacinema.ch/"
+    },
+    {
+      "id": "ti-usi-lugano-cineclub-2026",
+      "canton": "TI",
+      "city": "Lugano",
+      "lat": 46.0109,
+      "lng": 8.9581,
+      "category": "film",
+      "title": "USI Campus Ciné-Club & Studio Foce Independent Film Nights",
+      "venue": "USI Campus Lugano / Studio Foce, Via Foce 1, 6900 Lugano",
+      "date_label": "Fall Semester · Through Dec 18, 2026 · 20:30 CET",
+      "start_date": "2026-11-29",
+      "end_date": "2026-12-18",
+      "summary": "Open original-language world cinema and documentary screenings in Lugano with post-screening discussions open to students, researchers, and residents.",
+      "price": "Free Entry (Campus Screenings)",
+      "is_free": true,
+      "tags": [
+        "Free Screening",
+        "Cine-Club",
+        "Lugano"
+      ],
+      "url": "https://www.luganoeventi.ch/en/"
+    },
+    {
+      "id": "ti-locarno-film-festival-2027",
+      "canton": "TI",
+      "city": "Locarno",
+      "lat": 46.1708,
+      "lng": 8.7942,
+      "category": "film",
+      "title": "Locarno Film Festival — 80th Edition (Piazza Grande)",
+      "venue": "Piazza Grande & PalaCinema, 6600 Locarno",
+      "date_label": "Aug 4 – Aug 14, 2027 · Official Dates",
+      "start_date": "2027-08-04",
+      "end_date": "2027-08-14",
+      "summary": "80th edition of Switzerland's flagship international auteur film festival with nightly 8,000-seat open-air premieres on Piazza Grande and free public talks.",
+      "price": "Free Public Talks / Festival Passes",
       "is_free": true,
       "tags": [
         "Film Festival",
-        "Free Talks",
+        "Piazza Grande",
         "locarnofestival.ch"
       ],
       "url": "https://www.locarnofestival.ch/"
@@ -4540,12 +4584,12 @@
       "lat": 46.1972,
       "lng": 9.0268,
       "category": "film",
-      "title": "Castellinaria — Festival Internazionale del Cinema Giovane",
+      "title": "Castellinaria — Festival Internazionale del Cinema Giovane (2027)",
       "venue": "Espocentro & Teatro Sociale, 6500 Bellinzona",
-      "date_label": "Festival & Echo Screenings · Nov – Dec 2026",
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-20",
-      "summary": "Ticino's flagship international youth and human-stories film festival featuring international premieres, jury debates, and free public roundtables.",
+      "date_label": "Mid-Nov 2027 (2026 Edition Ended Nov 21)",
+      "start_date": "2027-11-13",
+      "end_date": "2027-11-20",
+      "summary": "Ticino's annual international youth and human-stories film festival in Bellinzona (next edition mid-November 2027; exact dates TBA).",
       "price": "Free Panels / Reduced Student Pass",
       "is_free": true,
       "tags": [
@@ -4554,28 +4598,6 @@
         "Bellinzona"
       ],
       "url": "https://www.castellinaria.ch/"
-    },
-    {
-      "id": "ti-usi-lugano-cineclub-2026",
-      "canton": "TI",
-      "city": "Lugano",
-      "lat": 46.0109,
-      "lng": 8.9581,
-      "category": "film",
-      "title": "USI Campus Ciné-Club & Studio Foce Independent Film Nights",
-      "venue": "USI Campus Lugano / Studio Foce, Via Foce 1, 6900 Lugano",
-      "date_label": "Wednesdays · Nov 28 – Dec 18, 2026 · 20:30 CET",
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-18",
-      "summary": "Open original-language world cinema and documentary screenings in Lugano with post-screening discussions open to students, researchers, and residents.",
-      "price": "Free Entry (Campus Screenings)",
-      "is_free": true,
-      "tags": [
-        "Free Screening",
-        "Cine-Club",
-        "Lugano"
-      ],
-      "url": "https://www.luganoeventi.ch/en/"
     },
     {
       "id": "ti-masi-lugano",
@@ -4969,28 +4991,6 @@
       "url": "https://www.myscience.ch/events/id145352-epfl_pre-neurips_2026_poster_session-swiss_federal_institute_of_technology_lausanne_epfl"
     },
     {
-      "id": "vd-unil-anthropocene-colloquium",
-      "canton": "VD",
-      "city": "Lausanne",
-      "lat": 46.5228,
-      "lng": 6.5794,
-      "category": "academic",
-      "title": "UNIL Interdisciplinary Colloquium: Ecological Transitions & Society",
-      "venue": "UNIL Dorigny Campus, Géopolis, Lausanne",
-      "date_label": "Dec 8, 2026 · 17:15 CET",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "summary": "University of Lausanne public symposium bridging environmental humanities, social policy, and Alpine ecology.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "UNIL Lausanne",
-        "Sustainability",
-        "agenda.ch"
-      ],
-      "url": "https://agenda.unil.ch/"
-    },
-    {
       "id": "vd-ferroelectric-photonic-integrated-circu-ab4cc3",
       "canton": "VD",
       "city": "Lausanne",
@@ -5011,6 +5011,28 @@
         "Free"
       ],
       "url": "https://www.myscience.ch/events/id145357-ferroelectric_photonic_integrated_circuits_fabrication-driven_applications-swiss_federal_institute_of_technology_lausanne_epfl"
+    },
+    {
+      "id": "vd-unil-anthropocene-colloquium",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5228,
+      "lng": 6.5794,
+      "category": "academic",
+      "title": "UNIL Interdisciplinary Colloquium: Ecological Transitions & Society",
+      "venue": "UNIL Dorigny Campus, Géopolis, Lausanne",
+      "date_label": "Dec 8, 2026 · 17:15 CET",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "University of Lausanne public symposium bridging environmental humanities, social policy, and Alpine ecology.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "UNIL Lausanne",
+        "Sustainability",
+        "agenda.ch"
+      ],
+      "url": "https://agenda.unil.ch/"
     },
     {
       "id": "vd-marvel-junior-seminar-6add39",
@@ -5065,8 +5087,8 @@
       "category": "film",
       "title": "Cinémathèque suisse @ Capitole Lausanne — Restored Classics & Free Gallery",
       "venue": "Cinéma Capitole, Avenue du Théâtre 6, 1005 Lausanne",
-      "date_label": "Daily Screenings · Nov 2026 – Feb 2027",
-      "start_date": "2026-11-28",
+      "date_label": "Daily Repertory Screenings · Nov 2026 – Feb 2027",
+      "start_date": "2026-11-29",
       "end_date": "2027-02-28",
       "summary": "Switzerland's national film archive theater (869 seats) presenting restored world cinema masterpieces, filmmaker guests, and a free exhibition gallery.",
       "price": "Free Foyer Gallery / Screenings CHF 10–15",
@@ -5085,12 +5107,12 @@
       "lat": 46.3822,
       "lng": 6.2398,
       "category": "film",
-      "title": "Visions du Réel On Tour & Free Documentary Encounters",
-      "venue": "Usine à Gaz & Cinéma Capitole, 1260 Nyon",
-      "date_label": "Monthly Screenings · Dec 2026 – Apr 2027",
-      "start_date": "2026-11-29",
-      "end_date": "2027-04-25",
-      "summary": "Award-winning non-fiction films and free director Q&As hosted by Switzerland's flagship international documentary film festival in Nyon.",
+      "title": "Visions du Réel — 58th International Documentary Film Festival Nyon",
+      "venue": "Théâtre de Marens, Usine à Gaz & Capitole, 1260 Nyon",
+      "date_label": "Apr 9 – Apr 18, 2027 · Official Dates",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-18",
+      "summary": "Switzerland's premier international documentary film festival on Lake Geneva featuring world premieres, masterclasses, and free director Q&As.",
       "price": "Free Q&As / Under-26 Discounts",
       "is_free": true,
       "tags": [
@@ -5930,28 +5952,6 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69160"
     },
     {
-      "id": "zh-uzh-public-ringvorlesung",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "UZH Public Ringvorlesung: Democracy, Media & AI in Europe",
-      "venue": "University of Zurich Main Building (KOL), Rämistrasse 71",
-      "date_label": "Dec 2, 2026 · 18:15 CET",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "summary": "Interdisciplinary University of Zurich public lecture series uniting social scientists, legal scholars, and computational researchers.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "UZH Zürich",
-        "Ringvorlesung",
-        "Social Sciences"
-      ],
-      "url": "https://www.agenda.uzh.ch/"
-    },
-    {
       "id": "zh-environment-konstanz-germany-30-nov-exk-dbd239",
       "canton": "ZH",
       "city": "Zürich",
@@ -5974,6 +5974,28 @@
       "url": "https://www.myscience.ch/events/id145345-exkursion_zum_tierheim-universitaet_konstanz"
     },
     {
+      "id": "zh-uzh-public-ringvorlesung",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3747,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "UZH Public Ringvorlesung: Democracy, Media & AI in Europe",
+      "venue": "University of Zurich Main Building (KOL), Rämistrasse 71",
+      "date_label": "Dec 2, 2026 · 18:15 CET",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "summary": "Interdisciplinary University of Zurich public lecture series uniting social scientists, legal scholars, and computational researchers.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "UZH Zürich",
+        "Ringvorlesung",
+        "Social Sciences"
+      ],
+      "url": "https://www.agenda.uzh.ch/"
+    },
+    {
       "id": "zh-29-11-2026-13-00-f-hrung-in-neubenennen-e58af8",
       "canton": "ZH",
       "city": "Zürich",
@@ -5994,6 +6016,28 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=68136"
+    },
+    {
+      "id": "zh-computer-science-konstanz-germany-30-no-feb2ad",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3737,
+      "lng": 8.5498,
+      "category": "academic",
+      "title": "Computer Science Konstanz, Germany - 30 Nov Understanding Deep Vision Models and Its Benefits Universit�t Konstanz",
+      "venue": "Swiss Academic Campus, Zürich",
+      "date_label": "2026-12-03 · Swiss Academic Campus",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "summary": "Upcoming Swiss academic session hosted at Swiss Academic Campus (Zürich), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "Swiss Academic Campus",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145346-understanding_deep_vision_models_and_its_benefits-universitaet_konstanz"
     },
     {
       "id": "zh-eth-venture-challenge",
@@ -6038,28 +6082,6 @@
         "Villa Bleuler"
       ],
       "url": "https://www.sik-isea.ch/en/"
-    },
-    {
-      "id": "zh-computer-science-konstanz-germany-30-no-feb2ad",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3737,
-      "lng": 8.5498,
-      "category": "academic",
-      "title": "Computer Science Konstanz, Germany - 30 Nov Understanding Deep Vision Models and Its Benefits Universit�t Konstanz",
-      "venue": "Swiss Academic Campus, Zürich",
-      "date_label": "2026-12-03 · Swiss Academic Campus",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Upcoming Swiss academic session hosted at Swiss Academic Campus (Zürich), indexed via myScience Switzerland.",
-      "price": "Free / Open Academic Registration",
-      "is_free": true,
-      "tags": [
-        "myscience.ch",
-        "Swiss Academic Campus",
-        "Free"
-      ],
-      "url": "https://www.myscience.ch/events/id145346-understanding_deep_vision_models_and_its_benefits-universitaet_konstanz"
     },
     {
       "id": "zh-29-11-2026-14-00-familien-workshops-jah-b2befc",
@@ -6348,50 +6370,6 @@
       "url": "https://gs.ethz.ch/en/"
     },
     {
-      "id": "zh-eth-uzh-filmstelle",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3765,
-      "lng": 8.5479,
-      "category": "film",
-      "title": "Filmstelle VSETH / UZH — Campus 35mm & Arthouse Screenings",
-      "venue": "ETH Zürich Main Building, Auditorium Maximum (HG F 30)",
-      "date_label": "Tue & Thu · Nov 28 – Dec 19, 2026 · 19:30 CET",
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-19",
-      "summary": "Historic student cinema commission at ETH and UZH screening curated 35mm classics, sci-fi essays, and festival gems in the Audimax.",
-      "price": "Free (Members) / CHF 7 Guests",
-      "is_free": true,
-      "tags": [
-        "Free / Student",
-        "35mm Cinema",
-        "ETH Zürich"
-      ],
-      "url": "https://www.filmstelle.ch/"
-    },
-    {
-      "id": "zh-kurzfilmtage-winterthur",
-      "canton": "ZH",
-      "city": "Winterthur",
-      "lat": 47.4984,
-      "lng": 8.7289,
-      "category": "film",
-      "title": "Internationale Kurzfilmtage Winterthur — Best-of & Free Filmmaker Talks",
-      "venue": "Casinotheater & Cameo Kino, Lagerplatz 19, 8400 Winterthur",
-      "date_label": "Season Highlights · Nov 28, 2026 – Jan 31, 2027",
-      "start_date": "2026-11-28",
-      "end_date": "2027-01-31",
-      "summary": "Switzerland's premier short film festival institution presenting curated Swiss & international short-film reels and free industry conversations.",
-      "price": "Free Talks / Student Discounts",
-      "is_free": true,
-      "tags": [
-        "Short Film Festival",
-        "Free Talks",
-        "Winterthur"
-      ],
-      "url": "https://www.kurzfilmtage.ch/en"
-    },
-    {
       "id": "zh-filmpodium-municipal-cinema",
       "canton": "ZH",
       "city": "Zürich",
@@ -6412,6 +6390,50 @@
         "Zürich"
       ],
       "url": "https://www.filmpodium.ch/"
+    },
+    {
+      "id": "zh-eth-uzh-filmstelle",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3765,
+      "lng": 8.5479,
+      "category": "film",
+      "title": "Filmstelle VSETH / UZH — Campus 35mm & Arthouse Screenings",
+      "venue": "ETH Zürich Main Building, Auditorium Maximum (HG F 30)",
+      "date_label": "Fall Semester · Tue & Thu through Dec 19, 2026 · 19:30",
+      "start_date": "2026-11-29",
+      "end_date": "2026-12-19",
+      "summary": "Historic student cinema commission at ETH and UZH screening curated 35mm classics, sci-fi essays, and festival gems in the Audimax.",
+      "price": "Free (Members) / CHF 7 Guests",
+      "is_free": true,
+      "tags": [
+        "Free / Student",
+        "35mm Cinema",
+        "ETH Zürich"
+      ],
+      "url": "https://www.filmstelle.ch/"
+    },
+    {
+      "id": "zh-kurzfilmtage-winterthur",
+      "canton": "ZH",
+      "city": "Winterthur",
+      "lat": 47.4984,
+      "lng": 8.7289,
+      "category": "film",
+      "title": "Internationale Kurzfilmtage Winterthur — 31st Short Film Festival",
+      "venue": "Casinotheater & Cameo Kino, Lagerplatz 19, 8400 Winterthur",
+      "date_label": "Nov 9 – Nov 14, 2027 · Official Dates (2026 Ended Nov 8)",
+      "start_date": "2027-11-09",
+      "end_date": "2027-11-14",
+      "summary": "Switzerland's premier international short film festival returning November 9–14, 2027 with curated short-film competitions and free industry talks.",
+      "price": "Free Talks / Student Discounts",
+      "is_free": true,
+      "tags": [
+        "Short Film Festival",
+        "Free Talks",
+        "Winterthur"
+      ],
+      "url": "https://www.kurzfilmtage.ch/en"
     },
     {
       "id": "zh-kunsthaus-2026",

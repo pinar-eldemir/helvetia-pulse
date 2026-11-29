@@ -1,7 +1,7 @@
 {
   "window_label": "29 Nov – 06 Dec 2026",
-  "generated_at": "2026-11-29T11:14:24+01:00",
-  "total_active_this_week": 211,
+  "generated_at": "2026-11-29T11:33:35+01:00",
+  "total_active_this_week": 202,
   "highlights": [
     {
       "id": "ge-mamco-art-geneve",
@@ -26,26 +26,26 @@
       "url": "https://www.bo-noel.ch/"
     },
     {
-      "id": "ti-pala-cinema-locarno-2026",
-      "canton": "TI",
-      "city": "Locarno",
+      "id": "lu-stattkino-bourbaki",
+      "canton": "LU",
+      "city": "Lucerne",
       "category": "film",
-      "title": "PalaCinema Locarno — Locarno Film Festival Year-Round Screenings & Free Talks",
-      "venue": "PalaCinema, Piazza Remo Rossi 1, 6600 Locarno",
-      "date_label": "Weekly Screenings · Nov 2026 – Mar 2027",
-      "price": "Free Talks / Screenings CHF 0–15",
-      "url": "https://www.locarnofestival.ch/"
+      "title": "stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema",
+      "venue": "Löwenplatz 11, 6004 Luzern",
+      "date_label": "Daily · Nov 28, 2026 – Mar 15, 2027",
+      "price": "Reduced Student & Under-26 Rates",
+      "url": "https://www.stattkino.ch/"
     },
     {
-      "id": "be-lichtspiel-kinemathek",
-      "canton": "BE",
-      "city": "Bern",
+      "id": "sg-kinok-lokremise",
+      "canton": "SG",
+      "city": "St. Gallen",
       "category": "film",
-      "title": "Lichtspiel / Kinemathek Bern — Living Cinema Archive & Short Reels",
-      "venue": "Sandrainstrasse 3, 3007 Bern",
-      "date_label": "Thu–Sun · Nov 28, 2026 – Feb 2027",
-      "price": "Swiss Museum Pass Free / Reduced CHF 12",
-      "url": "https://lichtspiel.ch/en/"
+      "title": "Kinok — Cinema in der Lokremise St. Gallen",
+      "venue": "Grünbergstrasse 7, 9000 St. Gallen",
+      "date_label": "Daily Arthouse & Doc Screenings · 2026/27",
+      "price": "CHF 12–17 (Student Discount)",
+      "url": "https://www.kinok.ch/"
     },
     {
       "id": "ge-enqu-ter-sur-la-violence-aux-fronti-res-d415f0",
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (29 Nov – 06 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [TI · Locarno] PalaCinema Locarno — Locarno Film Festival Year-Round Screenings & Free Talks — Free Talks / Screenings CHF 0–15\n4. 🎬 [BE · Bern] Lichtspiel / Kinemathek Bern — Living Cinema Archive & Short Reels — Swiss Museum Pass Free / Reduced CHF 12\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] ETH AI Center Research Tea & Multimodal Agents Seminar — Free Entry\n7. 🤝 [TI · Lugano] Impact Hub Ticino — Creative & Sustainable Innovators Apéro — Free (RSVP)\n8. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (29 Nov – 06 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] ETH AI Center Research Tea & Multimodal Agents Seminar — Free Entry\n7. 🤝 [TI · Lugano] Impact Hub Ticino — Creative & Sustainable Innovators Apéro — Free (RSVP)\n8. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }

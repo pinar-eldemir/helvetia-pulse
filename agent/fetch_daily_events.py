@@ -832,11 +832,12 @@ def build_weekly_digest(items: list[dict], today: date) -> dict:
 
 def merge_and_prune(existing_payload: dict, baseline_items: list[dict], wikidata_museums: list[dict], fresh_events: list[dict], today: date, new_sources: list[str]) -> dict:
     existing_items: list[dict] = existing_payload.get("items", [])
+    baseline_ids = {b["id"] for b in baseline_items}
     by_key: dict[tuple[str, str], dict] = {}
     existing_norm_titles: set[tuple[str, str]] = set()
 
-    # 1. Keep unexpired existing items + baseline curated items (baseline refreshes curated fields cleanly)
-    for item in existing_items + baseline_items:
+    # 1. Keep unexpired existing items (skipping old copies of baseline IDs so baseline edits replace them cleanly)
+    for item in [it for it in existing_items if it.get("id") not in baseline_ids] + baseline_items:
         end_str = item.get("end_date") or today.isoformat()
         try:
             end_dt = date.fromisoformat(end_str[:10])
