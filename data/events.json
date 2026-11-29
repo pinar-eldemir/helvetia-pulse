@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-29T11:09:07+01:00",
+    "last_updated": "2026-11-29T11:12:41+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 230,
+    "total_items": 236,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "29 Nov – 06 Dec 2026",
-    "generated_at": "2026-11-29T11:09:07+01:00",
-    "total_active_this_week": 203,
+    "generated_at": "2026-11-29T11:12:41+01:00",
+    "total_active_this_week": 209,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -2417,6 +2417,138 @@
         "Geneva"
       ],
       "url": "http://agenda.unige.ch/events/view/46294"
+    },
+    {
+      "id": "ge-webinaire-r-seau-douleur-la-douleur-neu-facf72",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
+      "lng": 6.1449,
+      "category": "academic",
+      "title": "Webinaire Réseau douleur : la douleur neuropathique",
+      "venue": "En ligne via teams",
+      "date_label": "2026-11-30 · UNIGE Geneva",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Sur inscription",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47147"
+    },
+    {
+      "id": "ge-r-viser-avec-l-ia-7c51b1",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1979,
+      "lng": 6.1464,
+      "category": "academic",
+      "title": "Réviser avec l'IA",
+      "venue": "Bibliothèque (M2220)",
+      "date_label": "2026-11-30 · UNIGE Geneva",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Vous vous demandez comment utiliser l’IA pour réviser de manière plus stratégique, plus efficace et plus motivante? Vous ne savez pas quelles tâches de révision vous pouvez déléguer à l’IA sans qu’elle n’e",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47300"
+    },
+    {
+      "id": "ge-how-product-mix-auctions-led-to-tropica-5152cb",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1992,
+      "lng": 6.1419,
+      "category": "academic",
+      "title": "How product-mix auctions led to tropical geometry to analyse demand",
+      "venue": "Room 1-15, Séminaire \"Fables Géométriques\"",
+      "date_label": "2026-11-30 · UNIGE Geneva",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Product-mix auctions proved to be a very useful tool to address efficient allocations of multiple indivisible goods. It is demonstrated how the work on product-mix auctions naturally led to tropical geomet",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47492"
+    },
+    {
+      "id": "ge-unravelling-the-composition-and-role-of-cbae96",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2005,
+      "lng": 6.1434,
+      "category": "academic",
+      "title": "“Unravelling the composition and role of the intraconoidal microtubules in Toxoplasma gondii”",
+      "venue": "Le lundi 30 novembre 2026 à 15:00 CMU, J-L. Reverdin (88), CMU Rue Michel-Servet 1, 1206  Genèv",
+      "date_label": "2026-11-30 · UNIGE Geneva",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Soutenance de thèse - Life Sciences PhD School M. Albert Tell i Puig, candidat au Doctorat ès sciences en Sciences de la vie des Facultés de médecine et des sciences, mention Sciences biomédicales. Soutien",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47286"
+    },
+    {
+      "id": "ge-gsem-soutenance-de-th-se-doctorat-en-sy-c20198",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2018,
+      "lng": 6.1449,
+      "category": "academic",
+      "title": "GSEM - Soutenance de thèse - Doctorat en Système d’Information - MA Le",
+      "venue": "Salle 432",
+      "date_label": "2026-11-30 · UNIGE Geneva",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Thèse intitulée: “AI Educational Tools in Surgical Hand Gesture Training: Application to Medical Students Context” «Les outils pédagogiques d'IA dans l'apprentissage de la gestuelle chirurgicale : applicat",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47401"
+    },
+    {
+      "id": "ge-auscultation-des-relations-de-confiance-a5f2b8",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
+      "lng": 6.1464,
+      "category": "academic",
+      "title": "« Auscultation des relations de confiance : Les relations de confiance dans un contexte médical »",
+      "venue": "Auditoire Boymond",
+      "date_label": "2026-11-30 · UNIGE Geneva",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "summary": "Public lecture or symposium hosted at the University of Geneva.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47362"
     },
     {
       "id": "ge-graduate-institute-governance",

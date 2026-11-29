@@ -177,11 +177,11 @@ def fetch_wikidata_swiss_museums(today: date) -> list[dict]:
       ?muni wdt:P131* ?canton .
       ?canton wdt:P300 ?isoCode .
       FILTER(STRSTARTS(?isoCode, "CH-") && STRLEN(?isoCode) = 5)
-      FILTER(?sitelinks >= 6)
+      FILTER(?sitelinks >= 4)
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en,de,fr,it". }
     }
     ORDER BY DESC(?sitelinks)
-    LIMIT 110
+    LIMIT 165
     """
     url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"format": "json", "query": sparql})
     results: list[dict] = []
@@ -298,7 +298,7 @@ def fetch_unige_agenda_ics(today: date) -> list[dict]:
         horizon = today + timedelta(days=30)
 
         for idx, blk in enumerate(blocks):
-            if len(results) >= 10:
+            if len(results) >= 16:
                 break
             end_pos = blk.find("END:VEVENT")
             body = blk[:end_pos] if end_pos != -1 else blk
