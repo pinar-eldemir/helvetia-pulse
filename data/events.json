@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-11-29T11:33:35+01:00",
+    "last_updated": "2026-11-29T11:36:42+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "29 Nov – 06 Dec 2026",
-    "generated_at": "2026-11-29T11:33:35+01:00",
-    "total_active_this_week": 202,
+    "generated_at": "2026-11-29T11:36:42+01:00",
+    "total_active_this_week": 201,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -123,26 +123,26 @@
         "url": "https://ai.ethz.ch/news-and-events.html"
       },
       {
-        "id": "ti-impacthub-ticino-apero",
-        "canton": "TI",
-        "city": "Lugano",
+        "id": "be-civic-tech-meetup",
+        "canton": "BE",
+        "city": "Bern",
         "category": "networking",
-        "title": "Impact Hub Ticino — Creative & Sustainable Innovators Apéro",
-        "venue": "Via Ciseri 3, 6900 Lugano",
-        "date_label": "First & Third Thursdays · Nov 28 – Dec 19, 2026 · 18:00",
+        "title": "Swiss GovTech & Open Data Community Night",
+        "venue": "Welle7 Workspace, Bern Hauptbahnhof",
+        "date_label": "Nov 30, 2026 · 17:30 CET",
         "price": "Free (RSVP)",
-        "url": "https://ticino.impacthub.ch/"
+        "url": "https://opendata.ch/"
       },
       {
-        "id": "bs-impacthub-basel-founders",
-        "canton": "BS",
-        "city": "Basel",
+        "id": "zh-startup-camp-india-healthtech-2027-126cbd",
+        "canton": "ZH",
+        "city": "Zürich",
         "category": "networking",
-        "title": "Impact Hub Basel — Circular Economy & Social Founders Mixer",
-        "venue": "Münchensteinerstrasse 274a (Dreispitz), 4053 Basel",
-        "date_label": "Thursdays · Nov 29 – Dec 18, 2026 · 17:30 CET",
-        "price": "Free Entry",
-        "url": "https://basel.impacthub.ch/events/"
+        "title": "Startup Camp India – Healthtech 2027",
+        "venue": "Zürich, Switzerland",
+        "date_label": "2026-11-30 · Zürich",
+        "price": "See Registration",
+        "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
       },
       {
         "id": "be-zentrum-paul-klee",
@@ -167,7 +167,7 @@
         "url": "https://www.fondationbeyeler.ch/en/"
       }
     ],
-    "social_post": "This Week Across Switzerland's 26 Cantons (29 Nov – 06 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] ETH AI Center Research Tea & Multimodal Agents Seminar — Free Entry\n7. 🤝 [TI · Lugano] Impact Hub Ticino — Creative & Sustainable Innovators Apéro — Free (RSVP)\n8. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+    "social_post": "This Week Across Switzerland's 26 Cantons (29 Nov – 06 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] ETH AI Center Research Tea & Multimodal Agents Seminar — Free Entry\n7. 🤝 [BE · Bern] Swiss GovTech & Open Data Community Night — Free (RSVP)\n8. 🤝 [ZH · Zürich] Startup Camp India – Healthtech 2027 — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
   },
   "cantons": [
     {
@@ -661,8 +661,12 @@
       "title": "Park Innovaare — Deep-Tech, Quantum & MedTech Networking Forum",
       "venue": "Park Innovaare, Delivery Lab, 5234 Villigen",
       "date_label": "Dec 2 – Dec 16, 2026 · Afternoon & Apéro",
-      "start_date": "2026-11-29",
+      "start_date": "2026-12-02",
       "end_date": "2026-12-16",
+      "closed_weekdays": [
+        0,
+        6
+      ],
       "summary": "Innovation park adjacent to the Paul Scherrer Institute (PSI) connecting photonics, quantum, and radiopharma founders with researchers.",
       "price": "Free (Registration)",
       "is_free": true,
@@ -824,6 +828,11 @@
       "date_label": "Thu–Sun Archive Screenings · Nov 2026 – Feb 2027",
       "start_date": "2026-11-29",
       "end_date": "2027-02-28",
+      "closed_weekdays": [
+        1,
+        2,
+        3
+      ],
       "summary": "Bern's beloved historic cinema archive screening rare Swiss documentary reels, experimental shorts, and open projector tours.",
       "price": "Swiss Museum Pass Free / Reduced CHF 12",
       "is_free": false,
@@ -2074,9 +2083,17 @@
       "category": "networking",
       "title": "Impact Hub Basel — Circular Economy & Social Founders Mixer",
       "venue": "Münchensteinerstrasse 274a (Dreispitz), 4053 Basel",
-      "date_label": "Thursdays · Nov 29 – Dec 18, 2026 · 17:30 CET",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-18",
+      "date_label": "Thursdays · Dec 3 – Dec 17, 2026 · 17:30 CET",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-17",
+      "closed_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
       "summary": "Community meetup on the Basel Dreispitz campus uniting sustainability founders, life-science researchers, and creative practitioners.",
       "price": "Free Entry",
       "is_free": true,
@@ -2143,6 +2160,10 @@
       "date_label": "Wed–Sun · 12:00–18:00 (First Thu Free Evening)",
       "start_date": "2026-11-28",
       "end_date": "2027-02-28",
+      "closed_weekdays": [
+        1,
+        2
+      ],
       "summary": "Bilingual contemporary art center in Fribourg's lower old town presenting experimental exhibitions, sonic performances, and talks.",
       "price": "CHF 8 / Students CHF 5 / Museum Pass Free",
       "is_free": false,
@@ -2321,28 +2342,6 @@
         "Geneva"
       ],
       "url": "http://agenda.unige.ch/events/view/46378"
-    },
-    {
-      "id": "ge-campus-biotech-neuro-colloquium",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2221,
-      "lng": 6.1483,
-      "category": "academic",
-      "title": "Campus Biotech Geneva — Neurotech & Human Neuroscience Colloquium",
-      "venue": "Chemin des Mines 9, 1202 Genève",
-      "date_label": "Weekly Lectures · Nov 29 – Dec 19, 2026",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-19",
-      "summary": "Joint EPFL–UNIGE–Wyss Center scientific lectures exploring brain-computer interfaces, affective computing, and translational neurotechnology.",
-      "price": "Free (Registration)",
-      "is_free": true,
-      "tags": [
-        "Campus Biotech",
-        "EPFL / UNIGE",
-        "Neuroscience"
-      ],
-      "url": "https://www.campusbiotech.ch/en/events"
     },
     {
       "id": "ge-revue-syst-matique-biom-dicale-identifi-bfa840",
@@ -2585,6 +2584,32 @@
         "Geneva"
       ],
       "url": "http://agenda.unige.ch/events/view/47362"
+    },
+    {
+      "id": "ge-campus-biotech-neuro-colloquium",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2221,
+      "lng": 6.1483,
+      "category": "academic",
+      "title": "Campus Biotech Geneva — Neurotech & Human Neuroscience Colloquium",
+      "venue": "Chemin des Mines 9, 1202 Genève",
+      "date_label": "Weekly Lectures · Nov 30 – Dec 18, 2026",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-18",
+      "closed_weekdays": [
+        0,
+        6
+      ],
+      "summary": "Joint EPFL–UNIGE–Wyss Center scientific lectures exploring brain-computer interfaces, affective computing, and translational neurotechnology.",
+      "price": "Free (Registration)",
+      "is_free": true,
+      "tags": [
+        "Campus Biotech",
+        "EPFL / UNIGE",
+        "Neuroscience"
+      ],
+      "url": "https://www.campusbiotech.ch/en/events"
     },
     {
       "id": "ge-graduate-institute-governance",
@@ -3503,9 +3528,9 @@
       "category": "artistic",
       "title": "Lucerne Symphony Orchestra — Concert Evening at KKL",
       "venue": "KKL Luzern Concert Hall (Jean Nouvel), Europaplatz 1",
-      "date_label": "Nov 28 & Dec 12, 2026 · 19:30 CET",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
+      "date_label": "Dec 12, 2026 · 19:30 CET",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
       "summary": "Acclaimed orchestral performance inside Jean Nouvel's world-renowned acoustic concert hall on the shores of Lake Lucerne.",
       "price": "From CHF 35 (Students CHF 20)",
       "is_free": false,
@@ -3623,8 +3648,12 @@
       "title": "Technopark Luzern — Central Switzerland Startup & AI Pitch Night",
       "venue": "Platz 4, 6039 Root D4 (Luzern)",
       "date_label": "Dec 3 – Dec 17, 2026 · 17:00 CET",
-      "start_date": "2026-11-29",
+      "start_date": "2026-12-03",
       "end_date": "2026-12-17",
+      "closed_weekdays": [
+        0,
+        6
+      ],
       "summary": "Central Swiss innovation mixer pairing HSLU spin-offs, industrial R&D leads, and angel investors.",
       "price": "Free (RSVP)",
       "is_free": true,
@@ -3644,9 +3673,13 @@
       "category": "academic",
       "title": "EPFL Microcity Neuchâtel — Microengineering & Quantum Timekeeping Talk",
       "venue": "Rue de la Maladière 71, 2000 Neuchâtel",
-      "date_label": "Dec 2026 Public Colloquium Series",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-20",
+      "date_label": "Dec 1 – Dec 18, 2026 · Public Colloquium Series",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-18",
+      "closed_weekdays": [
+        0,
+        6
+      ],
       "summary": "Public scientific seminars hosted at EPFL's Neuchâtel Microcity hub exploring atomic clocks, photovoltaics, and precision actuators.",
       "price": "Free Entry",
       "is_free": true,
@@ -3669,6 +3702,10 @@
       "date_label": "Wed–Sun · 14:00–18:00 (Thu to 20:00)",
       "start_date": "2026-11-28",
       "end_date": "2027-02-20",
+      "closed_weekdays": [
+        1,
+        2
+      ],
       "summary": "Independent contemporary art center in Neuchâtel known for multidisciplinary collective curating and free public access.",
       "price": "Free Entry",
       "is_free": true,
@@ -3997,6 +4034,9 @@
       "date_label": "Tue–Sun · 12:00–18:00",
       "start_date": "2026-11-28",
       "end_date": "2027-02-14",
+      "closed_weekdays": [
+        1
+      ],
       "summary": "Laboratory for contemporary international and Swiss art practice hosting exhibitions, artist readings, and curatorial dialogues.",
       "price": "CHF 9 / Students CHF 6 / Museum Pass Free",
       "is_free": false,
@@ -4358,28 +4398,6 @@
       }
     },
     {
-      "id": "ti-idsia-usi-ai-colloquium",
-      "canton": "TI",
-      "city": "Lugano",
-      "lat": 46.0114,
-      "lng": 8.9609,
-      "category": "academic",
-      "title": "IDSIA USI-SUPSI — Artificial Intelligence & Robotics Public Seminar",
-      "venue": "Campus Est Lugano, Via la Santa 1, 6962 Lugano-Viganello",
-      "date_label": "Fridays · Nov 28 – Dec 18, 2026 · 14:00 CET",
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-18",
-      "summary": "Open research seminar at the Dalle Molle Institute for Artificial Intelligence in Lugano covering deep learning, continual learning, and autonomous systems.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "IDSIA",
-        "USI Lugano",
-        "AI Research"
-      ],
-      "url": "https://www.idsia.ch/"
-    },
-    {
       "id": "ti-usi-idsia-ai-seminar",
       "canton": "TI",
       "city": "Lugano",
@@ -4444,6 +4462,36 @@
         "Free"
       ],
       "url": "https://www.myscience.ch/events/id145368-infoabend_master_business_administration-ost-ostschweizer_fachhochschule-rapperswil"
+    },
+    {
+      "id": "ti-idsia-usi-ai-colloquium",
+      "canton": "TI",
+      "city": "Lugano",
+      "lat": 46.0114,
+      "lng": 8.9609,
+      "category": "academic",
+      "title": "IDSIA USI-SUPSI — Artificial Intelligence & Robotics Public Seminar",
+      "venue": "Campus Est Lugano, Via la Santa 1, 6962 Lugano-Viganello",
+      "date_label": "Fridays · Dec 4 – Dec 18, 2026 · 14:00 CET",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-18",
+      "closed_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "summary": "Open research seminar at the Dalle Molle Institute for Artificial Intelligence in Lugano covering deep learning, continual learning, and autonomous systems.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "IDSIA",
+        "USI Lugano",
+        "AI Research"
+      ],
+      "url": "https://www.idsia.ch/"
     },
     {
       "id": "ti-economics-interdisciplinary-all-categor-c2ecd7",
@@ -4542,9 +4590,17 @@
       "category": "film",
       "title": "USI Campus Ciné-Club & Studio Foce Independent Film Nights",
       "venue": "USI Campus Lugano / Studio Foce, Via Foce 1, 6900 Lugano",
-      "date_label": "Fall Semester · Through Dec 18, 2026 · 20:30 CET",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-18",
+      "date_label": "Wednesdays · Dec 2 – Dec 16, 2026 · 20:30 CET",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-16",
+      "closed_weekdays": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
       "summary": "Open original-language world cinema and documentary screenings in Lugano with post-screening discussions open to students, researchers, and residents.",
       "price": "Free Entry (Campus Screenings)",
       "is_free": true,
@@ -4757,9 +4813,17 @@
       "category": "networking",
       "title": "Impact Hub Ticino — Creative & Sustainable Innovators Apéro",
       "venue": "Via Ciseri 3, 6900 Lugano",
-      "date_label": "First & Third Thursdays · Nov 28 – Dec 19, 2026 · 18:00",
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-19",
+      "date_label": "First & Third Thursdays · Dec 3 & Dec 17, 2026 · 18:00",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-17",
+      "closed_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
       "summary": "Community networking evening in central Lugano connecting southern Swiss social entrepreneurs, artists, researchers, and designers.",
       "price": "Free (RSVP)",
       "is_free": true,
@@ -5798,28 +5862,6 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
     },
     {
-      "id": "zh-empa-eawag-science-academy",
-      "canton": "ZH",
-      "city": "Dübendorf / Zürich",
-      "lat": 47.4029,
-      "lng": 8.6108,
-      "category": "academic",
-      "title": "Empa & Eawag Academy — Sustainable Materials & Water Science Symposium",
-      "venue": "Überlandstrasse 133, 8600 Dübendorf",
-      "date_label": "Dec 4 – Dec 15, 2026 · Public Sessions",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-15",
-      "summary": "ETH Domain research institute colloquia at NEST & Empa Academy addressing circular materials, clean energy, and aquatic ecosystems.",
-      "price": "Free (Registration)",
-      "is_free": true,
-      "tags": [
-        "ETH Domain",
-        "Empa / Eawag",
-        "Sustainability"
-      ],
-      "url": "https://www.empa.ch/web/s604/events"
-    },
-    {
       "id": "zh-28-11-2026-09-00-plakatausstellung-disa-910be8",
       "canton": "ZH",
       "city": "Zürich",
@@ -6104,6 +6146,32 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69150"
+    },
+    {
+      "id": "zh-empa-eawag-science-academy",
+      "canton": "ZH",
+      "city": "Dübendorf / Zürich",
+      "lat": 47.4029,
+      "lng": 8.6108,
+      "category": "academic",
+      "title": "Empa & Eawag Academy — Sustainable Materials & Water Science Symposium",
+      "venue": "Überlandstrasse 133, 8600 Dübendorf",
+      "date_label": "Dec 4 – Dec 15, 2026 · Public Sessions",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-15",
+      "closed_weekdays": [
+        0,
+        6
+      ],
+      "summary": "ETH Domain research institute colloquia at NEST & Empa Academy addressing circular materials, clean energy, and aquatic ecosystems.",
+      "price": "Free (Registration)",
+      "is_free": true,
+      "tags": [
+        "ETH Domain",
+        "Empa / Eawag",
+        "Sustainability"
+      ],
+      "url": "https://www.empa.ch/web/s604/events"
     },
     {
       "id": "zh-29-11-2026-14-30-abgesagt-ber-die-macht-a573c5",
@@ -6400,9 +6468,16 @@
       "category": "film",
       "title": "Filmstelle VSETH / UZH — Campus 35mm & Arthouse Screenings",
       "venue": "ETH Zürich Main Building, Auditorium Maximum (HG F 30)",
-      "date_label": "Fall Semester · Tue & Thu through Dec 19, 2026 · 19:30",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-19",
+      "date_label": "Tue & Thu · Dec 1 – Dec 17, 2026 · 19:30 CET",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-17",
+      "closed_weekdays": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
       "summary": "Historic student cinema commission at ETH and UZH screening curated 35mm classics, sci-fi essays, and festival gems in the Audimax.",
       "price": "Free (Members) / CHF 7 Guests",
       "is_free": true,

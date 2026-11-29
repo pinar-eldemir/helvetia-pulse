@@ -1497,7 +1497,7 @@
     const end = item.end_date || start;
     if (isoDate < start || isoDate > end) return false;
 
-    if (item.category === "museum" && Array.isArray(item.closed_weekdays) && item.closed_weekdays.length) {
+    if (Array.isArray(item.closed_weekdays) && item.closed_weekdays.length) {
       const [yy, mm, dd] = isoDate.split("-").map(Number);
       const dow = new Date(yy, mm - 1, dd).getDay();
       if (item.closed_weekdays.includes(dow)) return false;
