@@ -1,7 +1,7 @@
 {
-  "window_label": "30 Nov – 07 Dec 2026",
-  "generated_at": "2026-11-30T18:01:53+01:00",
-  "total_active_this_week": 216,
+  "window_label": "02 Dec – 09 Dec 2026",
+  "generated_at": "2026-12-02T00:59:45+01:00",
+  "total_active_this_week": 221,
   "highlights": [
     {
       "id": "ge-mamco-art-geneve",
@@ -59,37 +59,37 @@
       "url": "http://agenda.unige.ch/events/view/46695"
     },
     {
-      "id": "zh-eth-ai-friday-seminar",
-      "canton": "ZH",
-      "city": "Zürich",
+      "id": "ti-usi-idsia-ai-seminar",
+      "canton": "TI",
+      "city": "Lugano",
       "category": "academic",
-      "title": "ETH AI Center Research Tea & Multimodal Agents Seminar",
-      "venue": "ETH AI Center, OAT Building, Andreasstrasse 5, Zürich",
-      "date_label": "Nov 27 – Nov 30, 2026 · Afternoon Sessions",
+      "title": "IDSIA (USI-SUPSI) Colloquium on Foundation Models & Optimization",
+      "venue": "USI East Campus, Via la Santa 1, Lugano-Viganello",
+      "date_label": "Dec 2, 2026 · 16:00 CET",
       "price": "Free Entry",
-      "url": "https://ai.ethz.ch/news-and-events.html"
+      "url": "https://www.usi.ch/en"
     },
     {
-      "id": "be-civic-tech-meetup",
-      "canton": "BE",
-      "city": "Bern",
+      "id": "bs-impacthub-basel-founders",
+      "canton": "BS",
+      "city": "Basel",
       "category": "networking",
-      "title": "Swiss GovTech & Open Data Community Night",
-      "venue": "Welle7 Workspace, Bern Hauptbahnhof",
-      "date_label": "Nov 30, 2026 · 17:30 CET",
+      "title": "Impact Hub Basel — Circular Economy & Social Founders Mixer",
+      "venue": "Münchensteinerstrasse 274a (Dreispitz), 4053 Basel",
+      "date_label": "Thursdays · Dec 3 – Dec 17, 2026 · 17:30 CET",
+      "price": "Free Entry",
+      "url": "https://basel.impacthub.ch/events/"
+    },
+    {
+      "id": "lu-technopark-luzern-pitch",
+      "canton": "LU",
+      "city": "Root / Lucerne",
+      "category": "networking",
+      "title": "Technopark Luzern — Central Switzerland Startup & AI Pitch Night",
+      "venue": "Platz 4, 6039 Root D4 (Luzern)",
+      "date_label": "Dec 3 – Dec 17, 2026 · 17:00 CET",
       "price": "Free (RSVP)",
-      "url": "https://opendata.ch/"
-    },
-    {
-      "id": "ge-fongit-impact-hub",
-      "canton": "GE",
-      "city": "Geneva",
-      "category": "networking",
-      "title": "Impact Hub & FONGIT Innovation Apéro: Cleantech & SDG Ventures",
-      "venue": "Impact Hub Geneva, Rue Fendt 1 (Cornavin)",
-      "date_label": "Dec 1, 2026 · 18:00 CET",
-      "price": "Free",
-      "url": "https://geneva.impacthub.net/"
+      "url": "https://www.technopark-luzern.ch/events/"
     },
     {
       "id": "be-zentrum-paul-klee",
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (30 Nov – 07 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] ETH AI Center Research Tea & Multimodal Agents Seminar — Free Entry\n7. 🤝 [BE · Bern] Swiss GovTech & Open Data Community Night — Free (RSVP)\n8. 🤝 [GE · Geneva] Impact Hub & FONGIT Innovation Apéro: Cleantech & SDG Ventures — Free\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (02 Dec – 09 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [TI · Lugano] IDSIA (USI-SUPSI) Colloquium on Foundation Models & Optimization — Free Entry\n7. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n8. 🤝 [LU · Root / Lucerne] Technopark Luzern — Central Switzerland Startup & AI Pitch Night — Free (RSVP)\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }
