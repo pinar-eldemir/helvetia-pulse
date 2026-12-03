@@ -150,7 +150,16 @@
       submitBtn: "Submit Event",
       digestBtn: "Weekly Top 10",
       qdateToday: "⚡ Today",
+      qdateOpenNow: "🟢 Open Now",
+      qdateTonight: "🌙 Tonight",
       qdateWeekend: "🥂 This Weekend",
+      heatmapBtn: "Heatmap",
+      heatLow: "Low",
+      heatHigh: "High",
+      btnPoster: "📸 Poster",
+      digestPosterBtn: "📸 Top-10 Poster",
+      openNowCaption: (hhmm) => `Showing venues & events open right now in Switzerland (${hhmm} CET)`,
+      tonightCaption: "Showing evening screenings, concerts, talks & late openings tonight",
       radOff: "All CH",
       freeTodayTag: "✦ Free Today",
       freeEveningTodayTag: "🌙 Free Evening Today",
@@ -273,7 +282,16 @@
       submitBtn: "Event melden",
       digestBtn: "Wochen-Top-10",
       qdateToday: "⚡ Heute",
+      qdateOpenNow: "🟢 Jetzt offen",
+      qdateTonight: "🌙 Heute Abend",
       qdateWeekend: "🥂 Wochenende",
+      heatmapBtn: "Heatmap",
+      heatLow: "Wenig",
+      heatHigh: "Viele",
+      btnPoster: "📸 Poster",
+      digestPosterBtn: "📸 Top-10 Poster",
+      openNowCaption: (hhmm) => `Jetzt in der Schweiz geöffnete Museen & Events (${hhmm} MEZ)`,
+      tonightCaption: "Abendprogramm heute: Kino, Konzerte, Vorträge & Spätöffnungen",
       radOff: "Ganze CH",
       freeTodayTag: "✦ Heute gratis",
       freeEveningTodayTag: "🌙 Gratis-Abend heute",
@@ -394,7 +412,16 @@
       submitBtn: "Proposer",
       digestBtn: "Top 10 Hebdo",
       qdateToday: "⚡ Aujourd'hui",
+      qdateOpenNow: "🟢 Ouvert maintenant",
+      qdateTonight: "🌙 Ce soir",
       qdateWeekend: "🥂 Ce week-end",
+      heatmapBtn: "Densité",
+      heatLow: "Faible",
+      heatHigh: "Élevée",
+      btnPoster: "📸 Affiche",
+      digestPosterBtn: "📸 Affiche Top 10",
+      openNowCaption: (hhmm) => `Lieux et événements ouverts maintenant en Suisse (${hhmm} CET)`,
+      tonightCaption: "Programme de ce soir : cinéma, concerts, conférences & nocturnes",
       radOff: "Toute CH",
       freeTodayTag: "✦ Gratuit aujourd'hui",
       freeEveningTodayTag: "🌙 Nocturne gratuite ce soir",
@@ -515,7 +542,16 @@
       submitBtn: "Proponi",
       digestBtn: "Top 10 Settimana",
       qdateToday: "⚡ Oggi",
+      qdateOpenNow: "🟢 Aperto ora",
+      qdateTonight: "🌙 Stasera",
       qdateWeekend: "🥂 Questo weekend",
+      heatmapBtn: "Mappa densità",
+      heatLow: "Bassa",
+      heatHigh: "Alta",
+      btnPoster: "📸 Poster",
+      digestPosterBtn: "📸 Poster Top 10",
+      openNowCaption: (hhmm) => `Musei ed eventi aperti ora in Svizzera (${hhmm} CET)`,
+      tonightCaption: "In programma stasera: cinema, concerti, conferenze e aperture serali",
       radOff: "Tutta CH",
       freeTodayTag: "✦ Gratis oggi",
       freeEveningTodayTag: "🌙 Sera gratuita oggi",
@@ -714,6 +750,9 @@
     lastSurpriseId: null,
     weeklyDigest: null,
     weekendMode: false,
+    openNowMode: false,
+    tonightMode: false,
+    heatmapMode: false,
     radiusKm: 0,
     radiusLayer: null,
     deferredInstallPrompt: null,
@@ -1242,13 +1281,19 @@
     document.getElementById("i18n-submit-btn").textContent = tr.submitBtn;
     document.getElementById("i18n-digest-btn").textContent = tr.digestBtn;
     document.getElementById("i18n-qdate-today").textContent = tr.qdateToday;
+    document.getElementById("i18n-qdate-opennow").textContent = tr.qdateOpenNow;
+    document.getElementById("i18n-qdate-tonight").textContent = tr.qdateTonight;
     document.getElementById("i18n-qdate-weekend").textContent = tr.qdateWeekend;
+    document.getElementById("i18n-heatmap-btn").textContent = tr.heatmapBtn;
+    document.getElementById("i18n-heat-low").textContent = tr.heatLow;
+    document.getElementById("i18n-heat-high").textContent = tr.heatHigh;
     document.getElementById("i18n-rad-off").textContent = tr.radOff;
 
     // Weekly Digest Modal Translations
     document.getElementById("i18n-digest-eyebrow").textContent = tr.digestEyebrow;
     document.getElementById("digest-modal-heading").textContent = tr.digestHeading;
     document.getElementById("digest-add-all-btn").textContent = tr.digestAddAll;
+    document.getElementById("export-digest-poster-btn").textContent = tr.digestPosterBtn;
     document.getElementById("copy-digest-post-btn").textContent = tr.digestCopyPost;
 
     // Insights Modal Translations
@@ -1349,6 +1394,8 @@
     const dateInput = document.getElementById("custom-date-input");
     dateInput.addEventListener("change", () => {
       state.weekendMode = false;
+      state.openNowMode = false;
+      state.tonightMode = false;
       state.selectedDate = dateInput.value || null;
       renderDailyRibbon();
       refreshAll();
@@ -1360,22 +1407,51 @@
       const mode = btn.dataset.qdate;
       const todayIso = toIsoDate(new Date());
       if (mode === "today") {
-        if (state.selectedDate === todayIso && !state.weekendMode) {
+        if (state.selectedDate === todayIso && !state.weekendMode && !state.openNowMode && !state.tonightMode) {
           state.selectedDate = null;
         } else {
           state.weekendMode = false;
+          state.openNowMode = false;
+          state.tonightMode = false;
           state.selectedDate = todayIso;
         }
         dateInput.value = state.selectedDate || "";
+      } else if (mode === "open-now") {
+        state.openNowMode = !state.openNowMode;
+        if (state.openNowMode) {
+          state.weekendMode = false;
+          state.tonightMode = false;
+          state.selectedDate = null;
+          dateInput.value = "";
+        }
+      } else if (mode === "tonight") {
+        state.tonightMode = !state.tonightMode;
+        if (state.tonightMode) {
+          state.weekendMode = false;
+          state.openNowMode = false;
+          state.selectedDate = null;
+          dateInput.value = "";
+        }
       } else if (mode === "weekend") {
         state.weekendMode = !state.weekendMode;
         if (state.weekendMode) {
+          state.openNowMode = false;
+          state.tonightMode = false;
           state.selectedDate = null;
           dateInput.value = "";
         }
       }
       renderDailyRibbon();
       refreshAll();
+    });
+
+    // v6.0: Choropleth Density Heatmap Toggle
+    document.getElementById("heatmap-toggle-btn").addEventListener("click", () => {
+      state.heatmapMode = !state.heatmapMode;
+      document.getElementById("heatmap-toggle-btn").classList.toggle("active", state.heatmapMode);
+      document.getElementById("heatmap-legend").classList.toggle("hidden", !state.heatmapMode);
+      styleCantonPolygons();
+      syncFiltersToUrl();
     });
 
     document.getElementById("radius-hub-select").addEventListener("change", (e) => {
@@ -1405,6 +1481,8 @@
       state.selectedCategory = "all";
       state.selectedDate = null;
       state.weekendMode = false;
+      state.openNowMode = false;
+      state.tonightMode = false;
       state.radiusKm = 0;
       state.activePerks.clear();
       state.searchQuery = "";
@@ -1619,6 +1697,8 @@
         btn.textContent = t().digestCopyPost;
       }, 2000);
     });
+
+    document.getElementById("export-digest-poster-btn").addEventListener("click", downloadDigestPosterPng);
   }
 
   function renderAgentHeader() {
@@ -1668,7 +1748,7 @@
     const pills = [];
     const totalAll = state.items.length;
     pills.push(`
-      <button class="day-pill all-days-pill ${!state.selectedDate && !state.weekendMode ? "active" : ""}" data-date="" type="button">
+      <button class="day-pill all-days-pill ${!state.selectedDate && !state.weekendMode && !state.openNowMode && !state.tonightMode ? "active" : ""}" data-date="" type="button">
         <span class="day-dow">${escapeHtml(tr.overview)}</span>
         <span class="day-num">${escapeHtml(tr.allDates)}</span>
         <span class="day-count">${totalAll} ${escapeHtml(tr.activeSuffix)}</span>
@@ -1698,6 +1778,8 @@
       btn.addEventListener("click", () => {
         const val = btn.dataset.date || null;
         state.weekendMode = false;
+        state.openNowMode = false;
+        state.tonightMode = false;
         state.selectedDate = val;
         document.getElementById("custom-date-input").value = val || "";
         renderDailyRibbon();
@@ -1706,11 +1788,18 @@
     });
 
     const todayIso = toIsoDate(today);
-    document.getElementById("i18n-qdate-today").classList.toggle("active", state.selectedDate === todayIso && !state.weekendMode);
+    document.getElementById("i18n-qdate-today").classList.toggle("active", state.selectedDate === todayIso && !state.weekendMode && !state.openNowMode && !state.tonightMode);
+    document.getElementById("i18n-qdate-opennow").classList.toggle("active", state.openNowMode);
+    document.getElementById("i18n-qdate-tonight").classList.toggle("active", state.tonightMode);
     document.getElementById("i18n-qdate-weekend").classList.toggle("active", state.weekendMode);
 
     const caption = document.getElementById("active-date-caption");
-    if (state.weekendMode) {
+    if (state.openNowMode) {
+      const clk = getSwissClockNow();
+      caption.textContent = tr.openNowCaption(`${String(clk.hour).padStart(2, "0")}:${String(clk.minute).padStart(2, "0")}`);
+    } else if (state.tonightMode) {
+      caption.textContent = tr.tonightCaption;
+    } else if (state.weekendMode) {
       const wkDates = getWeekendDates();
       caption.textContent = tr.weekendCaption(wkDates.join(" & "));
     } else if (state.selectedDate) {
@@ -1844,6 +1933,18 @@
 
   function getCantonStyle(code, isSelected) {
     const isDarkMap = state.activeTileKey === "dark-matter";
+    if (state.heatmapMode) {
+      const cnt = state.items.filter((it) => it.canton === code && matchesFilters(it, false, true)).length;
+      const fillColor =
+        cnt >= 16 ? "#991b1b" : cnt >= 10 ? "#dc2626" : cnt >= 6 ? "#f87171" : cnt >= 3 ? "#fca5a5" : cnt >= 1 ? "#fee2e2" : "#e2e8f0";
+      const fillOpacity = cnt >= 16 ? 0.68 : cnt >= 10 ? 0.56 : cnt >= 6 ? 0.46 : cnt >= 3 ? 0.36 : cnt >= 1 ? 0.28 : 0.12;
+      return {
+        color: isSelected ? "#111827" : isDarkMap ? "rgba(255,255,255,0.65)" : "rgba(153, 27, 27, 0.55)",
+        weight: isSelected ? 3 : 1.5,
+        fillColor,
+        fillOpacity: isSelected ? Math.min(0.78, fillOpacity + 0.12) : fillOpacity,
+      };
+    }
     if (isSelected) {
       return {
         color: "#ef2b22",
@@ -1920,6 +2021,8 @@
     if (!ignoreCanton && state.selectedCanton && item.canton !== state.selectedCanton) return false;
     if (!ignoreCategory && state.selectedCategory !== "all" && item.category !== state.selectedCategory) return false;
     if (state.weekendMode && !isActiveOnWeekend(item)) return false;
+    if (state.openNowMode && !isOpenRightNow(item)) return false;
+    if (state.tonightMode && !isTonightEvent(item)) return false;
     if (state.selectedDate && !isActiveOnDate(item, state.selectedDate)) return false;
     if (state.radiusKm > 0) {
       const orig = getActiveOrigin();
@@ -2000,6 +2103,8 @@
       state.selectedCategory !== "all" ||
       state.selectedDate ||
       state.weekendMode ||
+      state.openNowMode ||
+      state.tonightMode ||
       state.radiusKm > 0 ||
       state.activePerks.size > 0 ||
       state.searchQuery;
@@ -2151,6 +2256,15 @@
         if (item) downloadICS(item);
       });
     });
+
+    feed.querySelectorAll(".poster-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = state.items.find((i) => i.id === btn.dataset.id);
+        if (item) downloadEventPosterPng(item);
+      });
+    });
+
+    enrichVisibleCardsSbb(feed);
   }
 
   function renderCardHtml(item) {
@@ -2195,6 +2309,12 @@
       state.radiusKm > 0
         ? `<span class="dist-km-pill">📍 ${distKm < 10 ? distKm.toFixed(1) : Math.round(distKm)} km</span>`
         : "";
+    const stQuery = cleanStationQuery(item);
+    const sbbKey = `${origin.sbb}->${stQuery}`;
+    const cachedSbb = state.sbbConnCache.get(sbbKey);
+    const liveSbbPill = cachedSbb
+      ? `<span class="card-sbb-live" data-sbb-city="${escapeHtml(stQuery)}">🚆 ${escapeHtml(cachedSbb.dur || "Local")} · ${escapeHtml(origin.sbb)}</span>`
+      : `<span class="card-sbb-live" data-sbb-city="${escapeHtml(stQuery)}">🚆 ${escapeHtml(origin.sbb)} → ${escapeHtml(stQuery)}</span>`;
 
     return `
       <article class="event-card cat-${escapeHtml(item.category)}" data-card-id="${escapeHtml(item.id)}">
@@ -2205,6 +2325,7 @@
               ${escapeHtml(item.canton)} · ${escapeHtml(item.city)}
             </button>
             ${distHtml}
+            ${liveSbbPill}
             ${freeTodayBadge ? `<span class="free-today-pill">${escapeHtml(freeTodayBadge)}</span>` : ""}
           </div>
           <span class="card-date">${escapeHtml(item.date_label)}</span>
@@ -2226,6 +2347,7 @@
             <a class="sbb-btn" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer" title="Open SBB/CFF/FFS timetable to ${escapeHtml(item.city)}">🚆 ${escapeHtml(tr.railBrand)}</a>
             <button class="map-fly-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnMap)}</button>
             <button class="cal-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnCal)}</button>
+            <button class="poster-btn" data-id="${escapeHtml(item.id)}" type="button" title="Export 4:5 Swiss-editorial PNG poster for LinkedIn / Instagram">${escapeHtml(tr.btnPoster)}</button>
             <a class="ext-btn" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tr.btnOfficial)}</a>
           </div>
         </div>
@@ -3268,6 +3390,22 @@
       state.weekendMode = true;
       state.selectedDate = null;
     }
+    if (params.get("opennow") === "1") {
+      state.openNowMode = true;
+      state.weekendMode = false;
+      state.selectedDate = null;
+    }
+    if (params.get("tonight") === "1") {
+      state.tonightMode = true;
+      state.weekendMode = false;
+      state.openNowMode = false;
+      state.selectedDate = null;
+    }
+    if (params.get("heat") === "1") {
+      state.heatmapMode = true;
+      document.getElementById("heatmap-toggle-btn")?.classList.add("active");
+      document.getElementById("heatmap-legend")?.classList.remove("hidden");
+    }
 
     const urlRad = Number(params.get("rad") || 0);
     if ([15, 30, 60].includes(urlRad)) {
@@ -3295,6 +3433,9 @@
     if (state.activePerks.size > 0) params.set("perk", [...state.activePerks].join(","));
     if (state.selectedDate) params.set("date", state.selectedDate);
     if (state.weekendMode) params.set("weekend", "1");
+    if (state.openNowMode) params.set("opennow", "1");
+    if (state.tonightMode) params.set("tonight", "1");
+    if (state.heatmapMode) params.set("heat", "1");
     if (state.radiusKm > 0) {
       params.set("rad", String(state.radiusKm));
       if (state.originKey && state.originKey !== "gps") params.set("from", state.originKey);
@@ -3339,6 +3480,266 @@
         refreshAll();
       });
     });
+  }
+
+  // ==================== v6.0: SWISS CLOCK FILTERS, CARD SBB & SOCIAL POSTER PNG ====================
+  function getSwissClockNow() {
+    try {
+      const parts = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/Zurich",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).formatToParts(new Date());
+      const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
+      return {
+        iso: `${map.year}-${map.month}-${map.day}`,
+        hour: Number(map.hour) % 24,
+        minute: Number(map.minute),
+      };
+    } catch (_) {
+      const now = new Date();
+      return { iso: toIsoDate(now), hour: now.getHours(), minute: now.getMinutes() };
+    }
+  }
+
+  function isOpenRightNow(item) {
+    const clk = getSwissClockNow();
+    if (!isActiveOnDate(item, clk.iso)) return false;
+    const nowMins = clk.hour * 60 + clk.minute;
+    const hoursText = `${item.museum_details?.opening_hours || ""} ${item.date_label || ""}`;
+    const ranges = [...hoursText.matchAll(/(\d{1,2}):(\d{2})\s*[–-]\s*(\d{1,2}):(\d{2})/g)];
+    if (ranges.length > 0) {
+      return ranges.some((m) => {
+        const s = Number(m[1]) * 60 + Number(m[2]);
+        const e = Number(m[3]) * 60 + Number(m[4]);
+        return nowMins >= s && nowMins <= e;
+      });
+    }
+    if (item.category === "museum") {
+      return nowMins >= 10 * 60 && nowMins <= 17 * 60 + 30;
+    }
+    if (item.category === "film") {
+      return nowMins >= 14 * 60 && nowMins <= 22 * 60 + 30;
+    }
+    return nowMins >= 9 * 60 && nowMins <= 21 * 60;
+  }
+
+  function isTonightEvent(item) {
+    const clk = getSwissClockNow();
+    if (!isActiveOnDate(item, clk.iso)) return false;
+    const blob = `${item.title || ""} ${item.date_label || ""} ${item.summary || ""} ${item.museum_details?.opening_hours || ""} ${item.price || ""}`.toLowerCase();
+    if (item.category === "film") return true;
+    if (/(17:30|18:|19:|20:|21:|22:|evening|tonight|night|nocturne|ap[eé]ro|concert|symphony|screening|vernissage|colloquium|meetup)/i.test(blob)) {
+      return true;
+    }
+    return false;
+  }
+
+  function enrichVisibleCardsSbb(feedEl) {
+    const origin = getActiveOrigin();
+    const badges = [...feedEl.querySelectorAll(".card-sbb-live[data-sbb-city]")];
+    const uniqueCities = [];
+    const seen = new Set();
+    for (const el of badges) {
+      const city = el.dataset.sbbCity;
+      if (!city || seen.has(city)) continue;
+      seen.add(city);
+      uniqueCities.push(city);
+      if (uniqueCities.length >= 10) break;
+    }
+    for (const city of uniqueCities) {
+      fetchLiveSbbConnection(origin.sbb, city, 0).then((conn) => {
+        if (!conn) return;
+        const label = conn.dur
+          ? `🚆 ${conn.dur} · ${origin.sbb}${conn.line ? ` (${conn.line})` : ""}`
+          : `🚆 Local · ${city}`;
+        feedEl.querySelectorAll(`.card-sbb-live[data-sbb-city="${CSS.escape ? CSS.escape(city) : city}"]`).forEach((el) => {
+          el.textContent = label;
+        });
+      });
+    }
+  }
+
+  function drawWrappedText(ctx, text, x, y, maxWidth, lineHeight, maxLines = 4) {
+    const words = String(text || "").split(/\s+/);
+    let line = "";
+    let linesDrawn = 0;
+    for (let i = 0; i < words.length; i++) {
+      const test = line ? `${line} ${words[i]}` : words[i];
+      if (ctx.measureText(test).width > maxWidth && line) {
+        linesDrawn++;
+        if (linesDrawn >= maxLines) {
+          ctx.fillText(`${line.slice(0, -1)}…`, x, y);
+          return y + lineHeight;
+        }
+        ctx.fillText(line, x, y);
+        line = words[i];
+        y += lineHeight;
+      } else {
+        line = test;
+      }
+    }
+    if (line) {
+      ctx.fillText(line, x, y);
+      y += lineHeight;
+    }
+    return y;
+  }
+
+  function triggerCanvasPngDownload(canvas, filename) {
+    const link = document.createElement("a");
+    link.download = filename;
+    link.href = canvas.toDataURL("image/png");
+    link.click();
+  }
+
+  function downloadEventPosterPng(item) {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext("2d");
+    const catStyle = CATEGORY_STYLE[item.category] || CATEGORY_STYLE.artistic;
+    const accent = `rgb(${catStyle.rgb.join(",")})`;
+    const origin = getActiveOrigin();
+    const sbbCached = state.sbbConnCache.get(`${origin.sbb}->${cleanStationQuery(item)}`);
+
+    // Swiss Editorial Ivory Background
+    ctx.fillStyle = "#f7f6f2";
+    ctx.fillRect(0, 0, 1080, 1350);
+
+    // Top Swiss Red Ribbon
+    ctx.fillStyle = "#d91f18";
+    ctx.fillRect(0, 0, 1080, 22);
+
+    // Swiss Cross Emblem + Masthead
+    ctx.fillStyle = "#d91f18";
+    ctx.fillRect(72, 76, 56, 56);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(94, 88, 12, 32);
+    ctx.fillRect(84, 98, 32, 12);
+
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "800 34px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("HELVETIA PULSE", 148, 106);
+    ctx.fillStyle = "#64748b";
+    ctx.font = "600 20px 'JetBrains Mono', monospace";
+    ctx.fillText("26 SWISS CANTONS · LIVE CULTURAL ATLAS", 148, 134);
+
+    // Category & Canton Pill
+    ctx.fillStyle = accent;
+    ctx.fillRect(72, 186, 12, 42);
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "800 24px 'JetBrains Mono', monospace";
+    ctx.fillText(`${categoryBadgeLabel(item.category).toUpperCase()}  ·  ${item.canton} / ${item.city.toUpperCase()}`, 102, 216);
+
+    // Main Title
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "800 58px 'Plus Jakarta Sans', sans-serif";
+    let nextY = drawWrappedText(ctx, item.title, 72, 308, 936, 70, 4);
+
+    // Summary
+    ctx.fillStyle = "#334155";
+    ctx.font = "500 30px 'Plus Jakarta Sans', sans-serif";
+    nextY = drawWrappedText(ctx, item.summary, 72, nextY + 28, 936, 44, 5);
+
+    // Info Card Box
+    const boxY = Math.max(nextY + 46, 760);
+    ctx.fillStyle = "#ffffff";
+    ctx.strokeStyle = "#e2e8f0";
+    ctx.lineWidth = 3;
+    ctx.fillRect(72, boxY, 936, 340);
+    ctx.strokeRect(72, boxY, 936, 340);
+
+    ctx.fillStyle = "#d91f18";
+    ctx.font = "700 22px 'JetBrains Mono', monospace";
+    ctx.fillText("VENUE & SCHEDULE", 112, boxY + 56);
+
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "700 30px 'Plus Jakarta Sans', sans-serif";
+    drawWrappedText(ctx, `📍 ${item.venue}`, 112, boxY + 106, 856, 40, 2);
+    ctx.fillStyle = "#334155";
+    ctx.font = "600 26px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText(`🕒 ${item.date_label}`, 112, boxY + 196);
+    ctx.fillText(`🎟 ${item.price}`, 112, boxY + 244);
+    if (sbbCached) {
+      ctx.fillStyle = "#d91f18";
+      ctx.font = "700 24px 'JetBrains Mono', monospace";
+      ctx.fillText(`🚆 SBB from ${origin.sbb}: ${sbbCached.summary}`, 112, boxY + 296);
+    }
+
+    // Footer Strip
+    ctx.fillStyle = "#0f172a";
+    ctx.fillRect(0, 1210, 1080, 140);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "700 26px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("pinar-eldemir.github.io/helvetia-pulse", 72, 1272);
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "500 22px 'JetBrains Mono', monospace";
+    ctx.fillText("Curated by Pinar Eldemir · Swisstopo + Live SBB + 26 Cantons", 72, 1312);
+
+    const slug = String(item.id || "event").replace(/[^a-z0-9-]+/gi, "-").slice(0, 40);
+    triggerCanvasPngDownload(canvas, `helvetia-pulse-${slug}.png`);
+  }
+
+  function downloadDigestPosterPng() {
+    const digest = getOrBuildWeeklyDigest();
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext("2d");
+
+    ctx.fillStyle = "#0f172a";
+    ctx.fillRect(0, 0, 1080, 1350);
+    ctx.fillStyle = "#d91f18";
+    ctx.fillRect(0, 0, 1080, 20);
+
+    // Header
+    ctx.fillStyle = "#d91f18";
+    ctx.fillRect(68, 66, 48, 48);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(86, 76, 12, 28);
+    ctx.fillRect(78, 84, 28, 12);
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 32px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("HELVETIA PULSE · WEEKLY TOP 10", 136, 98);
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "600 20px 'JetBrains Mono', monospace";
+    ctx.fillText((digest.window_label || "THIS WEEK IN SWITZERLAND").toUpperCase(), 136, 126);
+
+    let y = 186;
+    const picks = (digest.highlights || []).slice(0, 10);
+    picks.forEach((h, idx) => {
+      ctx.fillStyle = idx % 2 === 0 ? "rgba(255,255,255,0.06)" : "rgba(255,255,255,0.03)";
+      ctx.fillRect(68, y, 944, 92);
+
+      ctx.fillStyle = "#d91f18";
+      ctx.font = "800 24px 'JetBrains Mono', monospace";
+      ctx.fillText(String(idx + 1).padStart(2, "0"), 92, y + 44);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "700 24px 'Plus Jakarta Sans', sans-serif";
+      const shortTitle = h.title.length > 56 ? `${h.title.slice(0, 55)}…` : h.title;
+      ctx.fillText(shortTitle, 146, y + 40);
+
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = "500 19px 'JetBrains Mono', monospace";
+      ctx.fillText(`${h.canton} · ${h.city}  |  ${h.price}`, 146, y + 72);
+      y += 102;
+    });
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "700 24px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("Explore all 26 cantons → pinar-eldemir.github.io/helvetia-pulse", 68, 1272);
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "500 19px 'JetBrains Mono', monospace";
+    ctx.fillText("Made by Pinar Eldemir · Art, Cinema, Research, Networking & Museums", 68, 1308);
+
+    triggerCanvasPngDownload(canvas, "helvetia-pulse-weekly-top10.png");
   }
 
   function escapeHtml(str) {

@@ -12,8 +12,12 @@ Helvetia Pulse combines an official **`swisstopo` WMTS + Leaflet 1.9.4 geographi
 
 ---
 
-## ✨ Key Features (v5.0)
+## ✨ Key Features (v6.0)
 
+- **🔥 Choropleth Density Heatmap Mode:** Toggle a live 5-tier Swiss-red choropleth heatmap directly on the `swisstopo` 26-canton map to visualize event density across Switzerland at a glance.
+- **🟢 `Open Now` & 🌙 `Tonight` Real-Time Swiss Clock Filters:** Uses live `Europe/Zurich` time to filter venues open right now or evening screenings, vernissages, talks, and late museum openings tonight.
+- **🚆 Live SBB Travel-Time Badges on Event Cards (`transport.opendata.ch`):** Every feed card displays real-time Swiss train travel times from your chosen hub (e.g. `🚆 1h 52m · Lugano (IC 2)`), alongside live Trip legs and QR Vector PDF export.
+- **📸 1-Click Social Poster Generator (PNG Export):** Export a crisp 4:5 (`1080×1350`) Swiss-editorial PNG poster directly from any event card or from the **Weekly Top-10 Digest** modal—ready for LinkedIn or Instagram in seconds.
 - **📲 Installable Mobile App (PWA) + Offline Mode:** Add Helvetia Pulse directly to your iOS, Android, or desktop home screen (`manifest.webmanifest` + offline Service Worker `sw.js`) so the Swiss canton atlas, `data/events.json`, and your saved trip stay browsable even on Alpine trains with weak signal.
 - **🥾 1-Click Curated Swiss Trails (in `My Trip PDF`):** Load 5 boutique multilingual itineraries (`Ticino Art & Cinema`, `Swiss Architecture Masters`, `Swiss Science & Quantum Axis`, `Swiss Cinema & Archives`, `Alpine Hidden Gems`) in one click—automatically optimizing stop order, drawing the route on `swisstopo`, and fetching live SBB train times for QR PDF export.
 - **🔗 Shareable Filter Links (`Share View`):** Bidirectional URL query sync (`?canton=GR&cat=museum&perk=free&rad=30&lang=de`) so every canton, pillar, date, weekend, or radius filter can be copied and shared as a deep link.

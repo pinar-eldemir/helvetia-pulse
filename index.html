@@ -19,12 +19,12 @@
 
   <!-- Leaflet 1.9.4 Real Map Engine + jsPDF 2.5.2 Vector PDF Engine -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=1796323223" />
+  <link rel="stylesheet" href="styles.css?v=1796323847" />
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" crossorigin="anonymous" defer></script>
-  <script src="app.js?v=1796323223" defer></script>
+  <script src="app.js?v=1796323847" defer></script>
 </head>
 <body>
   <!-- Elevated Glass Header -->
@@ -111,6 +111,8 @@
       <div class="daily-picker-wrap">
         <div class="quick-date-pills" id="quick-date-pills" role="group" aria-label="Spontaneous date filters">
           <button class="qdate-btn" data-qdate="today" type="button" id="i18n-qdate-today">⚡ Today</button>
+          <button class="qdate-btn" data-qdate="open-now" type="button" id="i18n-qdate-opennow" title="Venues &amp; museums open right now in Switzerland (CET/CEST)">🟢 Open Now</button>
+          <button class="qdate-btn" data-qdate="tonight" type="button" id="i18n-qdate-tonight" title="Evening screenings, vernissages, talks &amp; late openings tonight">🌙 Tonight</button>
           <button class="qdate-btn" data-qdate="weekend" type="button" id="i18n-qdate-weekend">🥂 This Weekend</button>
         </div>
         <label for="custom-date-input" class="date-picker-label">
@@ -224,6 +226,12 @@
           <button class="style-pill active" data-style="swisstopo-light" type="button" title="Official Swisstopo Alpine Grey Relief">Swisstopo Relief</button>
           <button class="style-pill" data-style="swisstopo-color" type="button" title="Official Swisstopo National Color Map">Swisstopo Topo</button>
           <button class="style-pill" data-style="dark-matter" type="button" title="Dark Matter Executive Map">Midnight</button>
+          <button class="style-pill heatmap-pill" id="heatmap-toggle-btn" type="button" title="Shade all 26 cantons by live event density">🔥 <span id="i18n-heatmap-btn">Heatmap</span></button>
+        </div>
+        <div id="heatmap-legend" class="heatmap-legend hidden" aria-label="Canton density legend">
+          <span id="i18n-heat-low">Low</span>
+          <i class="heat-sw s1"></i><i class="heat-sw s2"></i><i class="heat-sw s3"></i><i class="heat-sw s4"></i><i class="heat-sw s5"></i>
+          <span id="i18n-heat-high">High</span>
         </div>
 
         <!-- Real Leaflet Map Container -->
@@ -538,7 +546,10 @@
         <div id="digest-items-list" class="trip-items-list"></div>
 
         <div class="trip-modal-footer">
-          <button id="digest-add-all-btn" class="trip-secondary-btn" type="button">★ Add All 10 to My Trip</button>
+          <div class="trip-footer-left">
+            <button id="digest-add-all-btn" class="trip-secondary-btn" type="button">★ Add All 10 to My Trip</button>
+            <button id="export-digest-poster-btn" class="trip-secondary-btn" type="button">📸 Top-10 Poster</button>
+          </div>
           <button id="copy-digest-post-btn" class="trip-pdf-cta" type="button">📋 Copy Weekly Social Digest</button>
         </div>
       </div>

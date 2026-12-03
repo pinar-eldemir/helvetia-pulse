@@ -470,7 +470,7 @@ def fetch_startupticker_rss(today: date) -> list[dict]:
 
 def fetch_epfl_memento_api(today: date) -> list[dict]:
     """Zero-key live harvester for EPFL public events across Lausanne, Geneva, Sion, Neuchâtel & Fribourg."""
-    url = "https://memento.epfl.ch/api/v1/events/?format=json&limit=60"
+    url = "https://memento.epfl.ch/api/v1/mementos/1/events/?format=json&period=upcoming&limit=45"
     results: list[dict] = []
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "HelvetiaPulseAtlas/4.0"})
@@ -801,7 +801,7 @@ def build_weekly_digest(items: list[dict], today: date) -> dict:
     lines.extend(
         [
             "",
-            "Explore all 250+ live pins, SBB train times & build your own QR PDF itinerary:",
+            "Explore all 300+ live pins, SBB train times & build your own QR PDF itinerary:",
             "👉 https://pinar-eldemir.github.io/helvetia-pulse/",
             "",
             "#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData",

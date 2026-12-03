@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-12-03T19:40:45+01:00",
+    "last_updated": "2026-12-03T19:50:57+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 274,
+    "total_items": 275,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "03 Dec – 10 Dec 2026",
-    "generated_at": "2026-12-03T19:40:45+01:00",
-    "total_active_this_week": 250,
+    "generated_at": "2026-12-03T19:50:57+01:00",
+    "total_active_this_week": 251,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -167,7 +167,7 @@
         "url": "https://www.fondationbeyeler.ch/en/"
       }
     ],
-    "social_post": "This Week Across Switzerland's 26 Cantons (03 Dec – 10 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [VD · Lausanne] QSE Center Winter Ap�ro — Free / Open Academic Registration\n7. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n8. 🤝 [LU · Root / Lucerne] Technopark Luzern — Central Switzerland Startup & AI Pitch Night — Free (RSVP)\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 250+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+    "social_post": "This Week Across Switzerland's 26 Cantons (03 Dec – 10 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [VD · Lausanne] QSE Center Winter Ap�ro — Free / Open Academic Registration\n7. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n8. 🤝 [LU · Root / Lucerne] Technopark Luzern — Central Switzerland Startup & AI Pitch Night — Free (RSVP)\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
   },
   "cantons": [
     {
@@ -5655,28 +5655,6 @@
       "url": "https://www.myscience.ch/events/id145327-qse_center_winter_apero-swiss_federal_institute_of_technology_lausanne_epfl"
     },
     {
-      "id": "vd-epfl-robotics-symposium",
-      "canton": "VD",
-      "city": "Lausanne",
-      "lat": 46.5183,
-      "lng": 6.5662,
-      "category": "academic",
-      "title": "EPFL Center for Intelligent Systems: Embodied AI Seminar",
-      "venue": "EPFL Rolex Learning Center Forum, Ecublens",
-      "date_label": "Dec 4, 2026 · 14:00–17:30 CET",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "summary": "Open academic symposium featuring EPFL robotics labs, invited European speakers, and live quadruped/aerial robotics demos.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "EPFL",
-        "Embodied AI",
-        "Robotics"
-      ],
-      "url": "https://memento.epfl.ch/"
-    },
-    {
       "id": "vd-unravelling-the-underlying-networks-of--9681da",
       "canton": "VD",
       "city": "Lausanne",
@@ -5697,6 +5675,28 @@
         "Free"
       ],
       "url": "https://www.myscience.ch/events/id145361-unravelling_the_underlying_networks_of_fatigue_in_neurological_disorders_from_connectivity_analyses_to_non-invasive_deep_brain_stimulation_interventi-swiss_federal_institute_of_technology_lausanne_epfl"
+    },
+    {
+      "id": "vd-epfl-robotics-symposium",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5183,
+      "lng": 6.5662,
+      "category": "academic",
+      "title": "EPFL Center for Intelligent Systems: Embodied AI Seminar",
+      "venue": "EPFL Rolex Learning Center Forum, Ecublens",
+      "date_label": "Dec 4, 2026 · 14:00–17:30 CET",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "Open academic symposium featuring EPFL robotics labs, invited European speakers, and live quadruped/aerial robotics demos.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "EPFL",
+        "Embodied AI",
+        "Robotics"
+      ],
+      "url": "https://memento.epfl.ch/"
     },
     {
       "id": "vd-iem-distinguished-lecturers-seminar-fle-74e1f9",
@@ -5853,28 +5853,6 @@
       "url": "https://www.myscience.ch/events/id145357-ferroelectric_photonic_integrated_circuits_fabrication-driven_applications-swiss_federal_institute_of_technology_lausanne_epfl"
     },
     {
-      "id": "vd-unil-anthropocene-colloquium",
-      "canton": "VD",
-      "city": "Lausanne",
-      "lat": 46.5228,
-      "lng": 6.5794,
-      "category": "academic",
-      "title": "UNIL Interdisciplinary Colloquium: Ecological Transitions & Society",
-      "venue": "UNIL Dorigny Campus, Géopolis, Lausanne",
-      "date_label": "Dec 8, 2026 · 17:15 CET",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "summary": "University of Lausanne public symposium bridging environmental humanities, social policy, and Alpine ecology.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "UNIL Lausanne",
-        "Sustainability",
-        "agenda.ch"
-      ],
-      "url": "https://agenda.unil.ch/"
-    },
-    {
       "id": "vd-clue-guest-speaker-ai-project-feedback--0d602b",
       "canton": "VD",
       "city": "Lausanne",
@@ -5895,6 +5873,28 @@
         "Free"
       ],
       "url": "https://www.myscience.ch/events/id145418-clue_guest_speaker_ai_project_feedback_do_students_actually_learn_with_prof_ryan_baker-swiss_federal_institute_of_technology_lausanne_epfl"
+    },
+    {
+      "id": "vd-unil-anthropocene-colloquium",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5228,
+      "lng": 6.5794,
+      "category": "academic",
+      "title": "UNIL Interdisciplinary Colloquium: Ecological Transitions & Society",
+      "venue": "UNIL Dorigny Campus, Géopolis, Lausanne",
+      "date_label": "Dec 8, 2026 · 17:15 CET",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "University of Lausanne public symposium bridging environmental humanities, social policy, and Alpine ecology.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "UNIL Lausanne",
+        "Sustainability",
+        "agenda.ch"
+      ],
+      "url": "https://agenda.unil.ch/"
     },
     {
       "id": "vd-marvel-junior-seminar-6add39",
@@ -6810,32 +6810,6 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69150"
     },
     {
-      "id": "zh-empa-eawag-science-academy",
-      "canton": "ZH",
-      "city": "Dübendorf / Zürich",
-      "lat": 47.4029,
-      "lng": 8.6108,
-      "category": "academic",
-      "title": "Empa & Eawag Academy — Sustainable Materials & Water Science Symposium",
-      "venue": "Überlandstrasse 133, 8600 Dübendorf",
-      "date_label": "Dec 4 – Dec 15, 2026 · Public Sessions",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-15",
-      "closed_weekdays": [
-        0,
-        6
-      ],
-      "summary": "ETH Domain research institute colloquia at NEST & Empa Academy addressing circular materials, clean energy, and aquatic ecosystems.",
-      "price": "Free (Registration)",
-      "is_free": true,
-      "tags": [
-        "ETH Domain",
-        "Empa / Eawag",
-        "Sustainability"
-      ],
-      "url": "https://www.empa.ch/web/s604/events"
-    },
-    {
       "id": "zh-economics-haute-cole-sp-cialis-e-de-sui-cd3050",
       "canton": "ZH",
       "city": "Zürich",
@@ -6878,6 +6852,32 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
+    },
+    {
+      "id": "zh-empa-eawag-science-academy",
+      "canton": "ZH",
+      "city": "Dübendorf / Zürich",
+      "lat": 47.4029,
+      "lng": 8.6108,
+      "category": "academic",
+      "title": "Empa & Eawag Academy — Sustainable Materials & Water Science Symposium",
+      "venue": "Überlandstrasse 133, 8600 Dübendorf",
+      "date_label": "Dec 4 – Dec 15, 2026 · Public Sessions",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-15",
+      "closed_weekdays": [
+        0,
+        6
+      ],
+      "summary": "ETH Domain research institute colloquia at NEST & Empa Academy addressing circular materials, clean energy, and aquatic ecosystems.",
+      "price": "Free (Registration)",
+      "is_free": true,
+      "tags": [
+        "ETH Domain",
+        "Empa / Eawag",
+        "Sustainability"
+      ],
+      "url": "https://www.empa.ch/web/s604/events"
     },
     {
       "id": "zh-29-11-2026-14-30-abgesagt-ber-die-macht-a573c5",
@@ -7078,6 +7078,28 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=67989"
     },
     {
+      "id": "zh-3-12-2026-18-30-abgesagt-cancelled-vern-631993",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "3.12.2026, 18:30: ABGESAGT/CANCELLED Vernissage «Die Sonne trifft zuerst auf uns»",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-07 · UZH Agenda",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Mit zahlreichen Beteiligten.; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69305"
+    },
+    {
       "id": "zh-30-11-2026-11-00-blutspendetage-uzh-zen-24943d",
       "canton": "ZH",
       "city": "Zürich",
@@ -7100,39 +7122,17 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69431"
     },
     {
-      "id": "zh-3-12-2026-18-30-abgesagt-cancelled-vern-631993",
+      "id": "zh-3-12-2026-18-30-raumplanung-und-gravita-a53aa0",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3771,
       "lng": 8.5483,
       "category": "academic",
-      "title": "3.12.2026, 18:30: ABGESAGT/CANCELLED Vernissage «Die Sonne trifft zuerst auf uns»",
+      "title": "3.12.2026, 18:30: Raumplanung und gravitative Naturgefahren",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-08 · UZH Agenda",
       "start_date": "2026-12-08",
       "end_date": "2026-12-08",
-      "summary": "Mit zahlreichen Beteiligten.; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69305"
-    },
-    {
-      "id": "zh-3-12-2026-18-30-raumplanung-und-gravita-a53aa0",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "3.12.2026, 18:30: Raumplanung und gravitative Naturgefahren",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-09 · UZH Agenda",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
       "summary": "Christian Holzgang, Stellvertretender Sektionsleiter und Fachexperte Wasserbau beim BAFU; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: G-2017",
       "price": "Free Entry",
       "is_free": true,
@@ -7142,6 +7142,28 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69093"
+    },
+    {
+      "id": "zh-3-12-2026-19-00-ai-risk-the-future-of-s-dc9f43",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3723,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "3.12.2026, 19:00: AI & Risk: The Future of Society with AI",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-09 · UZH Agenda",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "summary": "Prof. Dr. Anikó Hannák: Associate Professor, Computer Science, UZH Arlind Spahija: Head of AI, Migros Bank Zacharias Wesén: Head of Security, Lime Technologies; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 10",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69445"
     },
     {
       "id": "zh-campus-health-rapperswil-30-nov-infoabe-662a1b",
@@ -7166,18 +7188,18 @@
       "url": "https://www.myscience.ch/events/id145273-infoabend_bachelor_in_pflege-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-3-12-2026-19-00-ai-risk-the-future-of-s-dc9f43",
+      "id": "zh-3-12-2026-19-00-nachtaktiv-micro-magic-ed39ce",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3735,
       "lng": 8.5469,
       "category": "academic",
-      "title": "3.12.2026, 19:00: AI & Risk: The Future of Society with AI",
+      "title": "3.12.2026, 19:00: NACHTAKTIV – Micro Magic",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-10 · UZH Agenda",
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
-      "summary": "Prof. Dr. Anikó Hannák: Associate Professor, Computer Science, UZH Arlind Spahija: Head of AI, Migros Bank Zacharias Wesén: Head of Security, Lime Technologies; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 10",
+      "summary": "Ort: Museum Mühlerama, Seefeldstrasse 231, 8008 Zürich",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -7185,7 +7207,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69445"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69421"
     },
     {
       "id": "zh-campus-economics-rapperswil-30-nov-info-672d64",
@@ -7210,39 +7232,17 @@
       "url": "https://www.myscience.ch/events/id145308-infoabend_bachelor_betriebsoekonomie-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-3-12-2026-19-00-nachtaktiv-micro-magic-ed39ce",
+      "id": "zh-4-12-2026-10-45-finance-research-semina-ece389",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3747,
       "lng": 8.5483,
       "category": "academic",
-      "title": "3.12.2026, 19:00: NACHTAKTIV – Micro Magic",
+      "title": "4.12.2026, 10:45: Finance Research Seminar - Speaker: Christian Fieberg, City University of Applied Sciences Bremen - CANCELLED",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-11 · UZH Agenda",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "summary": "Ort: Museum Mühlerama, Seefeldstrasse 231, 8008 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69421"
-    },
-    {
-      "id": "zh-4-12-2026-10-45-finance-research-semina-ece389",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "4.12.2026, 10:45: Finance Research Seminar - Speaker: Christian Fieberg, City University of Applied Sciences Bremen - CANCELLED",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-12 · UZH Agenda",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
       "summary": "Christian Fieberg, City University of Applied Sciences Bremen; Ort: PLM, Plattenstrasse 14, 8032 Zürich; Raum: F-103/4",
       "price": "Free Entry",
       "is_free": true,
@@ -7252,6 +7252,28 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=67923"
+    },
+    {
+      "id": "zh-4-12-2026-12-15-to-be-determined-5f7c03",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "4.12.2026, 12:15: To be determined",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-12 · UZH Agenda",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "summary": "Dr. med. vet. FVH Julia Lechmann; Ort: TFA, Winterthurerstrasse 260, 8057 Zürich; Raum: TAT 00.07",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68436"
     },
     {
       "id": "zh-zauberpark-2026",
@@ -8109,6 +8131,27 @@
       }
     },
     {
+      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3748,
+      "lng": 8.5403,
+      "category": "networking",
+      "title": "Startup Camp India – Healthtech 2027",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-04 · Zürich",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
+    },
+    {
       "id": "zh-a3f-startup-breakfast",
       "canton": "ZH",
       "city": "Zürich",
@@ -8129,27 +8172,6 @@
         "Founders & Angels"
       ],
       "url": "https://www.startupticker.ch/en/events"
-    },
-    {
-      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3748,
-      "lng": 8.5403,
-      "category": "networking",
-      "title": "Startup Camp India – Healthtech 2027",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-04 · Zürich",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
     },
     {
       "id": "zh-business-concept-course-zurich-e9da4e",

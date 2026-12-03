@@ -2283,6 +2283,78 @@ body {
   transform: translateY(-1px);
 }
 
+/* ==================== v6.0: CHOROPLETH HEATMAP, LIVE CARD SBB & POSTER ==================== */
+.heatmap-pill.active {
+  background: var(--swiss-red) !important;
+  color: #ffffff !important;
+  border-color: var(--swiss-red) !important;
+}
+
+.heatmap-legend {
+  position: absolute;
+  top: 3.7rem;
+  right: 0.9rem;
+  z-index: 650;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.62rem;
+  border-radius: 999px;
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.heat-sw {
+  display: inline-block;
+  width: 14px;
+  height: 9px;
+  border-radius: 3px;
+}
+.heat-sw.s1 { background: #fee2e2; }
+.heat-sw.s2 { background: #fca5a5; }
+.heat-sw.s3 { background: #f87171; }
+.heat-sw.s4 { background: #dc2626; }
+.heat-sw.s5 { background: #991b1b; }
+
+.card-sbb-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.24rem;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  background: var(--swiss-red-soft);
+  border: 1px solid rgba(217, 31, 24, 0.25);
+  color: var(--swiss-red);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.poster-btn {
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  padding: 0.32rem 0.58rem;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.poster-btn:hover {
+  border-color: var(--swiss-red);
+  color: var(--swiss-red);
+  background: var(--swiss-red-soft);
+}
+
 @media (max-width: 720px) {
   .insights-kpi-grid {
     grid-template-columns: repeat(2, 1fr);
