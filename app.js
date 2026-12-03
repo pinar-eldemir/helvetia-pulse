@@ -142,6 +142,10 @@
       perkEvening: "🌙 Free Evening",
       perkIndoor: "☔ Indoor Picks",
       surpriseBtn: "Surprise Me",
+      installBtn: "Install App",
+      shareViewBtn: "Share View",
+      shareViewCopied: "✓ View Copied!",
+      trailsLabel: "✨ 1-Click Curated Swiss Trails:",
       insightsBtn: "Pulse Insights",
       submitBtn: "Submit Event",
       digestBtn: "Weekly Top 10",
@@ -261,6 +265,10 @@
       perkEvening: "🌙 Gratis-Abend",
       perkIndoor: "☔ Indoor-Tipps",
       surpriseBtn: "Überrasch mich",
+      installBtn: "App installieren",
+      shareViewBtn: "Ansicht teilen",
+      shareViewCopied: "✓ Link kopiert!",
+      trailsLabel: "✨ 1-Klick Kuratierte Schweizer Routen:",
       insightsBtn: "Pulse-Statistik",
       submitBtn: "Event melden",
       digestBtn: "Wochen-Top-10",
@@ -378,6 +386,10 @@
       perkEvening: "🌙 Nocturne gratuite",
       perkIndoor: "☔ En intérieur",
       surpriseBtn: "Surprenez-moi",
+      installBtn: "Installer l'app",
+      shareViewBtn: "Partager la vue",
+      shareViewCopied: "✓ Lien copié !",
+      trailsLabel: "✨ Parcours suisses en 1 clic :",
       insightsBtn: "Statistiques",
       submitBtn: "Proposer",
       digestBtn: "Top 10 Hebdo",
@@ -495,6 +507,10 @@
       perkEvening: "🌙 Sera gratuita",
       perkIndoor: "☔ Al coperto",
       surpriseBtn: "Sorprendimi",
+      installBtn: "Installa App",
+      shareViewBtn: "Condividi vista",
+      shareViewCopied: "✓ Link copiato!",
+      trailsLabel: "✨ Itinerari svizzeri in 1 clic:",
       insightsBtn: "Statistiche",
       submitBtn: "Proponi",
       digestBtn: "Top 10 Settimana",
@@ -580,6 +596,100 @@
     museum: { icon: "🏛️", pinClass: "pin-museum", rgb: [217, 119, 6] },
   };
 
+  // v5.0: 5 Boutique 1-Click Curated Swiss Trails (Localized EN / DE / FR / IT)
+  const CURATED_TRAILS = [
+    {
+      key: "ticino-art-cinema",
+      icon: "☀️",
+      origin: "lugano",
+      labels: {
+        en: "Ticino Art & Cinema",
+        de: "Tessin Kunst & Kino",
+        fr: "Tessin Art & Cinéma",
+        it: "Ticino Arte & Cinema",
+      },
+      ids: [
+        "ti-masi-lugano",
+        "ti-masi-palazzo-reali-lugano",
+        "ti-usi-lugano-cineclub-2026",
+        "ti-pala-cinema-locarno-2026",
+        "ti-lac-early-night-modern",
+      ],
+    },
+    {
+      key: "swiss-architecture",
+      icon: "🏛️",
+      origin: "basel",
+      labels: {
+        en: "Swiss Architecture Masters",
+        de: "Schweizer Architektur-Meister",
+        fr: "Maîtres de l'Architecture Suisse",
+        it: "Maestri dell'Architettura Svizzera",
+      },
+      ids: [
+        "bs-beyeler-asawa",
+        "be-zentrum-paul-klee",
+        "zh-kunsthaus-2026",
+        "lu-kkl-winter-symphony",
+        "gr-muzeum-susch-engadin",
+      ],
+    },
+    {
+      key: "science-quantum",
+      icon: "🔬",
+      origin: "zurich",
+      labels: {
+        en: "Swiss Science & Quantum Axis",
+        de: "Schweizer Wissenschafts-Achse",
+        fr: "Axe Science & Quantique Suisse",
+        it: "Asse Scienza & Quantistica",
+      },
+      ids: [
+        "zh-eth-ai-friday-seminar",
+        "ag-psi-colloquium",
+        "ne-microcity-epfl-colloquium",
+        "vd-epfl-robotics-symposium",
+        "ge-cern-science-gateway",
+      ],
+    },
+    {
+      key: "cinema-archives",
+      icon: "🎬",
+      origin: "lausanne",
+      labels: {
+        en: "Swiss Cinema & Archives",
+        de: "Schweizer Kino & Filmarchive",
+        fr: "Cinéma & Archives Suisses",
+        it: "Cinema & Archivi Svizzeri",
+      },
+      ids: [
+        "vd-cinematheque-capitole",
+        "be-lichtspiel-kinemathek",
+        "bs-stadtkino-kunsthalle",
+        "zh-filmpodium-municipal-cinema",
+        "sg-kinok-lokremise",
+      ],
+    },
+    {
+      key: "alpine-hidden-gems",
+      icon: "🏔️",
+      origin: "chur",
+      labels: {
+        en: "Alpine Hidden Gems",
+        de: "Alpine Geheimtipps",
+        fr: "Perles Alpines Méconnues",
+        it: "Gemme Alpine Nascoste",
+      },
+      ids: [
+        "gr-kirchner-museum-davos",
+        "gr-muzeum-susch-engadin",
+        "vs-ferme-asile-sion",
+        "ur-haus-fuer-kunst-uri",
+        "gl-kunsthaus-glarus",
+      ],
+    },
+  ];
+
   const state = {
     lang: "en",
     meta: {},
@@ -606,6 +716,8 @@
     weekendMode: false,
     radiusKm: 0,
     radiusLayer: null,
+    deferredInstallPrompt: null,
+    isHydratingUrl: true,
 
     map: null,
     activeTileKey: "swisstopo-light",
@@ -694,6 +806,7 @@
   }
 
   async function init() {
+    initPwa();
     initLang();
     initTheme();
     initTripState();
@@ -727,13 +840,23 @@
       state.savedIds = state.savedIds.filter((id) => state.itemById.has(id));
       persistTripState();
 
+      hydrateFiltersFromUrl();
       populateOriginSelect();
       populateSubmitForm();
       applyStaticTranslations();
       renderCantonQuickStrip();
       initLeafletMap(geojson);
+      state.isHydratingUrl = false;
       refreshAll();
-      refreshWeatherHud(null);
+      if (state.selectedCanton && state.map) {
+        if (state.cantonLayerByCode.has(state.selectedCanton)) {
+          state.map.fitBounds(state.cantonLayerByCode.get(state.selectedCanton).getBounds(), { padding: [45, 45], maxZoom: 11 });
+        } else if (state.cantonByCode.has(state.selectedCanton)) {
+          const c = state.cantonByCode.get(state.selectedCanton);
+          state.map.setView([c.lat, c.lng], 10);
+        }
+      }
+      refreshWeatherHud(state.selectedCanton);
 
       // Auto-open Trip Modal if shared via ?trip=... URL
       const params = new URLSearchParams(window.location.search);
@@ -1111,6 +1234,9 @@
     document.getElementById("i18n-perk-evening").textContent = tr.perkEvening;
     document.getElementById("i18n-perk-indoor").textContent = tr.perkIndoor;
     document.getElementById("i18n-surprise-btn").textContent = tr.surpriseBtn;
+    document.getElementById("i18n-install-btn").textContent = tr.installBtn;
+    document.getElementById("i18n-share-view-btn").textContent = tr.shareViewBtn;
+    document.getElementById("i18n-trails-label").textContent = tr.trailsLabel;
 
     document.getElementById("i18n-insights-btn").textContent = tr.insightsBtn;
     document.getElementById("i18n-submit-btn").textContent = tr.submitBtn;
@@ -1174,6 +1300,7 @@
     syncThemeButton();
     renderAgentHeader();
     renderDailyRibbon();
+    renderCuratedTrails();
     renderTripModalList();
   }
 
@@ -1403,6 +1530,33 @@
 
     // Surprise Me Serendipity Button
     document.getElementById("surprise-me-btn").addEventListener("click", triggerSurpriseMe);
+
+    // v5.0: Shareable Filter View Link Button
+    document.getElementById("share-view-btn").addEventListener("click", () => {
+      syncFiltersToUrl();
+      const shareUrl = window.location.href;
+      navigator.clipboard?.writeText(shareUrl).catch(() => {});
+      const btn = document.getElementById("share-view-btn");
+      const lbl = document.getElementById("i18n-share-view-btn");
+      btn.classList.add("copied");
+      lbl.textContent = t().shareViewCopied;
+      setTimeout(() => {
+        btn.classList.remove("copied");
+        lbl.textContent = t().shareViewBtn;
+      }, 2100);
+    });
+
+    // v5.0: PWA Install Button
+    document.getElementById("install-pwa-btn").addEventListener("click", async () => {
+      const promptEvt = state.deferredInstallPrompt;
+      if (!promptEvt) return;
+      promptEvt.prompt();
+      try {
+        await promptEvt.userChoice;
+      } catch (_) {}
+      state.deferredInstallPrompt = null;
+      document.getElementById("install-pwa-btn").classList.add("hidden");
+    });
 
     // Swiss Cultural Pulse Insights Modal
     const insightsModal = document.getElementById("insights-modal");
@@ -1874,6 +2028,7 @@
     renderTripRouteOnMap();
     renderMapMarkers(filtered);
     renderFeedCards(filtered);
+    syncFiltersToUrl();
   }
 
   function renderMapMarkers(items) {
@@ -3044,6 +3199,144 @@
           state.map.flyTo(marker.getLatLng(), 13, { duration: 0.7 });
           setTimeout(() => marker.openPopup(), 420);
         }
+      });
+    });
+  }
+
+  // ==================== v5.0: PWA, SHAREABLE FILTER URLS & CURATED TRAILS ====================
+  function initPwa() {
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      state.deferredInstallPrompt = e;
+      const btn = document.getElementById("install-pwa-btn");
+      if (btn) btn.classList.remove("hidden");
+    });
+
+    window.addEventListener("appinstalled", () => {
+      state.deferredInstallPrompt = null;
+      const btn = document.getElementById("install-pwa-btn");
+      if (btn) btn.classList.add("hidden");
+    });
+  }
+
+  function hydrateFiltersFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const urlLang = (params.get("lang") || "").toLowerCase();
+    if (urlLang && I18N[urlLang]) {
+      state.lang = urlLang;
+      syncLangButtons();
+    }
+
+    const urlCanton = (params.get("canton") || "").toUpperCase();
+    if (urlCanton && state.cantonByCode.has(urlCanton)) {
+      state.selectedCanton = urlCanton;
+    }
+
+    const urlCat = (params.get("cat") || "").toLowerCase();
+    if (["artistic", "film", "academic", "networking", "museum"].includes(urlCat)) {
+      state.selectedCategory = urlCat;
+      document.querySelectorAll(".cat-tab").forEach((b) => {
+        b.classList.toggle("active", b.dataset.category === urlCat);
+      });
+    }
+
+    const urlPerks = (params.get("perk") || "")
+      .split(",")
+      .map((s) => s.trim().toLowerCase())
+      .filter((p) => ["free", "museum-pass", "student", "free-evening", "indoor"].includes(p));
+    if (urlPerks.length) {
+      state.activePerks = new Set(urlPerks);
+      document.querySelectorAll(".toggle-chip").forEach((c) => {
+        c.classList.toggle("active", state.activePerks.has(c.dataset.perk));
+      });
+    }
+
+    const urlDate = params.get("date") || "";
+    if (/^\d{4}-\d{2}-\d{2}$/.test(urlDate)) {
+      state.selectedDate = urlDate;
+      const dateInput = document.getElementById("custom-date-input");
+      if (dateInput) dateInput.value = urlDate;
+    }
+
+    if (params.get("weekend") === "1") {
+      state.weekendMode = true;
+      state.selectedDate = null;
+    }
+
+    const urlRad = Number(params.get("rad") || 0);
+    if ([15, 30, 60].includes(urlRad)) {
+      state.radiusKm = urlRad;
+    }
+
+    const urlFrom = (params.get("from") || "").toLowerCase();
+    if (urlFrom && SWISS_HUBS.some((h) => h.key === urlFrom)) {
+      state.originKey = urlFrom;
+    }
+
+    const urlQ = (params.get("q") || "").trim();
+    if (urlQ) {
+      state.searchQuery = urlQ.toLowerCase();
+      const input = document.getElementById("search-input");
+      if (input) input.value = urlQ;
+    }
+  }
+
+  function syncFiltersToUrl() {
+    if (state.isHydratingUrl || !window.history?.replaceState) return;
+    const params = new URLSearchParams();
+    if (state.selectedCanton) params.set("canton", state.selectedCanton);
+    if (state.selectedCategory && state.selectedCategory !== "all") params.set("cat", state.selectedCategory);
+    if (state.activePerks.size > 0) params.set("perk", [...state.activePerks].join(","));
+    if (state.selectedDate) params.set("date", state.selectedDate);
+    if (state.weekendMode) params.set("weekend", "1");
+    if (state.radiusKm > 0) {
+      params.set("rad", String(state.radiusKm));
+      if (state.originKey && state.originKey !== "gps") params.set("from", state.originKey);
+    }
+    if (state.searchQuery) params.set("q", state.searchQuery);
+    if (state.lang && state.lang !== "en") params.set("lang", state.lang);
+
+    const qs = params.toString();
+    const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash || ""}`;
+    try {
+      window.history.replaceState(null, "", nextUrl);
+    } catch (_) {}
+  }
+
+  function renderCuratedTrails() {
+    const wrap = document.getElementById("curated-trails-pills");
+    if (!wrap) return;
+    wrap.innerHTML = CURATED_TRAILS.map((trail) => {
+      const label = trail.labels[state.lang] || trail.labels.en;
+      const isActive = state.tripTitle === label;
+      return `<button class="trail-pill-btn ${isActive ? "active" : ""}" data-trail="${escapeHtml(trail.key)}" type="button">${trail.icon} ${escapeHtml(label)}</button>`;
+    }).join("");
+
+    wrap.querySelectorAll(".trail-pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const trail = CURATED_TRAILS.find((tr) => tr.key === btn.dataset.trail);
+        if (!trail) return;
+        const validIds = trail.ids.filter((id) => state.itemById.has(id));
+        if (!validIds.length) return;
+        const label = trail.labels[state.lang] || trail.labels.en;
+        state.savedIds = [...validIds];
+        state.tripTitle = label;
+        if (trail.origin && SWISS_HUBS.some((h) => h.key === trail.origin)) {
+          state.originKey = trail.origin;
+        }
+        populateOriginSelect();
+        optimizeTripOrder();
+        persistTripState();
+        updateTripBadge();
+        renderCuratedTrails();
+        renderTripModalList();
+        refreshAll();
       });
     });
   }

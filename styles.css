@@ -2212,6 +2212,77 @@ body {
   font-weight: 700;
 }
 
+/* ==================== v5.0: PWA, SHARE VIEW & CURATED TRAILS ==================== */
+.install-pwa-btn {
+  border-color: rgba(217, 31, 24, 0.35);
+  background: var(--swiss-red-soft);
+  color: var(--swiss-red);
+}
+
+.install-pwa-btn:hover {
+  background: var(--swiss-red);
+  color: #ffffff;
+}
+
+.share-view-btn {
+  white-space: nowrap;
+  padding: 0.42rem 0.78rem;
+  font-size: 0.77rem;
+}
+
+.share-view-btn.copied {
+  border-color: var(--networking);
+  background: var(--networking-bg);
+  color: var(--networking);
+}
+
+.curated-trails-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: 12px;
+  background: var(--bg-subtle);
+  border: 1px dashed var(--border-strong);
+}
+
+.trails-label {
+  font-size: 0.73rem;
+  font-weight: 800;
+  color: var(--text-secondary);
+  letter-spacing: 0.01em;
+}
+
+.trails-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.trail-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.36rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.trail-pill-btn:hover,
+.trail-pill-btn.active {
+  border-color: var(--swiss-red);
+  background: var(--swiss-red-soft);
+  color: var(--swiss-red);
+  transform: translateY(-1px);
+}
+
 @media (max-width: 720px) {
   .insights-kpi-grid {
     grid-template-columns: repeat(2, 1fr);

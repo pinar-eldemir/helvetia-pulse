@@ -12,8 +12,12 @@ Helvetia Pulse combines an official **`swisstopo` WMTS + Leaflet 1.9.4 geographi
 
 ---
 
-## ✨ Key Features (v4.0)
+## ✨ Key Features (v5.0)
 
+- **📲 Installable Mobile App (PWA) + Offline Mode:** Add Helvetia Pulse directly to your iOS, Android, or desktop home screen (`manifest.webmanifest` + offline Service Worker `sw.js`) so the Swiss canton atlas, `data/events.json`, and your saved trip stay browsable even on Alpine trains with weak signal.
+- **🥾 1-Click Curated Swiss Trails (in `My Trip PDF`):** Load 5 boutique multilingual itineraries (`Ticino Art & Cinema`, `Swiss Architecture Masters`, `Swiss Science & Quantum Axis`, `Swiss Cinema & Archives`, `Alpine Hidden Gems`) in one click—automatically optimizing stop order, drawing the route on `swisstopo`, and fetching live SBB train times for QR PDF export.
+- **🔗 Shareable Filter Links (`Share View`):** Bidirectional URL query sync (`?canton=GR&cat=museum&perk=free&rad=30&lang=de`) so every canton, pillar, date, weekend, or radius filter can be copied and shared as a deep link.
+- **🏔️ Smaller-Canton Cultural Depth (260+ Listings):** Expanded coverage across Alpine and regional cantons (`GR`, `VS`, `UR`, `GL`, `SZ`, `OW`, `NW`, `AI`, `AR`, `JU`, `TG`, `SH`) with verified museums, independent cinemas, and cultural centers.
 - **🚆 Live Real-Time SBB Train Connections (`transport.opendata.ch`) + `15 / 30 / 60 km` Radius Explorer:** Fetches live Swiss next-train departures, travel durations, and train lines (e.g. `IC 2 · 11:02 -> 12:54 · 1h 52m`) directly inside Trip legs, map popups, and your downloaded **QR Vector PDF Itinerary**, plus draws an interactive `15 / 30 / 60 km` day-trip radius circle on the map with live `km` badges and closest-first sorting.
 - **⚡ `Today` & `This Weekend` Quick Pills + Smart `✦ Free Today` Badges:** Spontaneous 1-click weekend/today filters and automatic badges when a museum offers free entry or a free evening today.
 - **📰 Auto-Generated `Weekly Top-10` Swiss Digest (`data/weekly_digest.json`):** Every daily run curates 10 cross-canton highlights across all 5 pillars with 1-click social copy for LinkedIn or Instagram.

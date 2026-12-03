@@ -1,0 +1,32 @@
+{
+  "name": "Helvetia Pulse — Swiss Cultural, Cinema & Research Atlas",
+  "short_name": "Helvetia Pulse",
+  "description": "Multilingual (EN · DE · FR · IT) interactive atlas of Switzerland's 26 cantons with real-time SBB connections, 5 pillars & offline QR PDF itineraries.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fa",
+  "theme_color": "#d91f18",
+  "categories": ["travel", "education", "entertainment", "navigation"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

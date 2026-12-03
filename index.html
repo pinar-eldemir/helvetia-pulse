@@ -9,6 +9,9 @@
   <meta property="og:description" content="Explore Switzerland day-by-day across Artistic Events, Academic Colloquia, Networking &amp; Museums — with SBB train links, Museum Pass filters &amp; 4 languages." />
   <meta property="og:image" content="https://pinar-eldemir.github.io/helvetia-pulse/helvetia-pulse-map.png" />
   <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#d91f18" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,12 +19,12 @@
 
   <!-- Leaflet 1.9.4 Real Map Engine + jsPDF 2.5.2 Vector PDF Engine -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=1795948592" />
+  <link rel="stylesheet" href="styles.css?v=1796323223" />
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" crossorigin="anonymous" defer></script>
-  <script src="app.js?v=1795948592" defer></script>
+  <script src="app.js?v=1796323223" defer></script>
 </head>
 <body>
   <!-- Elevated Glass Header -->
@@ -44,6 +47,12 @@
     </div>
 
     <div class="topbar-right">
+      <!-- Installable PWA App Trigger (shown when browser supports install prompt) -->
+      <button id="install-pwa-btn" class="nav-action-pill install-pwa-btn hidden" type="button" title="Install Helvetia Pulse as an offline-ready Swiss app">
+        <span>📲</span>
+        <span id="i18n-install-btn">Install App</span>
+      </button>
+
       <!-- Auto-Curated Weekly Top-10 Swiss Digest Trigger -->
       <button id="open-digest-modal" class="nav-action-pill" type="button" title="View this week's curated Top-10 spotlight across Switzerland &amp; copy social roundup">
         <span>📰</span>
@@ -172,6 +181,11 @@
       <button id="surprise-me-btn" class="surprise-btn" type="button" title="Fly across Switzerland to a random curated exhibition, film screening, talk or museum">
         <span>🎲</span>
         <span id="i18n-surprise-btn">Surprise Me</span>
+      </button>
+
+      <button id="share-view-btn" class="nav-action-pill share-view-btn" type="button" title="Copy a direct link to this exact Swiss canton, pillar, date &amp; radius view">
+        <span>🔗</span>
+        <span id="i18n-share-view-btn">Share View</span>
       </button>
 
       <div class="search-wrap">
@@ -339,6 +353,12 @@
             <label for="trip-title-input" id="i18n-trip-title-label">🏷️ PDF Dossier Title (Optional)</label>
             <input id="trip-title-input" type="text" maxlength="70" placeholder="My Swiss Art, Science &amp; Museum Route" />
           </div>
+        </div>
+
+        <!-- 1-Click Curated Swiss Trails -->
+        <div class="curated-trails-box">
+          <span class="trails-label" id="i18n-trails-label">✨ 1-Click Curated Swiss Trails:</span>
+          <div class="trails-pills" id="curated-trails-pills"></div>
         </div>
 
         <!-- Route Summary & Smart Actions Bar -->

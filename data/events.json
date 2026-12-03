@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-12-03T06:08:02+01:00",
+    "last_updated": "2026-12-03T19:40:45+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 249,
+    "total_items": 274,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "03 Dec – 10 Dec 2026",
-    "generated_at": "2026-12-03T06:08:02+01:00",
-    "total_active_this_week": 229,
+    "generated_at": "2026-12-03T19:40:45+01:00",
+    "total_active_this_week": 250,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -714,6 +714,42 @@
       }
     },
     {
+      "id": "ai-museum-appenzell",
+      "canton": "AI",
+      "city": "Appenzell",
+      "lat": 47.3308,
+      "lng": 9.4091,
+      "category": "museum",
+      "title": "Museum Appenzell — Alpine Folk Art, Embroidery & Cultural History",
+      "venue": "Hauptgasse 4, 9050 Appenzell",
+      "date_label": "Tue–Sun · 13:30–17:00",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Located in the historic town hall on Hauptgasse, showcasing intricate Appenzell hand embroidery, Alpine peasant painting, and seasonal craft exhibitions.",
+      "price": "CHF 10 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Folk Art",
+        "Swiss Museum Pass",
+        "Appenzell"
+      ],
+      "url": "https://www.museumappenzell.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 10 · Students CHF 7 · Under 16 Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 13:30–17:00 (Winter) · Mon closed",
+        "special_events": [
+          {
+            "title": "Appenzeller Bauernmalerei & Textile Craft",
+            "dates": "Winter 2026/27",
+            "note": "Heart of Appenzell village"
+          }
+        ]
+      }
+    },
+    {
       "id": "ar-zeughaus-teufen",
       "canton": "AR",
       "city": "Teufen",
@@ -746,6 +782,42 @@
             "title": "Alpine Timber Engineering & Spatial Art",
             "dates": "Wed–Sun · Winter 2026/27",
             "note": "Thursday evening architecture talks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ar-volkskundemuseum-stein",
+      "canton": "AR",
+      "city": "Stein AR",
+      "lat": 47.3728,
+      "lng": 9.3446,
+      "category": "museum",
+      "title": "Appenzeller Volkskundemuseum Stein — Living Alpine Craft & Silvesterchläuse",
+      "venue": "Dorf 821, 9063 Stein AR",
+      "date_label": "Tue–Sun · 10:00–17:00",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Celebrated museum of Appenzell living traditions, intricate Silvesterchläuse headdresses, hand-weaving demonstrations, and Alpine folk painting.",
+      "price": "CHF 12 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Living Traditions",
+        "Swiss Museum Pass",
+        "Appenzell AR"
+      ],
+      "url": "https://www.appenzeller-museum.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 12 · Students CHF 9 · Under 16 Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Silvesterchläuse Winter Tradition Showcase",
+            "dates": "Dec 2026 – Jan 2027",
+            "note": "Live artisan weaving demonstrations"
           }
         ]
       }
@@ -1357,6 +1429,28 @@
           }
         ]
       }
+    },
+    {
+      "id": "bs-agronomy-food-science-brugg-4-dec-hack--3a33be",
+      "canton": "BS",
+      "city": "Basel",
+      "lat": 47.5558,
+      "lng": 7.5857,
+      "category": "academic",
+      "title": "Agronomy & Food Science Brugg - 4 Dec �Hack Apertus� Basel Fachhochschule Nordwestschweiz",
+      "venue": "University of Basel, Basel",
+      "date_label": "2026-12-07 · University of Basel",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Upcoming Swiss academic session hosted at University of Basel (Basel), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Basel",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id144922-_hack_apertus_basel-fachhochschule_nordwestschweiz-brugg"
     },
     {
       "id": "bs-unibas-biozentrum-symposium",
@@ -2105,6 +2199,50 @@
       "url": "https://www.ami.swiss/en/"
     },
     {
+      "id": "fr-religions-fribourg-3-dec-from-aberratio-732187",
+      "canton": "FR",
+      "city": "Fribourg",
+      "lat": 46.8037,
+      "lng": 7.1529,
+      "category": "academic",
+      "title": "Religions Fribourg - 3 Dec From Aberration to Reanimation: How Does Polish Poetry after 1989 Transform Religious Tradition? University of Fribourg Domaine de slavistique Prof. Dr. Jens Herlth jens.herlth@unifr.ch Rue du Criblet 13 1700 Fribourg 026 300 7912",
+      "venue": "University of Fribourg, Fribourg",
+      "date_label": "2026-12-14 · University of Fribourg",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "summary": "Upcoming Swiss academic session hosted at University of Fribourg (Fribourg), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Fribourg",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145296-from_aberration_to_reanimation_how_does_polish_poetry_after_1989_transform_religious_tradition-university_of_fribourg"
+    },
+    {
+      "id": "fr-fribourg-3-dec-albanien-wir-berlebten-d-34f147",
+      "canton": "FR",
+      "city": "Fribourg",
+      "lat": 46.805,
+      "lng": 7.1543,
+      "category": "academic",
+      "title": "Fribourg - 3 Dec Albanien, wir �berlebten dank deiner Menschlichkeit University of Fribourg Franziska Zaugg franziska.zaugg@unifr.ch",
+      "venue": "University of Fribourg, Fribourg",
+      "date_label": "2026-12-15 · University of Fribourg",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "summary": "Upcoming Swiss academic session hosted at University of Fribourg (Fribourg), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Fribourg",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145297-albanien_wir_ueberlebten_dank_deiner_menschlichkeit-university_of_fribourg"
+    },
+    {
       "id": "fr-friart-kunsthalle",
       "canton": "FR",
       "city": "Fribourg",
@@ -2254,28 +2392,6 @@
         "Geneva"
       ],
       "url": "http://agenda.unige.ch/events/view/47415"
-    },
-    {
-      "id": "ge-calendrier-de-l-avent-big-questions-72b6cc",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1966,
-      "lng": 6.1464,
-      "category": "academic",
-      "title": "Calendrier de l'Avent Big Questions",
-      "venue": "University of Geneva (UNIGE)",
-      "date_label": "2026-11-30 – 2026-12-18 · UNIGE Geneva",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-18",
-      "summary": "Du 1er au 18 décembre, les Big Questions, en partenariat avec l’aumônerie, organisent un calendrier de l’Avent 🎄 Tous les jours, plusieurs cadeaux seront cachés dans différents bâtiments de l’université 🎁 ",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47418"
     },
     {
       "id": "ge-campus-biotech-neuro-colloquium",
@@ -3391,6 +3507,42 @@
       }
     },
     {
+      "id": "gl-freulerpalast-naefels",
+      "canton": "GL",
+      "city": "Näfels / Glarus",
+      "lat": 47.0994,
+      "lng": 9.0628,
+      "category": "museum",
+      "title": "Museum des Landes Glarus — Freulerpalast Näfels",
+      "venue": "Bahnhofstrasse 2, 8752 Näfels",
+      "date_label": "Tue–Sun · 13:30–17:00",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "One of Switzerland's finest 17th-century Renaissance palaces, displaying Glarus textile printing heritage, historic chambers, and Alpine design.",
+      "price": "CHF 10 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Textile History",
+        "Swiss Museum Pass",
+        "Glarus"
+      ],
+      "url": "https://www.freulerpalast.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 10 · Students & Reduced CHF 7 · Under 16 Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 13:30–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Glarner Tüechli & Global Textile Networks",
+            "dates": "Winter 2026/27",
+            "note": "Direct S-Bahn access to Näfels-Mollis"
+          }
+        ]
+      }
+    },
+    {
       "id": "gr-slf-snow-climate-lecture",
       "canton": "GR",
       "city": "Davos",
@@ -3411,6 +3563,28 @@
         "Climate Science"
       ],
       "url": "https://www.slf.ch/en/"
+    },
+    {
+      "id": "gr-kino-apollo-chur",
+      "canton": "GR",
+      "city": "Chur",
+      "lat": 46.8519,
+      "lng": 9.5305,
+      "category": "film",
+      "title": "Kino Apollo & Filmpodium Chur — Graubünden Arthouse Screenings",
+      "venue": "Badusstrasse 10, 7000 Chur",
+      "date_label": "Daily Arthouse Program · Dec 2026 – Mar 2027",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-31",
+      "summary": "Independent Alpine cinema in Chur showcasing Swiss documentaries, Romansh & Italian-language cinema, and curated festival highlights.",
+      "price": "CHF 14–18 / Student Discount",
+      "is_free": false,
+      "tags": [
+        "Arthouse Cinema",
+        "Graubünden",
+        "Student Discount"
+      ],
+      "url": "https://www.kinochur.ch/"
     },
     {
       "id": "gr-nietzsche-haus-sils-maria-c2e5ce",
@@ -3485,17 +3659,91 @@
       }
     },
     {
+      "id": "gr-kirchner-museum-davos",
+      "canton": "GR",
+      "city": "Davos",
+      "lat": 46.8013,
+      "lng": 9.8321,
+      "category": "museum",
+      "title": "Kirchner Museum Davos",
+      "venue": "Ernst Ludwig Kirchner Platz, 7270 Davos Platz",
+      "date_label": "Tue–Sun · 14:00–18:00",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Acclaimed minimalist glass-and-concrete museum by Gigon/Guy housing the world's largest collection of works by Expressionist master Ernst Ludwig Kirchner.",
+      "price": "CHF 15 / Students CHF 10 / Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Expressionism",
+        "Swiss Museum Pass",
+        "Student Discount"
+      ],
+      "url": "https://www.kirchnermuseum.ch/en/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 15 · Students & AHV CHF 10 · Under 16 Free · Swiss Museum Pass & Raiffeisen MemberPlus Free",
+        "opening_hours": "Tue–Sun 14:00–18:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Alpine Expressionism & Winter Light",
+            "dates": "Dec 2026 – Apr 2027",
+            "note": "Guided tours Thursdays at 16:30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gr-muzeum-susch-engadin",
+      "canton": "GR",
+      "city": "Susch / Engadin",
+      "lat": 46.7501,
+      "lng": 10.0785,
+      "category": "museum",
+      "title": "Muzeum Susch — Contemporary Art in the Lower Engadin",
+      "venue": "Surpunt 78, 7542 Susch",
+      "date_label": "Thu–Sun · 11:00–17:00",
+      "start_date": "2026-12-03",
+      "end_date": "2027-05-30",
+      "closed_weekdays": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Internationally celebrated contemporary art museum carved into a 12th-century monastery and brewery in the Engadin valley, championing experimental and women artists.",
+      "price": "CHF 22 / Students CHF 12 / Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Contemporary Art",
+        "Engadin",
+        "Swiss Museum Pass"
+      ],
+      "url": "https://www.muzeumsusch.ch/en/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 22 · Students & Under 25 CHF 12 · Under 12 Free · Swiss Museum Pass Free",
+        "opening_hours": "Thu–Sun 11:00–17:00 · Mon–Wed closed",
+        "special_events": [
+          {
+            "title": "Winter Season Exhibition & Instituto Susch Symposia",
+            "dates": "Dec 2026 – May 2027",
+            "note": "Direct RhB train stop at Susch"
+          }
+        ]
+      }
+    },
+    {
       "id": "gr-business-concept-course-chur-b0a1ad",
       "canton": "GR",
       "city": "Chur",
-      "lat": 46.8487,
-      "lng": 9.532,
+      "lat": 46.8515,
+      "lng": 9.5306,
       "category": "networking",
       "title": "Business Concept Course Chur",
       "venue": "Chur, Switzerland",
-      "date_label": "2026-12-07 · Chur",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
+      "date_label": "2026-12-06 · Chur",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
       "summary": "Get your startup tool box12-week acceleration program for early-stage startup ideas",
       "price": "See Registration",
       "is_free": false,
@@ -3504,6 +3752,28 @@
         "Networking"
       ],
       "url": "https://www.startupticker.ch/en/events/business-concept-course-chur-%281%29"
+    },
+    {
+      "id": "ju-ccrd-delemont-culture",
+      "canton": "JU",
+      "city": "Delémont",
+      "lat": 47.3658,
+      "lng": 7.3437,
+      "category": "artistic",
+      "title": "CCRD — Centre Culturel Régional de Delémont & Théâtre du Jura",
+      "venue": "Route de Bâle 10, 2800 Delémont",
+      "date_label": "Dec 2026 – Mar 2027 Season Program",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-31",
+      "summary": "Flagship performing arts, contemporary theater, and visual arts program in the capital of Canton Jura.",
+      "price": "Student & Under-26 Discounts",
+      "is_free": false,
+      "tags": [
+        "Performing Arts",
+        "Student Discount",
+        "Delémont"
+      ],
+      "url": "https://www.theatre-du-jura.ch/"
     },
     {
       "id": "ju-mahj-delemont",
@@ -3540,6 +3810,130 @@
           }
         ]
       }
+    },
+    {
+      "id": "ju-jurassica-museum-porrentruy",
+      "canton": "JU",
+      "city": "Porrentruy",
+      "lat": 47.4167,
+      "lng": 7.0789,
+      "category": "museum",
+      "title": "JURASSICA Museum & Botanical Garden Porrentruy",
+      "venue": "Route de Fontenais 21, 2900 Porrentruy",
+      "date_label": "Tue–Sun · 14:00–17:00 (Botanical Garden Free)",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Natural sciences and Jurassic paleontology research institution in the Jura showcasing dinosaur trackways, biodiversity, and a free botanical garden.",
+      "price": "CHF 10 / Garden & Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Natural Science",
+        "Swiss Museum Pass",
+        "Jura"
+      ],
+      "url": "https://www.jurassica.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 10 · Students CHF 6 · Botanical Garden Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 14:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Jurassic Footprints & Alpine Geology",
+            "dates": "Ongoing 2026/27",
+            "note": "Linked with scientific field research"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lu-info-event-online-bachelor-energy-and-e-cdcacd",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.0467,
+      "lng": 8.3125,
+      "category": "academic",
+      "title": "Info event online: Bachelor Energy and Environmental Systems Engineering",
+      "venue": "University of Lucerne, Lucerne",
+      "date_label": "2026-12-09 · University of Lucerne",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "summary": "Upcoming Swiss academic session hosted at University of Lucerne (Lucerne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Lucerne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145198-info_event_online_bachelor_energy_and_environmental_systems_engineering-hochschule_luzern"
+    },
+    {
+      "id": "lu-online-info-event-master-of-science-in--9231b5",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.048,
+      "lng": 8.3139,
+      "category": "academic",
+      "title": "Online info event Master of Science in Information and Cyber Security",
+      "venue": "University of Lucerne, Lucerne",
+      "date_label": "2026-12-10 · University of Lucerne",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "summary": "Upcoming Swiss academic session hosted at University of Lucerne (Lucerne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Lucerne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145335-online_info_event_master_of_science_in_information_and_cyber_security-hochschule_luzern"
+    },
+    {
+      "id": "lu-online-info-event-bachelor-of-science-i-5963a4",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.0493,
+      "lng": 8.3153,
+      "category": "academic",
+      "title": "Online Info Event Bachelor of Science in Hospitality Management (Top-Up)",
+      "venue": "University of Lucerne, Lucerne",
+      "date_label": "2026-12-11 · University of Lucerne",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "summary": "Upcoming Swiss academic session hosted at University of Lucerne (Lucerne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Lucerne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145307-online_info_event_bachelor_of_science_in_hospitality_management_top-up-hochschule_luzern"
+    },
+    {
+      "id": "lu-get-started-in-lucerne-workshop-1-morni-e741eb",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.0519,
+      "lng": 8.3125,
+      "category": "academic",
+      "title": "Get started in Lucerne - Workshop 1: Morning",
+      "venue": "University of Lucerne, Lucerne",
+      "date_label": "2026-12-13 · University of Lucerne",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "summary": "Upcoming Swiss academic session hosted at University of Lucerne (Lucerne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Lucerne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145403-get_started_in_lucerne-workshop_1_morning-hochschule_luzern"
     },
     {
       "id": "lu-kkl-winter-symphony",
@@ -3584,6 +3978,28 @@
         "Luzern"
       ],
       "url": "https://www.stattkino.ch/"
+    },
+    {
+      "id": "lu-online-information-event-master-film-72c878",
+      "canton": "LU",
+      "city": "Lucerne",
+      "lat": 47.0506,
+      "lng": 8.3111,
+      "category": "film",
+      "title": "Online Information Event Master Film",
+      "venue": "University of Lucerne, Lucerne",
+      "date_label": "2026-12-12 · University of Lucerne",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "summary": "Upcoming Swiss film session hosted at University of Lucerne (Lucerne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Lucerne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145367-online_information_event_master_film-hochschule_luzern"
     },
     {
       "id": "lu-verkehrshaus",
@@ -3711,6 +4127,28 @@
         "Free"
       ],
       "url": "https://www.epfl.ch/campus/neuchatel/"
+    },
+    {
+      "id": "ne-computer-science-neuch-tel-4-dec-les-hu-fd6e9f",
+      "canton": "NE",
+      "city": "Neuchâtel",
+      "lat": 46.9949,
+      "lng": 6.938,
+      "category": "academic",
+      "title": "Computer Science Neuch�tel - 4 Dec Les humanit�s num�riques University of Neuch�tel",
+      "venue": "University of Neuchâtel, Neuchâtel",
+      "date_label": "2026-12-05 · University of Neuchâtel",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "Upcoming Swiss academic session hosted at University of Neuchâtel (Neuchâtel), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "University of Neuchâtel",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145396-les_humanites_numeriques-university_of_neuchatel"
     },
     {
       "id": "ne-can-centre-art-neuchatel",
@@ -3949,6 +4387,33 @@
       "url": "https://www.foraus.ch/fr/events/"
     },
     {
+      "id": "nw-chaeslager-stans-culture",
+      "canton": "NW",
+      "city": "Stans",
+      "lat": 46.9577,
+      "lng": 8.3649,
+      "category": "artistic",
+      "title": "Kulturzentrum Chäslager Stans — Live Music, Cinema & Contemporary Culture",
+      "venue": "Alter Postplatz 3, 6370 Stans",
+      "date_label": "Thu–Sun Events · Dec 2026 – Mar 2027",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-28",
+      "closed_weekdays": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Nidwalden's vibrant independent cultural house hosting jazz, world music, literary evenings, and film nights in historic Stans.",
+      "price": "CHF 0–25 (Student Discounts)",
+      "is_free": false,
+      "tags": [
+        "Live Culture",
+        "Nidwalden",
+        "Student Discount"
+      ],
+      "url": "https://www.chaeslager.ch/"
+    },
+    {
       "id": "nw-nidwaldner-museum",
       "canton": "NW",
       "city": "Stans",
@@ -4018,6 +4483,42 @@
             "title": "Winter Crafts & Restored Historical Textiles",
             "dates": "Wed–Sun · Nov 2026 – Feb 2027",
             "note": "Curator demonstrations on first Sundays"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ow-museum-bruder-klaus",
+      "canton": "OW",
+      "city": "Sachseln / Obwalden",
+      "lat": 46.8673,
+      "lng": 8.2389,
+      "category": "museum",
+      "title": "Museum Bruder Klaus Sachseln — Art, Philosophy & Peace Heritage",
+      "venue": "Dorfplatz 4, 6072 Sachseln",
+      "date_label": "Tue–Sun · Check Seasonal Hours",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Cultural and contemporary reflection museum overlooking Lake Sarnen exploring mediation, ethics, and contemporary Swiss artistic responses.",
+      "price": "CHF 10 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Philosophy & Art",
+        "Obwalden"
+      ],
+      "url": "https://www.museumbruderklaus.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 10 · Students CHF 7 · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sat 10:00–17:00 · Sun 11:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Dialogue & Contemplation in Contemporary Art",
+            "dates": "2026/27 Season",
+            "note": "5 min walk from Sachseln SBB"
           }
         ]
       }
@@ -4182,6 +4683,55 @@
         "Eastern CH"
       ],
       "url": "https://www.sip-ost.ch/"
+    },
+    {
+      "id": "sh-vebikus-kunsthalle-kammgarn",
+      "canton": "SH",
+      "city": "Schaffhausen",
+      "lat": 47.6941,
+      "lng": 8.6368,
+      "category": "artistic",
+      "title": "Vebikus Kunsthalle Schaffhausen @ Kulturzentrum Kammgarn",
+      "venue": "Baumgartenstrasse 19, 8200 Schaffhausen",
+      "date_label": "Thu–Sun · 12:00–18:00 (Free Entry)",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-28",
+      "closed_weekdays": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Independent contemporary Kunsthalle inside Schaffhausen's former cotton-spinning mill hosting exhibitions, artist talks, and free vernissages.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "Free Entry",
+        "Kunsthalle",
+        "Schaffhausen"
+      ],
+      "url": "https://www.vebikus-kunsthalle-schaffhausen.ch/"
+    },
+    {
+      "id": "sh-kiwikino-kammgarn-film",
+      "canton": "SH",
+      "city": "Schaffhausen",
+      "lat": 47.6976,
+      "lng": 8.6339,
+      "category": "film",
+      "title": "Kino Kammgarn & Kiwi Scala — Schaffhausen Arthouse Film Series",
+      "venue": "Bahnhofstrasse 54 / Kammgarn, 8200 Schaffhausen",
+      "date_label": "Weekly Screenings · Dec 2026 – Mar 2027",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-31",
+      "summary": "Curated original-language independent cinema and Swiss documentary nights in central Schaffhausen.",
+      "price": "CHF 14–17 (Student Reduced)",
+      "is_free": false,
+      "tags": [
+        "Arthouse Cinema",
+        "Schaffhausen",
+        "Student Discount"
+      ],
+      "url": "https://www.kammgarn.ch/"
     },
     {
       "id": "sh-museum-zu-allerheiligen",
@@ -4350,6 +4900,31 @@
       }
     },
     {
+      "id": "sz-seedamm-kulturzentrum",
+      "canton": "SZ",
+      "city": "Pfäffikon SZ",
+      "lat": 47.2045,
+      "lng": 8.7867,
+      "category": "artistic",
+      "title": "Seedamm Kulturzentrum — Major Swiss & International Art Exhibitions",
+      "venue": "Seedammstrasse 3, 8808 Pfäffikon SZ",
+      "date_label": "Tue–Sun · 10:00–17:00 (Dec 2026 – Mar 2027)",
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-28",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Lake Zürich cultural center presenting large-scale thematic contemporary art exhibitions, artist dialogues, and Sunday matinee talks.",
+      "price": "CHF 12 / Students CHF 8 / Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Contemporary Art",
+        "Swiss Museum Pass",
+        "Schwyz"
+      ],
+      "url": "https://www.seedamm-kultur.ch/"
+    },
+    {
       "id": "sz-forum-schwyz",
       "canton": "SZ",
       "city": "Schwyz",
@@ -4386,6 +4961,64 @@
       }
     },
     {
+      "id": "sz-bundesbriefmuseum-schwyz",
+      "canton": "SZ",
+      "city": "Schwyz",
+      "lat": 47.0226,
+      "lng": 8.6486,
+      "category": "museum",
+      "title": "Bundesbriefmuseum Schwyz (Museum of the Swiss Charters)",
+      "venue": "Bahnhofstrasse 20, 6430 Schwyz",
+      "date_label": "Tue–Sun · 09:30–17:00",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Home to the original 1291 Federal Charter of Switzerland alongside historic banners and interactive civic-history galleries.",
+      "price": "CHF 10 / Under 16 & Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "1291 Charter",
+        "Swiss Museum Pass",
+        "Schwyz"
+      ],
+      "url": "https://www.bundesbrief.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 10 · Students CHF 7 · Under 16 Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 09:30–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Origins of Swiss Federalism & Civic Myths",
+            "dates": "Ongoing 2026/27",
+            "note": "Multilingual audio guides included"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg-cinema-luna-frauenfeld",
+      "canton": "TG",
+      "city": "Frauenfeld",
+      "lat": 47.5568,
+      "lng": 8.8992,
+      "category": "film",
+      "title": "Cinema Luna Frauenfeld — Thurgau Independent & Documentary Cinema",
+      "venue": "Lindenstrasse 10, 8500 Frauenfeld",
+      "date_label": "Daily Arthouse Screenings · Dec 2026 – Mar 2027",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-31",
+      "summary": "Award-winning volunteer-supported independent studio cinema in Frauenfeld known for Swiss documentaries, world cinema, and filmmaker Q&As.",
+      "price": "CHF 15 / Students CHF 12",
+      "is_free": false,
+      "tags": [
+        "Independent Cinema",
+        "Thurgau",
+        "Student Discount"
+      ],
+      "url": "https://www.cinemaluna.ch/"
+    },
+    {
       "id": "tg-kartause-ittingen",
       "canton": "TG",
       "city": "Warth / Frauenfeld",
@@ -4415,6 +5048,42 @@
             "title": "Art & Contemplation Winter Sound Walk",
             "dates": "Daily · Dec 2026",
             "note": "Guided weekend tours at 14:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg-napoleonmuseum-arenenberg",
+      "canton": "TG",
+      "city": "Salenstein / Lake Constance",
+      "lat": 47.6731,
+      "lng": 9.0593,
+      "category": "museum",
+      "title": "Napoleonmuseum Thurgau — Schloss & Park Arenenberg",
+      "venue": "Arenenberg 8, 8268 Salenstein",
+      "date_label": "Tue–Sun · 10:00–17:00 (Historic Park Free)",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "19th-century imperial residence overlooking Lake Constance with intact salon interiors, landscape park, and European history exhibitions.",
+      "price": "CHF 14 / Park & Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Lake Constance",
+        "Swiss Museum Pass",
+        "Thurgau"
+      ],
+      "url": "https://napoleonmuseum.tg.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 14 · Students CHF 10 · Historic Landscape Park Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 10:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "European Salons & Lake Constance Heritage",
+            "dates": "Winter 2026/27",
+            "note": "Panoramic views over Untersee"
           }
         ]
       }
@@ -4514,6 +5183,28 @@
         "Free"
       ],
       "url": "https://www.myscience.ch/events/id144910-zhaw_international_business_seminar_series_scientific_impact_of_interdisciplinary_research_during_crises-zhaw-zurich_university_of_applied_sciences"
+    },
+    {
+      "id": "ti-music-campus-brugg-4-dec-studientage-st-c527a8",
+      "canton": "TI",
+      "city": "Lugano",
+      "lat": 46.0109,
+      "lng": 8.9574,
+      "category": "academic",
+      "title": "Music - Campus Brugg - 4 Dec Studientage Stu Fachhochschule Nordwestschweiz",
+      "venue": "USI Lugano, Lugano",
+      "date_label": "2026-12-09 · USI Lugano",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "summary": "Upcoming Swiss academic session hosted at USI Lugano (Lugano), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "USI Lugano",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145366-studientage_stu-fachhochschule_nordwestschweiz-brugg"
     },
     {
       "id": "ti-masi-palazzo-reali-lugano",
@@ -4879,6 +5570,69 @@
       "url": "https://www.hausfuerkunsturi.ch/"
     },
     {
+      "id": "ur-kino-leuzinger-altdorf",
+      "canton": "UR",
+      "city": "Altdorf",
+      "lat": 46.8812,
+      "lng": 8.6438,
+      "category": "film",
+      "title": "Kino Leuzinger Altdorf — Historic Alpine Cinema & Swiss Docs",
+      "venue": "Schmiedgasse 12, 6460 Altdorf",
+      "date_label": "Thu–Sun Screenings · Dec 2026 – Mar 2027",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-28",
+      "closed_weekdays": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Beloved historic cinema in the heart of Uri programming Swiss documentaries, independent European features, and local cultural nights.",
+      "price": "CHF 15 / Student Reduced",
+      "is_free": false,
+      "tags": [
+        "Independent Cinema",
+        "Uri",
+        "Student Discount"
+      ],
+      "url": "https://www.kinoleuzinger.ch/"
+    },
+    {
+      "id": "ur-tell-museum-buerglen",
+      "canton": "UR",
+      "city": "Bürglen / Altdorf",
+      "lat": 46.8753,
+      "lng": 8.6627,
+      "category": "museum",
+      "title": "Tell-Museum Bürglen (Uri Cultural Heritage)",
+      "venue": "Postplatz 1, 6463 Bürglen UR",
+      "date_label": "Tue–Sun · Check Winter Hours",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Dedicated to six centuries of William Tell iconography, Schiller's drama, and Swiss cultural history inside a medieval tower.",
+      "price": "CHF 9 / Swiss Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Swiss Heritage",
+        "Swiss Museum Pass",
+        "Uri"
+      ],
+      "url": "https://www.tellmuseum.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 9 · Students CHF 6 · Swiss Museum Pass & Raiffeisen MemberPlus Free",
+        "opening_hours": "Tue–Sun 10:00–17:00 (Winter schedule on official site) · Mon closed",
+        "special_events": [
+          {
+            "title": "Six Centuries of Swiss Myth & Printmaking",
+            "dates": "Ongoing 2026/27",
+            "note": "5 min bus from Altdorf"
+          }
+        ]
+      }
+    },
+    {
       "id": "vd-qse-center-winter-ap-ro-0f5777",
       "canton": "VD",
       "city": "Lausanne",
@@ -4923,6 +5677,28 @@
       "url": "https://memento.epfl.ch/"
     },
     {
+      "id": "vd-unravelling-the-underlying-networks-of--9681da",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5165,
+      "lng": 6.5647,
+      "category": "academic",
+      "title": "Unravelling the underlying networks of fatigue in neurological disorders: from connectivity analyses to non-invasive deep brain stimulation intervention",
+      "venue": "EPFL Lausanne, Lausanne",
+      "date_label": "2026-12-04 · EPFL Lausanne",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "Upcoming Swiss academic session hosted at EPFL Lausanne (Lausanne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "EPFL Lausanne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145361-unravelling_the_underlying_networks_of_fatigue_in_neurological_disorders_from_connectivity_analyses_to_non-invasive_deep_brain_stimulation_interventi-swiss_federal_institute_of_technology_lausanne_epfl"
+    },
+    {
       "id": "vd-iem-distinguished-lecturers-seminar-fle-74e1f9",
       "canton": "VD",
       "city": "Lausanne",
@@ -4943,6 +5719,28 @@
         "Free"
       ],
       "url": "https://www.myscience.ch/events/id145328-iem_distinguished_lecturers_seminar_flexoelectricity_from_the_lab_to_the_sky-swiss_federal_institute_of_technology_lausanne_epfl"
+    },
+    {
+      "id": "vd-biorenewable-approaches-to-functional-f-604c4c",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5178,
+      "lng": 6.5661,
+      "category": "academic",
+      "title": "Biorenewable approaches to functional food packaging and textiles",
+      "venue": "EPFL Lausanne, Lausanne",
+      "date_label": "2026-12-05 · EPFL Lausanne",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "Upcoming Swiss academic session hosted at EPFL Lausanne (Lausanne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "EPFL Lausanne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145382-biorenewable_approaches_to_functional_food_packaging_and_textiles-swiss_federal_institute_of_technology_lausanne_epfl"
     },
     {
       "id": "vd-lunch-amp-learn-learning-to-program-tog-7d1cd7",
@@ -4967,6 +5765,28 @@
       "url": "https://www.myscience.ch/events/id145329-lunch_learn_learning_to_program_together-from_shared_repositories_to_community-enriched_ai-swiss_federal_institute_of_technology_lausanne_epfl"
     },
     {
+      "id": "vd-synthesis-constrained-de-novo-design-of-767616",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5191,
+      "lng": 6.5675,
+      "category": "academic",
+      "title": "Synthesis-constrained de novo design of functional molecules from abundant renewable feedstocks",
+      "venue": "EPFL Lausanne, Lausanne",
+      "date_label": "2026-12-06 · EPFL Lausanne",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "summary": "Upcoming Swiss academic session hosted at EPFL Lausanne (Lausanne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "EPFL Lausanne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145383-synthesis-constrained_de_novo_design_of_functional_molecules_from_abundant_renewable_feedstocks-swiss_federal_institute_of_technology_lausanne_epfl"
+    },
+    {
       "id": "vd-epfl-pre-neurips-2026-poster-session-5be3fe",
       "canton": "VD",
       "city": "Lausanne",
@@ -4987,6 +5807,28 @@
         "Free"
       ],
       "url": "https://www.myscience.ch/events/id145352-epfl_pre-neurips_2026_poster_session-swiss_federal_institute_of_technology_lausanne_epfl"
+    },
+    {
+      "id": "vd-epfl-bioengineering-talks-a84505",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5204,
+      "lng": 6.5689,
+      "category": "academic",
+      "title": "EPFL BioEngineering Talks",
+      "venue": "EPFL Lausanne, Lausanne",
+      "date_label": "2026-12-07 · EPFL Lausanne",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Upcoming Swiss academic session hosted at EPFL Lausanne (Lausanne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "EPFL Lausanne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145381-epfl_bioengineering_talks-swiss_federal_institute_of_technology_lausanne_epfl"
     },
     {
       "id": "vd-ferroelectric-photonic-integrated-circu-ab4cc3",
@@ -5031,6 +5873,28 @@
         "agenda.ch"
       ],
       "url": "https://agenda.unil.ch/"
+    },
+    {
+      "id": "vd-clue-guest-speaker-ai-project-feedback--0d602b",
+      "canton": "VD",
+      "city": "Lausanne",
+      "lat": 46.5217,
+      "lng": 6.5647,
+      "category": "academic",
+      "title": "CLUE guest speaker | AI Project Feedback: Do students actually learn? with Prof. Ryan Baker",
+      "venue": "EPFL Lausanne, Lausanne",
+      "date_label": "2026-12-08 · EPFL Lausanne",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "Upcoming Swiss academic session hosted at EPFL Lausanne (Lausanne), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "EPFL Lausanne",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145418-clue_guest_speaker_ai_project_feedback_do_students_actually_learn_with_prof_ryan_baker-swiss_federal_institute_of_technology_lausanne_epfl"
     },
     {
       "id": "vd-marvel-junior-seminar-6add39",
@@ -5566,6 +6430,54 @@
       "url": "https://www.epfl.ch/campus/sion/"
     },
     {
+      "id": "vs-ferme-asile-sion",
+      "canton": "VS",
+      "city": "Sion",
+      "lat": 46.2241,
+      "lng": 7.3627,
+      "category": "artistic",
+      "title": "Ferme-Asile Sion — Contemporary Art Center & Chamber Concerts",
+      "venue": "Promenade des Pêcheurs 10, 1950 Sion",
+      "date_label": "Wed–Sun · 14:00–18:00 (Dec 2026 – Mar 2027)",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-28",
+      "closed_weekdays": [
+        1,
+        2
+      ],
+      "summary": "Monumental historic barn along the Rhône in Sion transformed into Valais's leading contemporary art center, artist studios, and acoustic concert venue.",
+      "price": "Free Entry (Exhibitions)",
+      "is_free": true,
+      "tags": [
+        "Free Entry",
+        "Contemporary Art",
+        "Valais"
+      ],
+      "url": "https://ferme-asile.ch/"
+    },
+    {
+      "id": "vs-cinema-capitole-sion",
+      "canton": "VS",
+      "city": "Sion",
+      "lat": 46.2312,
+      "lng": 7.3596,
+      "category": "film",
+      "title": "Cinéma Capitole Sion — Valais Independent & Festival Screenings",
+      "venue": "Avenue de la Gare 22, 1950 Sion",
+      "date_label": "Daily Screenings · Dec 2026 – Mar 2027",
+      "start_date": "2026-12-03",
+      "end_date": "2027-03-31",
+      "summary": "Historic independent cinema in central Sion programming Swiss premieres, Ciné-Club debates, and original-language auteur cinema.",
+      "price": "CHF 13–16 (Student Discount)",
+      "is_free": false,
+      "tags": [
+        "Arthouse Cinema",
+        "Valais",
+        "Student Discount"
+      ],
+      "url": "https://www.cinesion.ch/"
+    },
+    {
       "id": "vs-fondation-pierre-gianadda",
       "canton": "VS",
       "city": "Martigny",
@@ -5667,6 +6579,42 @@
             "title": "Permanent Collection & Seasonal Exhibitions",
             "dates": "Ongoing 2026/27",
             "note": "Check official museum agenda for guided tours & vernissages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vs-musee-art-valais-sion",
+      "canton": "VS",
+      "city": "Sion",
+      "lat": 46.2335,
+      "lng": 7.3614,
+      "category": "museum",
+      "title": "Musée d'Art du Valais (Château de la Majorie)",
+      "venue": "Place de la Majorie 15, 1950 Sion",
+      "date_label": "Tue–Sun · 11:00–17:00 (First Sun Free)",
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "closed_weekdays": [
+        1
+      ],
+      "summary": "Perched below Valère and Tourbillon castles, showcasing Alpine landscape modernism, the Savièse School, and contemporary Valais art.",
+      "price": "CHF 8 / First Sun Free / Museum Pass Free",
+      "is_free": false,
+      "tags": [
+        "Swiss Museum Pass",
+        "Free Sunday",
+        "Sion"
+      ],
+      "url": "https://www.musees-valais.ch/",
+      "museum_details": {
+        "general_entrance": "Adults CHF 8 · Students CHF 4 · Under 18 Free · First Sunday of every month Free · Swiss Museum Pass Free",
+        "opening_hours": "Tue–Sun 11:00–17:00 · Mon closed",
+        "special_events": [
+          {
+            "title": "Alpine Horizon — Contemporary Valais Dialogues",
+            "dates": "Winter 2026/27",
+            "note": "Free entry first Sunday of the month"
           }
         ]
       }
@@ -5796,72 +6744,6 @@
       "url": "https://www.myscience.ch/events/id145346-understanding_deep_vision_models_and_its_benefits-universitaet_konstanz"
     },
     {
-      "id": "zh-29-11-2026-14-30-abgesagt-ber-die-macht-a573c5",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "29.11.2026, 14:30: ABGESAGT Über die Macht von Namen, Sprache und Selbstdefinition",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-03 · UZH Agenda",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Black Stammtisch mit Walesca Frank und Armelle Ako; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68148"
-    },
-    {
-      "id": "zh-30-11-2026-11-00-blutspendetage-uzh-zen-24943d",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "30.11.2026, 11:00: Blutspendetage UZH Zentrum",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-03 · UZH Agenda",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Ort: KOL-K Küch, Rämistrasse 71, 8006 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69431"
-    },
-    {
-      "id": "zh-2-12-2026-14-00-making-order-from-disor-82977a",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "2.12.2026, 14:00: Making Order from Disorder: Mutational Analysis as a Tool for Studying Energy Landscape of α-Synuclein self-assembly",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-03 · UZH Agenda",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Dr. Antonin Kunka DTU Copenhagen; Ort: Y17, Winterthurerstrasse 190, 8057 Zürich; Raum: H05",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
-    },
-    {
       "id": "zh-eth-venture-challenge",
       "canton": "ZH",
       "city": "Zürich",
@@ -5906,18 +6788,18 @@
       "url": "https://www.sik-isea.ch/en/"
     },
     {
-      "id": "zh-29-11-2026-17-00-adventskonzert-camerat-d6c5f5",
+      "id": "zh-29-11-2026-14-00-familien-workshops-jah-b2befc",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3771,
       "lng": 8.5483,
       "category": "academic",
-      "title": "29.11.2026, 17:00: Adventskonzert Camerata Academica Zürich",
+      "title": "29.11.2026, 14:00: Familien-Workshops: Jahreszeiten aus tierischer Sicht",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-04 · UZH Agenda",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "Kammerorchester Camerata Academica Zürich Musikalische Leitung: István-Zsolt Nagy; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: G-201",
+      "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -5925,29 +6807,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69385"
-    },
-    {
-      "id": "zh-30-11-2026-16-00-6-vauz-vorstandssitzun-38a7e4",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "30.11.2026, 16:00: 6. VAUZ Vorstandssitzung / Board Meeting with VAUZ xmas Dinner @ Hot Pasta",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-04 · UZH Agenda",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "summary": "Association of Academic Mid-Level Faculty of the University of Zurich; Ort: KO2-F-152 EV, Kollegiengebäude 2 (KO2), Stock F, Karl Schmid-Strasse 4, 8006 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=65547"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69150"
     },
     {
       "id": "zh-empa-eawag-science-academy",
@@ -5976,6 +6836,28 @@
       "url": "https://www.empa.ch/web/s604/events"
     },
     {
+      "id": "zh-economics-haute-cole-sp-cialis-e-de-sui-cd3050",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3763,
+      "lng": 8.5456,
+      "category": "academic",
+      "title": "Economics Haute �cole sp�cialis�e de Suisse occidentale - 4 Dec Produire, gouverner, partager l&rsquo;�nergie : quelles recompositions territoriales en Suisse ? HES-SO",
+      "venue": "Swiss Academic Campus, Zürich",
+      "date_label": "2026-12-04 · Swiss Academic Campus",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "Upcoming Swiss academic session hosted at Swiss Academic Campus (Zürich), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "Swiss Academic Campus",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145331-produire_gouverner_partager_l_energie_quelles_recompositions_territoriales_en_suisse-hes-so-haute_ecole_specialisee_de_suisse_occidentale"
+    },
+    {
       "id": "zh-3-12-2026-14-00-making-order-from-disor-7fbb2d",
       "canton": "ZH",
       "city": "Zürich",
@@ -5996,6 +6878,28 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
+    },
+    {
+      "id": "zh-29-11-2026-14-30-abgesagt-ber-die-macht-a573c5",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3723,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "29.11.2026, 14:30: ABGESAGT Über die Macht von Namen, Sprache und Selbstdefinition",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-05 · UZH Agenda",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "Black Stammtisch mit Walesca Frank und Armelle Ako; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68148"
     },
     {
       "id": "zh-campus-economics-rapperswil-30-nov-info-f49e29",
@@ -6020,57 +6924,13 @@
       "url": "https://www.myscience.ch/events/id145369-infoabend_master_management_und_recht-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-30-11-2026-10-15-vortrag-from-egypt-to--933b74",
+      "id": "zh-3-12-2026-11-00-blutspendetage-uzh-zent-c97128",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "30.11.2026, 10:15: Vortrag: From Egypt to China: Zoroastrian Textual Traces in Late Antiquity",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-05 · UZH Agenda",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "summary": "Dr. Milad Abedi (Universität Innsbruck); Ort: KOL, Rämistrasse 71, 8001 Zürich; Raum: F-117",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69326"
-    },
-    {
-      "id": "zh-30-11-2026-16-15-kolloquium-slavistisch-67f2b3",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3771,
+      "lat": 47.3735,
       "lng": 8.5483,
       "category": "academic",
-      "title": "30.11.2026, 16:15: Kolloquium slavistische Linguistik: BK(M)S-Sprecher*innen der ersten Generation um die Berentung in der deutschsprachigen Schweiz - eine Projektidee",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-05 · UZH Agenda",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "summary": "Prof. Dr. Katrin Karl (Bern); Ort: Unitobler, Lerchenweg 36, 3012 Bern; Raum: F002",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69233"
-    },
-    {
-      "id": "zh-2-12-2026-11-00-blutspendetage-uzh-zent-e8c7bc",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "2.12.2026, 11:00: Blutspendetage UZH Zentrum",
+      "title": "3.12.2026, 11:00: Blutspendetage UZH Zentrum",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-05 · UZH Agenda",
       "start_date": "2026-12-05",
@@ -6084,6 +6944,28 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69431"
+    },
+    {
+      "id": "zh-29-11-2026-17-00-adventskonzert-camerat-d6c5f5",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3735,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "29.11.2026, 17:00: Adventskonzert Camerata Academica Zürich",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-06 · UZH Agenda",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "summary": "Kammerorchester Camerata Academica Zürich Musikalische Leitung: István-Zsolt Nagy; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: G-201",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69385"
     },
     {
       "id": "zh-research-management-media-konstanz-germ-ff78e8",
@@ -6108,35 +6990,35 @@
       "url": "https://www.myscience.ch/events/id145287-datahelpdesk-beratung_zum_forschungsdatenmanagement-universitaet_konstanz"
     },
     {
-      "id": "zh-30-11-2026-16-15-towards-open-and-cumul-86901b",
+      "id": "zh-environment-konstanz-germany-4-dec-komp-a7b17d",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
+      "lat": 47.3789,
+      "lng": 8.5484,
       "category": "academic",
-      "title": "30.11.2026, 16:15: Towards open and cumulative experience sampling research",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-06 · UZH Agenda",
+      "title": "Environment Konstanz, Germany - 4 Dec Kompetent sprechen - sicher pr�sentieren und m�ndliche Pr�fungen bestehen Universit�t Konstanz",
+      "venue": "Swiss Academic Campus, Zürich",
+      "date_label": "2026-12-06 · Swiss Academic Campus",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "summary": "Dr. Björn Sieppe, Universität Marburg; Ort: AFL, Affolternstrasse 56, 8050 Zürich; Raum: F-121",
-      "price": "Free Entry",
+      "summary": "Upcoming Swiss academic session hosted at Swiss Academic Campus (Zürich), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
       "is_free": true,
       "tags": [
-        "uzh.ch",
-        "Academic Lecture",
+        "myscience.ch",
+        "Swiss Academic Campus",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68939"
+      "url": "https://www.myscience.ch/events/id145446-kompetent_sprechen-sicher_praesentieren_und_muendliche_pruefungen_bestehen-universitaet_konstanz"
     },
     {
-      "id": "zh-2-12-2026-09-00-plakatausstellung-disab-49db42",
+      "id": "zh-3-12-2026-09-00-plakatausstellung-disab-49989b",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5469,
+      "lat": 47.3747,
+      "lng": 8.5497,
       "category": "academic",
-      "title": "2.12.2026, 09:00: Plakatausstellung Disability Awareness",
+      "title": "3.12.2026, 09:00: Plakatausstellung Disability Awareness",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-06 · UZH Agenda",
       "start_date": "2026-12-06",
@@ -6152,17 +7034,61 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69457"
     },
     {
-      "id": "zh-3-12-2026-11-00-blutspendetage-uzh-zent-c97128",
+      "id": "zh-30-11-2026-10-15-vortrag-from-egypt-to--933b74",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3747,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "30.11.2026, 10:15: Vortrag: From Egypt to China: Zoroastrian Textual Traces in Late Antiquity",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-07 · UZH Agenda",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Dr. Milad Abedi (Universität Innsbruck); Ort: KOL, Rämistrasse 71, 8001 Zürich; Raum: F-117",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69326"
+    },
+    {
+      "id": "zh-3-12-2026-18-15-co-speech-gestures-in-t-691553",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "3.12.2026, 18:15: Co-Speech Gestures in the Discursive Performance of Right-Wing Populism: The Case of Donald Trump",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-07 · UZH Agenda",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Prof. Christopher Hart (School of Social Sciences, Lancaster University); Ort: KO2, Universität Zürich Zentrum, Karl-Schmid-Strasse 4, 8006 Zürich; Raum: F 180",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=67989"
+    },
+    {
+      "id": "zh-30-11-2026-11-00-blutspendetage-uzh-zen-24943d",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
       "lng": 8.5497,
       "category": "academic",
-      "title": "3.12.2026, 11:00: Blutspendetage UZH Zentrum",
+      "title": "30.11.2026, 11:00: Blutspendetage UZH Zentrum",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-06 · UZH Agenda",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
+      "date_label": "2026-12-08 · UZH Agenda",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
       "summary": "Ort: KOL-K Küch, Rämistrasse 71, 8006 Zürich",
       "price": "Free Entry",
       "is_free": true,
@@ -6174,106 +7100,18 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69431"
     },
     {
-      "id": "zh-30-11-2026-13-00-mechanisms-of-dna-end--699383",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "30.11.2026, 13:00: Mechanisms of DNA end processing for DSB repair",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-07 · UZH Agenda",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "summary": "Petr Cejka, IRB Bellinzona; Ort: Y80, Strickhofstrasse 40a, 8057 Zürich; Raum: F 101",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=65526"
-    },
-    {
-      "id": "zh-30-11-2026-16-15-tropische-schreibstund-a41ab4",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "30.11.2026, 16:15: Tropische Schreibstunden",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-07 · UZH Agenda",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "summary": "Gesine Krüger (Universität Zürich); Ort: KOL, Rämistrasse 71, 8001 Zürich; Raum: F-121",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68482"
-    },
-    {
-      "id": "zh-2-12-2026-10-15-das-ffentliche-konzert--5b9db5",
+      "id": "zh-3-12-2026-18-30-abgesagt-cancelled-vern-631993",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3771,
       "lng": 8.5483,
       "category": "academic",
-      "title": "2.12.2026, 10:15: Das öffentliche Konzert im 19. Jahrhundert anhand einer ’toten Gattung’: die Konzertarie",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-07 · UZH Agenda",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "summary": "Prof. Dr. Thomas Schmidt, Manchester; Ort: Universität Zürich, Zentrum, Rämistrasse 71, KOL-H-317 (Hauptgebäude)",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69195"
-    },
-    {
-      "id": "zh-3-12-2026-09-00-plakatausstellung-disab-49989b",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "3.12.2026, 09:00: Plakatausstellung Disability Awareness",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-07 · UZH Agenda",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "summary": "Kommission Studium und Behinderung VSUZH; Ort: KOL, Rämistrasse 71, 8006 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69457"
-    },
-    {
-      "id": "zh-30-11-2026-16-15-vermittlung-verz-gerun-3d2160",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "30.11.2026, 16:15: Vermittlung, Verzögerung, Verschleierung. Hüllen von Tafelgerät der Vormoderne",
+      "title": "3.12.2026, 18:30: ABGESAGT/CANCELLED Vernissage «Die Sonne trifft zuerst auf uns»",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-08 · UZH Agenda",
       "start_date": "2026-12-08",
       "end_date": "2026-12-08",
-      "summary": "Adeline Schwabauer (Frankfurt am Main); Ort: RAK, Rämistrasse 73, 8006 Zürich; Raum: E 7",
+      "summary": "Mit zahlreichen Beteiligten.; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6281,65 +7119,21 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69472"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69305"
     },
     {
-      "id": "zh-2-12-2026-12-00-folate-receptor-targete-77bec2",
+      "id": "zh-3-12-2026-18-30-raumplanung-und-gravita-a53aa0",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3723,
       "lng": 8.5497,
       "category": "academic",
-      "title": "2.12.2026, 12:00: Folate Receptor α-Targeted Radiotheragnostics for Ovarian Cancer: From Target Assessment to Radioconjugate Optimization",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-08 · UZH Agenda",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "summary": "Benjamin Hunkeler; Ort: Vladimir-Prelog-Weg 1-5 / 10 8093 Zürich, Schweiz, ETH Hönggerberg, HCI G7",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69429"
-    },
-    {
-      "id": "zh-3-12-2026-08-30-plant-science-center-sy-8eeced",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3771,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "3.12.2026, 08:30: Plant Science Center Symposium 2026 - From Genes to Landscapes",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-08 · UZH Agenda",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "summary": "Ort: ETH Zurich AUDIMAX (HG F30) Rämistrasse 101, HG F 30, 8092 Zurich; Raum: ETH HG F 30",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=67801"
-    },
-    {
-      "id": "zh-30-11-2026-18-15-maimonidische-attribut-6954ca",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "30.11.2026, 18:15: Maimonidische Attributenlehre und Shibboleth: Verfremdungsgeschichten jüdisch-islamischer Scholastik",
+      "title": "3.12.2026, 18:30: Raumplanung und gravitative Naturgefahren",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-09 · UZH Agenda",
       "start_date": "2026-12-09",
       "end_date": "2026-12-09",
-      "summary": "Almut Sh. Bruckstein (Berlin/Istanbul); Ort: KIR, Kirchgasse 9, 8001 Zürich; Raum: 200",
+      "summary": "Christian Holzgang, Stellvertretender Sektionsleiter und Fachexperte Wasserbau beim BAFU; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: G-2017",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6347,51 +7141,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68128"
-    },
-    {
-      "id": "zh-2-12-2026-13-00-metabolic-crosstalk-in--46c443",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "2.12.2026, 13:00: Metabolic Crosstalk in the Muscle",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-09 · UZH Agenda",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "summary": "Prof. Katrien De Bock ETH Zuric; Ort: Y17, Winterthurerstrasse 190, 8057 Zürich; Raum: H05",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69031"
-    },
-    {
-      "id": "zh-3-12-2026-09-00-disability-awareness-da-1feadc",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "3.12.2026, 09:00: Disability Awareness Day",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-09 · UZH Agenda",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "summary": "VSUZH, Kommission Studium und Behinderung EDI UZH FSB UZH Prof. Dr. Sarah Ebling und Dr. Oriane Pierrès Bettina Kunz MEEET Lab und Dr. Hiloko Kato Sensability Schweizerischer Blinden- und Sehbehindertenverband ",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69456"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69093"
     },
     {
       "id": "zh-campus-health-rapperswil-30-nov-infoabe-662a1b",
@@ -6416,40 +7166,18 @@
       "url": "https://www.myscience.ch/events/id145273-infoabend_bachelor_in_pflege-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-2-12-2026-16-15-hydrogen-isotopes-of-fa-ed2a9b",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "2.12.2026, 16:15: Hydrogen isotopes of fatty acids as a proxy for central metabolism in microbes",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-10 · UZH Agenda",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "summary": "Prof. Dr. Nemiah Ladd; Ort: Y25, Winterthurerstrasse 190, 8057 Zürich; Raum: H-38",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69139"
-    },
-    {
-      "id": "zh-3-12-2026-09-00-vortrag-what-is-neuroin-60b64c",
+      "id": "zh-3-12-2026-19-00-ai-risk-the-future-of-s-dc9f43",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3735,
       "lng": 8.5469,
       "category": "academic",
-      "title": "3.12.2026, 09:00: Vortrag «What is neuroinclusive design? Rethinking mental well-being apps»",
+      "title": "3.12.2026, 19:00: AI & Risk: The Future of Society with AI",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-10 · UZH Agenda",
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
-      "summary": "Dr. Oriane Pierrès; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: KOL-G-212",
+      "summary": "Prof. Dr. Anikó Hannák: Associate Professor, Computer Science, UZH Arlind Spahija: Head of AI, Migros Bank Zacharias Wesén: Head of Security, Lime Technologies; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 10",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6457,7 +7185,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69459"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69445"
     },
     {
       "id": "zh-campus-economics-rapperswil-30-nov-info-672d64",
@@ -6482,40 +7210,18 @@
       "url": "https://www.myscience.ch/events/id145308-infoabend_bachelor_betriebsoekonomie-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-2-12-2026-16-15-poisons-and-parasites-i-dbad3c",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "2.12.2026, 16:15: Poisons and Parasites in Agricultural Development. The Rise of Integrated Pest Management and FAO, 1950s–1970s",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-11 · UZH Agenda",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "summary": "Elife Biçer-Deveci, Geneva Graduate Institute; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 123",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69070"
-    },
-    {
-      "id": "zh-3-12-2026-10-00-konferenz-ki-risikomana-dbc348",
+      "id": "zh-3-12-2026-19-00-nachtaktiv-micro-magic-ed39ce",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3747,
       "lng": 8.5483,
       "category": "academic",
-      "title": "3.12.2026, 10:00: Konferenz KI & Risikomanagement",
+      "title": "3.12.2026, 19:00: NACHTAKTIV – Micro Magic",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-11 · UZH Agenda",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "summary": "FINMA Präsidentin Marlene Amstad, Alain Girard (FINMA), Prof. Rolf H. Weber (UZH), Prof. Seraina Grünewald (HSG), Prof. Marco dell’Erba (UZH), Prof. Cornelia Stengel (Kellerhals Carrard), Prof. Aline Darbellay ",
+      "summary": "Ort: Museum Mühlerama, Seefeldstrasse 231, 8008 Zürich",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6523,21 +7229,21 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69359"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69421"
     },
     {
-      "id": "zh-3-12-2026-10-30-public-phd-thesis-defen-76d535",
+      "id": "zh-4-12-2026-10-45-finance-research-semina-ece389",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3759,
       "lng": 8.5497,
       "category": "academic",
-      "title": "3.12.2026, 10:30: Public PhD Thesis Defense - Tobias Schimanski: \"Natural Language Processing for Sustainable Finance\"",
+      "title": "4.12.2026, 10:45: Finance Research Seminar - Speaker: Christian Fieberg, City University of Applied Sciences Bremen - CANCELLED",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-12 · UZH Agenda",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "summary": "Tobias Schimanski: \"Natural Language Processing for Sustainable Finance\"; Ort: PLM, Plattenstrasse 14, 8032 Zürich; Raum: F-103/104",
+      "summary": "Christian Fieberg, City University of Applied Sciences Bremen; Ort: PLM, Plattenstrasse 14, 8032 Zürich; Raum: F-103/4",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6545,7 +7251,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69502"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=67923"
     },
     {
       "id": "zh-zauberpark-2026",
@@ -7403,6 +8109,28 @@
       }
     },
     {
+      "id": "zh-a3f-startup-breakfast",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3924,
+      "lng": 8.5138,
+      "category": "networking",
+      "title": "A3F Startup Breakfast — Winter Pitch & Founder Mixer",
+      "venue": "Westhive Hardturm, Hardturmstrasse 161, Zürich",
+      "date_label": "Dec 4, 2026 · 08:30–10:30 CET",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "High-energy Zurich startup networking breakfast featuring rapid founder pitches, angel investors, and ecosystem builders.",
+      "price": "Free (RSVP Required)",
+      "is_free": true,
+      "tags": [
+        "Startups",
+        "Pitching",
+        "Founders & Angels"
+      ],
+      "url": "https://www.startupticker.ch/en/events"
+    },
+    {
       "id": "zh-startup-camp-india-healthtech-2027-126cbd",
       "canton": "ZH",
       "city": "Zürich",
@@ -7424,26 +8152,25 @@
       "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
     },
     {
-      "id": "zh-a3f-startup-breakfast",
+      "id": "zh-business-concept-course-zurich-e9da4e",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3924,
-      "lng": 8.5138,
+      "lat": 47.3762,
+      "lng": 8.5431,
       "category": "networking",
-      "title": "A3F Startup Breakfast — Winter Pitch & Founder Mixer",
-      "venue": "Westhive Hardturm, Hardturmstrasse 161, Zürich",
-      "date_label": "Dec 4, 2026 · 08:30–10:30 CET",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "summary": "High-energy Zurich startup networking breakfast featuring rapid founder pitches, angel investors, and ecosystem builders.",
-      "price": "Free (RSVP Required)",
-      "is_free": true,
+      "title": "Business Concept Course Zurich",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-05 · Zürich",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "Get your startup tool box12-week acceleration program for early-stage startup ideas",
+      "price": "See Registration",
+      "is_free": false,
       "tags": [
-        "Startups",
-        "Pitching",
-        "Founders & Angels"
+        "startupticker.ch",
+        "Networking"
       ],
-      "url": "https://www.startupticker.ch/en/events"
+      "url": "https://www.startupticker.ch/en/events/business-concept-course-zurich-%281%29"
     },
     {
       "id": "zh-energy-environment-accelerator-a1a731",
@@ -7467,27 +8194,6 @@
       "url": "https://www.startupticker.ch/en/events/energy-environment-accelerator-%281%29"
     },
     {
-      "id": "zh-business-concept-course-zurich-e9da4e",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3762,
-      "lng": 8.5431,
-      "category": "networking",
-      "title": "Business Concept Course Zurich",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-06 · Zürich",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "summary": "Get your startup tool box12-week acceleration program for early-stage startup ideas",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/business-concept-course-zurich-%281%29"
-    },
-    {
       "id": "zh-business-concept-course-powered-by-inno-2ba85f",
       "canton": "ZH",
       "city": "Zürich",
@@ -7507,6 +8213,28 @@
         "Networking"
       ],
       "url": "https://www.startupticker.ch/en/events/business-concept-course-powered-by-innosuisse"
+    },
+    {
+      "id": "zh-career-zurich-4-dec-infoveranstaltung-i-f467cb",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3734,
+      "lng": 8.5462,
+      "category": "networking",
+      "title": "Career Zurich - 4 Dec Infoveranstaltung Institut f�r Verwaltungs-Management ZHAW - Zurich University of Applied Sciences",
+      "venue": "Zürich, Zürich",
+      "date_label": "2026-12-08 · Zürich",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "Upcoming Swiss networking session hosted at Zürich (Zürich), indexed via myScience Switzerland.",
+      "price": "Free / Open Academic Registration",
+      "is_free": true,
+      "tags": [
+        "myscience.ch",
+        "Zürich",
+        "Free"
+      ],
+      "url": "https://www.myscience.ch/events/id145337-infoveranstaltung_institut_fuer_verwaltungs-management-zhaw-zurich_university_of_applied_sciences"
     },
     {
       "id": "zh-zhdk-venture-briefing",
