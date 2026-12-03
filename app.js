@@ -157,6 +157,19 @@
       heatLow: "Low",
       heatHigh: "High",
       btnPoster: "📸 Poster",
+      btnVisit: "○ Visited",
+      btnVisited: "✓ Visited",
+      compareBtn: "Compare",
+      passportBtn: "Passport",
+      passportEyebrow: "PERSONAL 26-CANTON COLLECTOR",
+      passportHeading: "My Swiss Cultural Passport",
+      passportSub: "Click '○ Visited' on any event or museum card to stamp its canton",
+      passportReset: "Reset Stamps",
+      passportExportPng: "📸 Download Passport Card (PNG)",
+      compareEyebrow: "SWISS CANTON HEAD-TO-HEAD",
+      compareHeading: "Compare Two Swiss Cantons",
+      compareA: "Canton A",
+      compareB: "Canton B",
       digestPosterBtn: "📸 Top-10 Poster",
       openNowCaption: (hhmm) => `Showing venues & events open right now in Switzerland (${hhmm} CET)`,
       tonightCaption: "Showing evening screenings, concerts, talks & late openings tonight",
@@ -289,6 +302,19 @@
       heatLow: "Wenig",
       heatHigh: "Viele",
       btnPoster: "📸 Poster",
+      btnVisit: "○ Besucht",
+      btnVisited: "✓ Besucht",
+      compareBtn: "Vergleich",
+      passportBtn: "Kulturpass",
+      passportEyebrow: "PERSÖNLICHER 26-KANTONE-SAMMLER",
+      passportHeading: "Mein Schweizer Kulturpass",
+      passportSub: "Klicke auf '○ Besucht' bei Events oder Museen, um den Kanton abzustempeln",
+      passportReset: "Stempel zurücksetzen",
+      passportExportPng: "📸 Kulturpass als PNG laden",
+      compareEyebrow: "SCHWEIZER KANTONS-VERGLEICH",
+      compareHeading: "Zwei Schweizer Kantone vergleichen",
+      compareA: "Kanton A",
+      compareB: "Kanton B",
       digestPosterBtn: "📸 Top-10 Poster",
       openNowCaption: (hhmm) => `Jetzt in der Schweiz geöffnete Museen & Events (${hhmm} MEZ)`,
       tonightCaption: "Abendprogramm heute: Kino, Konzerte, Vorträge & Spätöffnungen",
@@ -419,6 +445,19 @@
       heatLow: "Faible",
       heatHigh: "Élevée",
       btnPoster: "📸 Affiche",
+      btnVisit: "○ Visité",
+      btnVisited: "✓ Visité",
+      compareBtn: "Comparer",
+      passportBtn: "Passeport",
+      passportEyebrow: "COLLECTIONNEUR 26 CANTONS",
+      passportHeading: "Mon Passeport Culturel Suisse",
+      passportSub: "Cliquez sur '○ Visité' sur un lieu ou événement pour tamponner son canton",
+      passportReset: "Réinitialiser",
+      passportExportPng: "📸 Télécharger le Passeport (PNG)",
+      compareEyebrow: "DUEL DES CANTONS SUISSES",
+      compareHeading: "Comparer deux cantons suisses",
+      compareA: "Canton A",
+      compareB: "Canton B",
       digestPosterBtn: "📸 Affiche Top 10",
       openNowCaption: (hhmm) => `Lieux et événements ouverts maintenant en Suisse (${hhmm} CET)`,
       tonightCaption: "Programme de ce soir : cinéma, concerts, conférences & nocturnes",
@@ -549,6 +588,19 @@
       heatLow: "Bassa",
       heatHigh: "Alta",
       btnPoster: "📸 Poster",
+      btnVisit: "○ Visitato",
+      btnVisited: "✓ Visitato",
+      compareBtn: "Confronta",
+      passportBtn: "Passaporto",
+      passportEyebrow: "COLLEZIONISTA 26 CANTONI",
+      passportHeading: "Il Mio Passaporto Culturale Svizzero",
+      passportSub: "Clicca '○ Visitato' su qualsiasi evento o museo per timbrare il suo cantone",
+      passportReset: "Azzera timbri",
+      passportExportPng: "📸 Scarica Passaporto (PNG)",
+      compareEyebrow: "CONFRONTO TRA CANTONI SVIZZERI",
+      compareHeading: "Confronta due cantoni svizzeri",
+      compareA: "Cantone A",
+      compareB: "Cantone B",
       digestPosterBtn: "📸 Poster Top 10",
       openNowCaption: (hhmm) => `Musei ed eventi aperti ora in Svizzera (${hhmm} CET)`,
       tonightCaption: "In programma stasera: cinema, concerti, conferenze e aperture serali",
@@ -742,6 +794,9 @@
 
     // Personal Trip List & Origin State
     savedIds: [],
+    visitedIds: [],
+    compareCantonA: "TI",
+    compareCantonB: "ZH",
     originKey: "lugano",
     customGpsOrigin: null,
     tripTitle: "",
@@ -849,6 +904,7 @@
     initLang();
     initTheme();
     initTripState();
+    initVisitedState();
     bindUI();
 
     try {
@@ -882,7 +938,9 @@
       hydrateFiltersFromUrl();
       populateOriginSelect();
       populateSubmitForm();
+      populateCompareSelects();
       applyStaticTranslations();
+      updatePassportBadge();
       renderCantonQuickStrip();
       initLeafletMap(geojson);
       state.isHydratingUrl = false;
@@ -1278,6 +1336,17 @@
     document.getElementById("i18n-trails-label").textContent = tr.trailsLabel;
 
     document.getElementById("i18n-insights-btn").textContent = tr.insightsBtn;
+    document.getElementById("i18n-compare-btn").textContent = tr.compareBtn;
+    document.getElementById("i18n-passport-btn").textContent = tr.passportBtn;
+    document.getElementById("i18n-passport-eyebrow").textContent = tr.passportEyebrow;
+    document.getElementById("passport-modal-heading").textContent = tr.passportHeading;
+    document.getElementById("i18n-passport-sub").textContent = tr.passportSub;
+    document.getElementById("passport-clear-btn").textContent = tr.passportReset;
+    document.getElementById("export-passport-png-btn").textContent = tr.passportExportPng;
+    document.getElementById("i18n-compare-eyebrow").textContent = tr.compareEyebrow;
+    document.getElementById("compare-modal-heading").textContent = tr.compareHeading;
+    document.getElementById("i18n-compare-a").textContent = tr.compareA;
+    document.getElementById("i18n-compare-b").textContent = tr.compareB;
     document.getElementById("i18n-submit-btn").textContent = tr.submitBtn;
     document.getElementById("i18n-digest-btn").textContent = tr.digestBtn;
     document.getElementById("i18n-qdate-today").textContent = tr.qdateToday;
@@ -1699,6 +1768,45 @@
     });
 
     document.getElementById("export-digest-poster-btn").addEventListener("click", downloadDigestPosterPng);
+
+    // v7.0: Personal 26-Canton Swiss Cultural Passport Modal
+    const passportModal = document.getElementById("passport-modal");
+    document.getElementById("open-passport-modal").addEventListener("click", () => {
+      renderPassportModal();
+      passportModal.classList.remove("hidden");
+    });
+    document.getElementById("close-passport-modal").addEventListener("click", () => passportModal.classList.add("hidden"));
+    passportModal.addEventListener("click", (e) => {
+      if (e.target === passportModal) passportModal.classList.add("hidden");
+    });
+    document.getElementById("passport-clear-btn").addEventListener("click", () => {
+      state.visitedIds = [];
+      persistVisitedState();
+      updatePassportBadge();
+      renderPassportModal();
+      refreshAll();
+    });
+    document.getElementById("export-passport-png-btn").addEventListener("click", downloadPassportPng);
+
+    // v7.0: Side-by-Side Compare 2 Cantons Modal
+    const compareModal = document.getElementById("compare-modal");
+    document.getElementById("open-compare-modal").addEventListener("click", () => {
+      populateCompareSelects();
+      renderCompareModal();
+      compareModal.classList.remove("hidden");
+    });
+    document.getElementById("close-compare-modal").addEventListener("click", () => compareModal.classList.add("hidden"));
+    compareModal.addEventListener("click", (e) => {
+      if (e.target === compareModal) compareModal.classList.add("hidden");
+    });
+    document.getElementById("compare-canton-a").addEventListener("change", (e) => {
+      state.compareCantonA = e.target.value;
+      renderCompareModal();
+    });
+    document.getElementById("compare-canton-b").addEventListener("change", (e) => {
+      state.compareCantonB = e.target.value;
+      renderCompareModal();
+    });
   }
 
   function renderAgentHeader() {
@@ -2264,12 +2372,17 @@
       });
     });
 
+    feed.querySelectorAll(".visited-btn").forEach((btn) => {
+      btn.addEventListener("click", () => toggleVisitedItem(btn.dataset.id));
+    });
+
     enrichVisibleCardsSbb(feed);
   }
 
   function renderCardHtml(item) {
     const tr = t();
     const isSaved = state.savedIds.includes(item.id);
+    const isVisited = state.visitedIds.includes(item.id);
     const origin = getActiveOrigin();
     const sbbUrl = buildSbbUrl(item, isSaved ? origin.sbb : "");
     const museumHtml =
@@ -2344,6 +2457,7 @@
           </div>
           <div class="card-btns">
             <button class="save-trip-btn ${isSaved ? "saved" : ""}" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(isSaved ? tr.btnSaved : tr.btnSave)}</button>
+            <button class="visited-btn ${isVisited ? "stamped" : ""}" data-id="${escapeHtml(item.id)}" type="button" title="Stamp this venue &amp; canton in your Swiss Cultural Passport">${escapeHtml(isVisited ? tr.btnVisited : tr.btnVisit)}</button>
             <a class="sbb-btn" href="${escapeAttr(sbbUrl)}" target="_blank" rel="noopener noreferrer" title="Open SBB/CFF/FFS timetable to ${escapeHtml(item.city)}">🚆 ${escapeHtml(tr.railBrand)}</a>
             <button class="map-fly-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnMap)}</button>
             <button class="cal-btn" data-id="${escapeHtml(item.id)}" type="button">${escapeHtml(tr.btnCal)}</button>
@@ -3740,6 +3854,271 @@
     ctx.fillText("Made by Pinar Eldemir · Art, Cinema, Research, Networking & Museums", 68, 1308);
 
     triggerCanvasPngDownload(canvas, "helvetia-pulse-weekly-top10.png");
+  }
+
+  // ==================== v7.0: SWISS CULTURAL PASSPORT & COMPARE 2 CANTONS ====================
+  function initVisitedState() {
+    try {
+      const raw = localStorage.getItem("helvetia-visited-ids");
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          state.visitedIds = [...new Set(parsed.map(String))];
+        }
+      }
+    } catch (_) {
+      state.visitedIds = [];
+    }
+  }
+
+  function persistVisitedState() {
+    try {
+      localStorage.setItem("helvetia-visited-ids", JSON.stringify(state.visitedIds));
+    } catch (_) {}
+  }
+
+  function getStampedCantonMap() {
+    const map = new Map();
+    for (const id of state.visitedIds) {
+      const it = state.itemById.get(id);
+      if (!it) continue;
+      map.set(it.canton, (map.get(it.canton) || 0) + 1);
+    }
+    return map;
+  }
+
+  function updatePassportBadge() {
+    const stampedMap = getStampedCantonMap();
+    const badge = document.getElementById("passport-count-badge");
+    if (badge) badge.textContent = `${stampedMap.size}/26`;
+  }
+
+  function toggleVisitedItem(id) {
+    if (!state.itemById.has(id)) return;
+    const idx = state.visitedIds.indexOf(id);
+    if (idx >= 0) {
+      state.visitedIds.splice(idx, 1);
+    } else {
+      state.visitedIds.push(id);
+    }
+    persistVisitedState();
+    updatePassportBadge();
+    refreshAll();
+  }
+
+  function renderPassportModal() {
+    const stampedMap = getStampedCantonMap();
+    const cantonsCount = stampedMap.size;
+    const venuesCount = state.visitedIds.filter((id) => state.itemById.has(id)).length;
+    const pct = Math.round((cantonsCount / 26) * 100);
+
+    document.getElementById("passport-progress-text").textContent =
+      `${cantonsCount} / 26 Cantons Explored · ${venuesCount} Venue${venuesCount === 1 ? "" : "s"} Stamped (${pct}%)`;
+    document.getElementById("passport-progress-fill").style.width = `${pct}%`;
+
+    const grid = document.getElementById("passport-stamps-grid");
+    const ordered = [...state.cantons].sort((a, b) => a.code.localeCompare(b.code));
+    grid.innerHTML = ordered
+      .map((c) => {
+        const cnt = stampedMap.get(c.code) || 0;
+        const isStamped = cnt > 0;
+        return `
+        <button class="passport-stamp ${isStamped ? "stamped" : ""}" data-canton="${escapeHtml(c.code)}" type="button" title="Click to explore ${escapeHtml(cantonLabel(c.code))}">
+          <span class="stamp-code">${isStamped ? "✦ " : ""}${escapeHtml(c.code)}</span>
+          <span class="stamp-name">${escapeHtml(cantonLabel(c.code))}</span>
+          <span class="stamp-count">${isStamped ? `${cnt} stamped` : "Unvisited"}</span>
+        </button>
+      `;
+      })
+      .join("");
+
+    grid.querySelectorAll(".passport-stamp").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.getElementById("passport-modal").classList.add("hidden");
+        selectCanton(btn.dataset.canton);
+      });
+    });
+  }
+
+  function downloadPassportPng() {
+    const stampedMap = getStampedCantonMap();
+    const cantonsCount = stampedMap.size;
+    const venuesCount = state.visitedIds.filter((id) => state.itemById.has(id)).length;
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext("2d");
+
+    // Deep Swiss Passport Crimson + Slate Editorial Background
+    ctx.fillStyle = "#0f172a";
+    ctx.fillRect(0, 0, 1080, 1350);
+    ctx.fillStyle = "#d91f18";
+    ctx.fillRect(0, 0, 1080, 24);
+
+    // Swiss Cross Emblem
+    ctx.fillStyle = "#d91f18";
+    ctx.fillRect(72, 74, 60, 60);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(96, 86, 12, 36);
+    ctx.fillRect(84, 98, 36, 12);
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 38px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("SWISS CULTURAL PASSPORT", 154, 108);
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "600 22px 'JetBrains Mono', monospace";
+    ctx.fillText(`${cantonsCount} / 26 CANTONS EXPLORED · ${venuesCount} VENUES STAMPED`, 154, 140);
+
+    // 26 Canton Stamps Grid (6 columns x 5 rows)
+    const ordered = [...state.cantons].sort((a, b) => a.code.localeCompare(b.code));
+    const cols = 6;
+    const cellW = 148;
+    const cellH = 166;
+    const gap = 14;
+    const startX = 60;
+    const startY = 200;
+
+    ordered.forEach((c, idx) => {
+      const col = idx % cols;
+      const row = Math.floor(idx / cols);
+      const x = startX + col * (cellW + gap);
+      const y = startY + row * (cellH + gap);
+      const cnt = stampedMap.get(c.code) || 0;
+      const isStamped = cnt > 0;
+
+      ctx.fillStyle = isStamped ? "rgba(217, 31, 24, 0.24)" : "rgba(255, 255, 255, 0.04)";
+      ctx.strokeStyle = isStamped ? "#ef4444" : "rgba(148, 163, 184, 0.3)";
+      ctx.lineWidth = isStamped ? 3 : 1.5;
+      ctx.fillRect(x, y, cellW, cellH);
+      ctx.strokeRect(x, y, cellW, cellH);
+
+      ctx.fillStyle = isStamped ? "#fca5a5" : "#64748b";
+      ctx.font = "800 34px 'JetBrains Mono', monospace";
+      ctx.fillText(c.code, x + 22, y + 66);
+
+      ctx.fillStyle = isStamped ? "#ffffff" : "#94a3b8";
+      ctx.font = "700 16px 'Plus Jakarta Sans', sans-serif";
+      const lbl = cantonLabel(c.code);
+      ctx.fillText(lbl.length > 13 ? `${lbl.slice(0, 12)}…` : lbl, x + 16, y + 106);
+
+      ctx.fillStyle = isStamped ? "#34d399" : "#475569";
+      ctx.font = "700 15px 'JetBrains Mono', monospace";
+      ctx.fillText(isStamped ? `✓ ${cnt} stamp${cnt > 1 ? "s" : ""}` : "—", x + 16, y + 140);
+    });
+
+    // Footer
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "700 26px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("Helvetia Pulse · pinar-eldemir.github.io/helvetia-pulse", 60, 1265);
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "500 20px 'JetBrains Mono', monospace";
+    ctx.fillText("26 Cantons · Art, Cinema, Research, Networking & Museums", 60, 1304);
+
+    triggerCanvasPngDownload(canvas, "helvetia-pulse-swiss-passport.png");
+  }
+
+  function populateCompareSelects() {
+    const selA = document.getElementById("compare-canton-a");
+    const selB = document.getElementById("compare-canton-b");
+    if (!selA || !selB || !state.cantons.length) return;
+    const ordered = [...state.cantons].sort((a, b) => a.code.localeCompare(b.code));
+    const makeOpts = (selected) =>
+      ordered
+        .map(
+          (c) =>
+            `<option value="${escapeHtml(c.code)}" ${c.code === selected ? "selected" : ""}>${escapeHtml(c.code)} — ${escapeHtml(cantonLabel(c.code))} (${escapeHtml(c.capital)})</option>`
+        )
+        .join("");
+    selA.innerHTML = makeOpts(state.compareCantonA);
+    selB.innerHTML = makeOpts(state.compareCantonB);
+  }
+
+  function buildCantonCompareStats(code) {
+    const c = state.cantonByCode.get(code);
+    const list = state.items.filter((it) => it.canton === code);
+    const total = list.length;
+    const freeCount = list.filter((it) => matchesPerk(it, "free")).length;
+    const passCount = list.filter((it) => matchesPerk(it, "museum-pass")).length;
+    const freePct = total ? Math.round((freeCount / total) * 100) : 0;
+    const pillars = [
+      { key: "artistic", label: t().legArt, color: "#e11d48", count: list.filter((i) => i.category === "artistic").length },
+      { key: "film", label: t().legFilm, color: "#7c3aed", count: list.filter((i) => i.category === "film").length },
+      { key: "academic", label: t().legAca, color: "#2563eb", count: list.filter((i) => i.category === "academic").length },
+      { key: "networking", label: t().legNet, color: "#059669", count: list.filter((i) => i.category === "networking").length },
+      { key: "museum", label: t().legMus, color: "#d97706", count: list.filter((i) => i.category === "museum").length },
+    ];
+    return { canton: c, total, freePct, passCount, pillars };
+  }
+
+  function renderCompareModal() {
+    const a = buildCantonCompareStats(state.compareCantonA);
+    const b = buildCantonCompareStats(state.compareCantonB);
+    if (!a.canton || !b.canton) return;
+
+    const maxPillar = Math.max(1, ...a.pillars.map((p) => p.count), ...b.pillars.map((p) => p.count));
+    const railBadge = document.getElementById("compare-rail-badge");
+    const capA = a.canton.capital;
+    const capB = b.canton.capital;
+    railBadge.textContent = `🚆 ${capA} ↔ ${capB}…`;
+
+    fetchLiveSbbConnection(capA, capB, 0).then((conn) => {
+      if (conn && conn.dur) {
+        railBadge.textContent = `🚆 ${capA} ↔ ${capB}: ${conn.dur} (${conn.line || "SBB"})`;
+      } else {
+        const km = Math.round(haversineKm(a.canton.lat, a.canton.lng, b.canton.lat, b.canton.lng) * 1.24);
+        railBadge.textContent = `🚆 ${capA} ↔ ${capB}: ~${km} km`;
+      }
+    });
+
+    const renderCol = (stats, slot) => `
+      <div class="compare-col-card">
+        <div class="compare-col-head">
+          <h4>${escapeHtml(cantonLabel(stats.canton.code))} (${escapeHtml(stats.canton.code)})</h4>
+          <span class="compare-weather-tag" data-cmp-weather="${slot}">☀️ --°C</span>
+        </div>
+        <div class="compare-kpi-row">
+          <div class="compare-kpi-mini"><strong>${stats.total}</strong><span>Listings</span></div>
+          <div class="compare-kpi-mini"><strong>${stats.freePct}%</strong><span>Free Entry</span></div>
+          <div class="compare-kpi-mini"><strong>${stats.passCount}</strong><span>Museum Pass</span></div>
+        </div>
+        <div class="ins-bars">
+          ${stats.pillars
+            .map(
+              (p) => `
+            <div class="ins-bar-row">
+              <span class="ins-bar-label">${escapeHtml(p.label)}</span>
+              <div class="ins-bar-track"><div class="ins-bar-fill" style="width:${Math.round((p.count / maxPillar) * 100)}%;background:${p.color}"></div></div>
+              <span class="ins-bar-val">${p.count}</span>
+            </div>`
+            )
+            .join("")}
+        </div>
+        <button class="trip-secondary-btn cmp-zoom-btn" data-canton="${escapeHtml(stats.canton.code)}" type="button">📍 Explore ${escapeHtml(cantonLabel(stats.canton.code))} on Map</button>
+      </div>
+    `;
+
+    const grid = document.getElementById("compare-cards-grid");
+    grid.innerHTML = renderCol(a, "a") + renderCol(b, "b");
+
+    grid.querySelectorAll(".cmp-zoom-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.getElementById("compare-modal").classList.add("hidden");
+        selectCanton(btn.dataset.canton);
+      });
+    });
+
+    // Fetch live Open-Meteo temperature for both capitals
+    for (const [slot, cObj] of [["a", a.canton], ["b", b.canton]]) {
+      fetch(`https://api.open-meteo.com/v1/forecast?latitude=${cObj.lat}&longitude=${cObj.lng}&current=temperature_2m,weather_code&timezone=Europe%2FZurich`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          const temp = d?.current?.temperature_2m;
+          if (temp === undefined) return;
+          const el = grid.querySelector(`[data-cmp-weather="${slot}"]`);
+          if (el) el.textContent = `${cObj.capital} · ${Math.round(temp)}°C`;
+        })
+        .catch(() => {});
+    }
   }
 
   function escapeHtml(str) {

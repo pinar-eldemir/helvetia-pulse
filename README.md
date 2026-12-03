@@ -12,8 +12,10 @@ Helvetia Pulse combines an official **`swisstopo` WMTS + Leaflet 1.9.4 geographi
 
 ---
 
-## ✨ Key Features (v6.0)
+## ✨ Key Features (v7.0)
 
+- **🛂 Personal 26-Canton "Swiss Cultural Passport" (`✓ Visited` + PNG Export):** Stamp any museum or event card as visited, track your exploration across all 26 cantons (`X / 26 Cantons Explored`), and export a visual **My Swiss Cultural Passport PNG** (`1080×1350`).
+- **⚖️ Side-by-Side "Compare 2 Cantons" Modal:** Compare any two Swiss cantons head-to-head across all 5 pillars, free-entry %, Museum Pass density, live Open-Meteo weather in both capitals, and live `transport.opendata.ch` SBB rail time between them.
 - **🔥 Choropleth Density Heatmap Mode:** Toggle a live 5-tier Swiss-red choropleth heatmap directly on the `swisstopo` 26-canton map to visualize event density across Switzerland at a glance.
 - **🟢 `Open Now` & 🌙 `Tonight` Real-Time Swiss Clock Filters:** Uses live `Europe/Zurich` time to filter venues open right now or evening screenings, vernissages, talks, and late museum openings tonight.
 - **🚆 Live SBB Travel-Time Badges on Event Cards (`transport.opendata.ch`):** Every feed card displays real-time Swiss train travel times from your chosen hub (e.g. `🚆 1h 52m · Lugano (IC 2)`), alongside live Trip legs and QR Vector PDF export.

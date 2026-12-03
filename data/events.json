@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-12-03T19:50:57+01:00",
+    "last_updated": "2026-12-03T20:07:22+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 275,
+    "total_items": 277,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "03 Dec – 10 Dec 2026",
-    "generated_at": "2026-12-03T19:50:57+01:00",
-    "total_active_this_week": 251,
+    "generated_at": "2026-12-03T20:07:22+01:00",
+    "total_active_this_week": 253,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -7100,6 +7100,28 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69305"
     },
     {
+      "id": "zh-3-12-2026-19-00-ai-risk-the-future-of-s-dc9f43",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "3.12.2026, 19:00: AI & Risk: The Future of Society with AI",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-07 · UZH Agenda",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "summary": "Prof. Dr. Anikó Hannák: Associate Professor, Computer Science, UZH Arlind Spahija: Head of AI, Migros Bank Zacharias Wesén: Head of Security, Lime Technologies; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 10",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69445"
+    },
+    {
       "id": "zh-30-11-2026-11-00-blutspendetage-uzh-zen-24943d",
       "canton": "ZH",
       "city": "Zürich",
@@ -7144,18 +7166,18 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69093"
     },
     {
-      "id": "zh-3-12-2026-19-00-ai-risk-the-future-of-s-dc9f43",
+      "id": "zh-3-12-2026-19-00-nachtaktiv-micro-magic-ed39ce",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
+      "lat": 47.3771,
+      "lng": 8.5483,
       "category": "academic",
-      "title": "3.12.2026, 19:00: AI & Risk: The Future of Society with AI",
+      "title": "3.12.2026, 19:00: NACHTAKTIV – Micro Magic",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-09 · UZH Agenda",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "summary": "Prof. Dr. Anikó Hannák: Associate Professor, Computer Science, UZH Arlind Spahija: Head of AI, Migros Bank Zacharias Wesén: Head of Security, Lime Technologies; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 10",
+      "date_label": "2026-12-08 · UZH Agenda",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "summary": "Ort: Museum Mühlerama, Seefeldstrasse 231, 8008 Zürich",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -7163,7 +7185,29 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69445"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69421"
+    },
+    {
+      "id": "zh-4-12-2026-10-45-finance-research-semina-ece389",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3723,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "4.12.2026, 10:45: Finance Research Seminar - Speaker: Christian Fieberg, City University of Applied Sciences Bremen - CANCELLED",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-09 · UZH Agenda",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "summary": "Christian Fieberg, City University of Applied Sciences Bremen; Ort: PLM, Plattenstrasse 14, 8032 Zürich; Raum: F-103/4",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=67923"
     },
     {
       "id": "zh-campus-health-rapperswil-30-nov-infoabe-662a1b",
@@ -7188,18 +7232,18 @@
       "url": "https://www.myscience.ch/events/id145273-infoabend_bachelor_in_pflege-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-3-12-2026-19-00-nachtaktiv-micro-magic-ed39ce",
+      "id": "zh-4-12-2026-12-15-to-be-determined-5f7c03",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3735,
       "lng": 8.5469,
       "category": "academic",
-      "title": "3.12.2026, 19:00: NACHTAKTIV – Micro Magic",
+      "title": "4.12.2026, 12:15: To be determined",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-10 · UZH Agenda",
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
-      "summary": "Ort: Museum Mühlerama, Seefeldstrasse 231, 8008 Zürich",
+      "summary": "Dr. med. vet. FVH Julia Lechmann; Ort: TFA, Winterthurerstrasse 260, 8057 Zürich; Raum: TAT 00.07",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -7207,7 +7251,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69421"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68436"
     },
     {
       "id": "zh-campus-economics-rapperswil-30-nov-info-672d64",
@@ -7232,18 +7276,18 @@
       "url": "https://www.myscience.ch/events/id145308-infoabend_bachelor_betriebsoekonomie-ost-ostschweizer_fachhochschule-rapperswil"
     },
     {
-      "id": "zh-4-12-2026-10-45-finance-research-semina-ece389",
+      "id": "zh-4-12-2026-15-00-cancelled-opening-the-d-c6193c",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3747,
       "lng": 8.5483,
       "category": "academic",
-      "title": "4.12.2026, 10:45: Finance Research Seminar - Speaker: Christian Fieberg, City University of Applied Sciences Bremen - CANCELLED",
+      "title": "4.12.2026, 15:00: CANCELLED Opening the Dialogue",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-11 · UZH Agenda",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "summary": "Christian Fieberg, City University of Applied Sciences Bremen; Ort: PLM, Plattenstrasse 14, 8032 Zürich; Raum: F-103/4",
+      "summary": "Talk with co-curators Dines Mikaelsen, Francisco González and Maike Powroznik; Ort: PEA, Pelikanstrasse 40, 8001 Zürich",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -7251,21 +7295,21 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=67923"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69316"
     },
     {
-      "id": "zh-4-12-2026-12-15-to-be-determined-5f7c03",
+      "id": "zh-4-12-2026-15-00-routes-and-regulation-o-c4abc9",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3759,
       "lng": 8.5497,
       "category": "academic",
-      "title": "4.12.2026, 12:15: To be determined",
+      "title": "4.12.2026, 15:00: Routes and Regulation of Glucose Delivery to the Living Mouse Brain Revealed by Two-Photon Fluorescence Lifetime Imaging",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-12 · UZH Agenda",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "summary": "Dr. med. vet. FVH Julia Lechmann; Ort: TFA, Winterthurerstrasse 260, 8057 Zürich; Raum: TAT 00.07",
+      "summary": "Rachel Meister; Ort: Y35, Winterthurerstrasse 190, 8057 Zürich; Raum: F 32",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -7273,7 +7317,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68436"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69207"
     },
     {
       "id": "zh-zauberpark-2026",

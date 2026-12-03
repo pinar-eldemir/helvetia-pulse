@@ -19,12 +19,12 @@
 
   <!-- Leaflet 1.9.4 Real Map Engine + jsPDF 2.5.2 Vector PDF Engine -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=1796323847" />
+  <link rel="stylesheet" href="styles.css?v=1796324812" />
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" crossorigin="anonymous" defer></script>
-  <script src="app.js?v=1796323847" defer></script>
+  <script src="app.js?v=1796324812" defer></script>
 </head>
 <body>
   <!-- Elevated Glass Header -->
@@ -63,6 +63,19 @@
       <button id="open-insights-modal" class="nav-action-pill" type="button" title="Explore live charts across all 26 cantons &amp; 5 pillars">
         <span>📊</span>
         <span id="i18n-insights-btn">Pulse Insights</span>
+      </button>
+
+      <!-- Side-by-Side Compare 2 Cantons Trigger -->
+      <button id="open-compare-modal" class="nav-action-pill" type="button" title="Compare any 2 Swiss cantons side-by-side with live SBB rail time &amp; weather">
+        <span>⚖️</span>
+        <span id="i18n-compare-btn">Compare</span>
+      </button>
+
+      <!-- Personal 26-Canton Swiss Cultural Passport Trigger -->
+      <button id="open-passport-modal" class="nav-action-pill passport-pill-btn" type="button" title="Track visited venues &amp; collect stamps across all 26 Swiss cantons">
+        <span>🛂</span>
+        <span id="i18n-passport-btn">Passport</span>
+        <span class="passport-count-badge" id="passport-count-badge">0/26</span>
       </button>
 
       <!-- Community Event / Screening Submission Trigger -->
@@ -552,6 +565,67 @@
           </div>
           <button id="copy-digest-post-btn" class="trip-pdf-cta" type="button">📋 Copy Weekly Social Digest</button>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Personal 26-Canton Swiss Cultural Passport Modal (v7.0) -->
+  <div id="passport-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="passport-modal-heading">
+    <div class="modal-dialog trip-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="hud-eyebrow" id="i18n-passport-eyebrow">PERSONAL 26-CANTON COLLECTOR</span>
+          <h3 id="passport-modal-heading">My Swiss Cultural Passport</h3>
+        </div>
+        <button id="close-passport-modal" class="close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-content trip-modal-body">
+        <div class="passport-hero-bar">
+          <div class="passport-progress-copy">
+            <strong id="passport-progress-text">0 / 26 Cantons Explored · 0 Venues Stamped</strong>
+            <span id="i18n-passport-sub">Click "✓ Visited" on any event or museum card to stamp its canton</span>
+          </div>
+          <div class="passport-progress-track">
+            <div id="passport-progress-fill" class="passport-progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div id="passport-stamps-grid" class="passport-stamps-grid"></div>
+
+        <div class="trip-modal-footer">
+          <button id="passport-clear-btn" class="trip-clear-link" type="button">Reset Stamps</button>
+          <button id="export-passport-png-btn" class="trip-pdf-cta" type="button">📸 Download Passport Card (PNG)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Compare 2 Cantons Modal (v7.0) -->
+  <div id="compare-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="compare-modal-heading">
+    <div class="modal-dialog insights-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="hud-eyebrow" id="i18n-compare-eyebrow">SWISS CANTON HEAD-TO-HEAD</span>
+          <h3 id="compare-modal-heading">Compare Two Swiss Cantons</h3>
+        </div>
+        <button id="close-compare-modal" class="close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-content insights-body">
+        <div class="compare-selectors">
+          <div class="trip-field">
+            <label for="compare-canton-a" id="i18n-compare-a">Canton A</label>
+            <select id="compare-canton-a"></select>
+          </div>
+          <div class="compare-vs-badge" id="compare-rail-badge">🚆 SBB Direct Link…</div>
+          <div class="trip-field">
+            <label for="compare-canton-b" id="i18n-compare-b">Canton B</label>
+            <select id="compare-canton-b"></select>
+          </div>
+        </div>
+
+        <div id="compare-cards-grid" class="compare-cards-grid"></div>
       </div>
     </div>
   </div>
