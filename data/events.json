@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-12-16T02:18:13+01:00",
+    "last_updated": "2026-12-16T17:03:43+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 233,
+    "total_items": 235,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -53,8 +53,8 @@
   },
   "weekly_digest": {
     "window_label": "16 Dec – 23 Dec 2026",
-    "generated_at": "2026-12-16T02:18:13+01:00",
-    "total_active_this_week": 220,
+    "generated_at": "2026-12-16T17:03:43+01:00",
+    "total_active_this_week": 223,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -6118,6 +6118,28 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69686"
     },
     {
+      "id": "zh-16-12-2026-16-15-on-the-limits-of-human-8833bf",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3735,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "16.12.2026, 16:15: On the Limits of Human Time. Toward A Temporal Analytic",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-18 · UZH Agenda",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "summary": "Khatijah Rahmat, Max Planck Institute for the History of Science; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 123",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69071"
+    },
+    {
       "id": "zh-14-12-2026-18-15-not-your-bubble-j-disc-9525e8",
       "canton": "ZH",
       "city": "Zürich",
@@ -6162,18 +6184,18 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69269"
     },
     {
-      "id": "zh-16-12-2026-16-15-on-the-limits-of-human-8833bf",
+      "id": "zh-16-12-2026-16-15-the-multiple-effects-o-4306fb",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3747,
       "lng": 8.5497,
       "category": "academic",
-      "title": "16.12.2026, 16:15: On the Limits of Human Time. Toward A Temporal Analytic",
+      "title": "16.12.2026, 16:15: The multiple effects of fire on soil: findings from the European Alps to the Savannah",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-19 · UZH Agenda",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "summary": "Khatijah Rahmat, Max Planck Institute for the History of Science; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 123",
+      "summary": "Dr. Sara Negri; Ort: Y25, Winterthurerstrasse 190, 8057 Zürich; Raum: H-38",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6181,7 +6203,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69071"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69141"
     },
     {
       "id": "zh-15-12-2026-16-15-understanding-people-a-c24413",
@@ -6206,18 +6228,18 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69389"
     },
     {
-      "id": "zh-16-12-2026-16-15-the-multiple-effects-o-4306fb",
+      "id": "zh-16-12-2026-18-00-evensong-zum-semestere-e9a043",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3759,
       "lng": 8.5469,
       "category": "academic",
-      "title": "16.12.2026, 16:15: The multiple effects of fire on soil: findings from the European Alps to the Savannah",
+      "title": "16.12.2026, 18:00: Evensong zum Semesterende",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-20 · UZH Agenda",
       "start_date": "2026-12-20",
       "end_date": "2026-12-20",
-      "summary": "Dr. Sara Negri; Ort: Y25, Winterthurerstrasse 190, 8057 Zürich; Raum: H-38",
+      "summary": "Prof. Dr. Matthias Wüthrich; Ort: Kirche Fraumünster, Münsterhof 2, 8001 Zürich",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6225,7 +6247,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69141"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68834"
     },
     {
       "id": "zh-15-12-2026-18-15-understanding-internal-744094",
@@ -6250,39 +6272,17 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=68318"
     },
     {
-      "id": "zh-16-12-2026-18-00-evensong-zum-semestere-e9a043",
+      "id": "zh-16-12-2026-18-00-f-hrung-was-macht-uns--e4e78d",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3771,
       "lng": 8.5483,
       "category": "academic",
-      "title": "16.12.2026, 18:00: Evensong zum Semesterende",
+      "title": "16.12.2026, 18:00: Führung: Was macht uns zu Menschen?",
       "venue": "University of Zurich (UZH), Zürich",
       "date_label": "2026-12-21 · UZH Agenda",
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
-      "summary": "Prof. Dr. Matthias Wüthrich; Ort: Kirche Fraumünster, Münsterhof 2, 8001 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68834"
-    },
-    {
-      "id": "zh-16-12-2026-18-00-f-hrung-was-macht-uns--e4e78d",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "16.12.2026, 18:00: Führung: Was macht uns zu Menschen?",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-22 · UZH Agenda",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
       "summary": "Ort: Y10, Science Pavilion UZH, Winterthurerstrasse 190, 8057 Zürich",
       "price": "Free Entry",
       "is_free": true,
@@ -6297,14 +6297,14 @@
       "id": "zh-16-12-2026-18-15-microwear-research-in--da1ded",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5469,
+      "lat": 47.3723,
+      "lng": 8.5497,
       "category": "academic",
       "title": "16.12.2026, 18:15: Microwear research in dinosaurs",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-23 · UZH Agenda",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
+      "date_label": "2026-12-22 · UZH Agenda",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
       "summary": "Dr. Daniela Winkler (University of Bonn, Germany); Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich; Raum: E-72a/b",
       "price": "Free Entry",
       "is_free": true,
@@ -6319,14 +6319,14 @@
       "id": "zh-16-12-2026-18-15-podium-wahrheit-und-l--0aa18d",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
+      "lat": 47.3735,
+      "lng": 8.5469,
       "category": "academic",
       "title": "16.12.2026, 18:15: Podium: Wahrheit und Lüge",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-24 · UZH Agenda",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
+      "date_label": "2026-12-23 · UZH Agenda",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
       "summary": "PD Dr. Barbara von Orelli-Messerli, Nanina Graf & Jonas Peter Borer Dr. Jawad Alzeer & Chirag Chittar; Ort: KOL, Rämistrasse 71; Raum: F 121",
       "price": "Free Entry",
       "is_free": true,
@@ -6349,7 +6349,7 @@
       "date_label": "2026-12-25 · UZH Agenda",
       "start_date": "2026-12-25",
       "end_date": "2026-12-25",
-      "summary": "Madeleine Reeves (University of Oxford) Una Bergmane (University of Helsinki) Franziska Davies (ZZF Potsdam); Ort: KOL, Universität Zürich, Rämistrasse 71, 8006 Zürich; Raum: F 104",
+      "summary": "Madeleine Reeves (University of Oxford) Una Bergmane (University of Helsinki) Franziska Davies (ZZF Potsdam) Moderated by: Botakoz Kassymbekova (UZH); Ort: KOL, Uni Zentrum, Rämistrasse 71, 8006 Zürich; Raum: F",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6357,7 +6357,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69433"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69500"
     },
     {
       "id": "zh-kulturzueri-kunsthalle-winter",
@@ -7361,6 +7361,27 @@
       "url": "https://www.startupticker.ch/en/events/einfuehrung-buchhaltung-%2853%29"
     },
     {
+      "id": "zh-medkap-pitchevent-at-at-orbiz-josef-44c5c3",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3762,
+      "lng": 8.5431,
+      "category": "networking",
+      "title": "MEDKAP Pitchevent at at ORBIZ Josef",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-22 · Zürich",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "summary": "Join us for an exciting evening featuring courageous HealthTech founders and network with like-minded investors.",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/medkap-pitchevent-at-at-orbiz-josef-%281%29"
+    },
+    {
       "id": "zh-ip-workshop-sind-softwarel-sungen-paten-b0049a",
       "canton": "ZH",
       "city": "Zürich",
@@ -7382,25 +7403,46 @@
       "url": "https://www.startupticker.ch/en/events/ip-workshop-sind-softwareloesungen-patentierbar-%286%29"
     },
     {
-      "id": "zh-medkap-pitchevent-at-at-orbiz-josef-44c5c3",
+      "id": "zh-introduction-la-g-n-ration-de-prospects-9d4b17",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.379,
-      "lng": 8.5417,
+      "lat": 47.3776,
+      "lng": 8.5403,
       "category": "networking",
-      "title": "MEDKAP Pitchevent at at ORBIZ Josef",
+      "title": "Introduction à la génération de prospects",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-24 · Zürich",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "summary": "Join us for an exciting evening featuring courageous HealthTech founders and network with like-minded investors.",
+      "date_label": "2026-12-23 · Zürich",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "summary": "Cette formation en prospection digitale permet de structurer une stratégie commerciale basée sur le marketing digital.",
       "price": "See Registration",
       "is_free": false,
       "tags": [
         "startupticker.ch",
         "Networking"
       ],
-      "url": "https://www.startupticker.ch/en/events/medkap-pitchevent-at-at-orbiz-josef-%281%29"
+      "url": "https://www.startupticker.ch/en/events/introduction-a-la-generation-de-prospects-%285%29"
+    },
+    {
+      "id": "zh-deadline-eic-accelerator-ebbecf",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.379,
+      "lng": 8.5417,
+      "category": "networking",
+      "title": "Deadline EIC Accelerator",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-24 · Zürich",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "summary": "The EIC (European Innovation Council) Accelerator is a funding instrument/tool for empowering individual start-ups and SMEs to develop and scale up breakthrough innovations with high risk and high impact. ",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/deadline-eic-accelerator"
     }
   ]
 }
