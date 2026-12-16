@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-12-14T23:47:33+01:00",
+    "last_updated": "2026-12-16T02:18:13+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 244,
+    "total_items": 233,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -52,9 +52,9 @@
     ]
   },
   "weekly_digest": {
-    "window_label": "14 Dec – 21 Dec 2026",
-    "generated_at": "2026-12-14T23:47:33+01:00",
-    "total_active_this_week": 231,
+    "window_label": "16 Dec – 23 Dec 2026",
+    "generated_at": "2026-12-16T02:18:13+01:00",
+    "total_active_this_week": 220,
     "highlights": [
       {
         "id": "ge-mamco-art-geneve",
@@ -167,7 +167,7 @@
         "url": "https://www.fondationbeyeler.ch/en/"
       }
     ],
-    "social_post": "This Week Across Switzerland's 26 Cantons (14 Dec – 21 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [TI · Lugano] IDSIA USI-SUPSI — Artificial Intelligence & Robotics Public Seminar — Free Entry\n7. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n8. 🤝 [LU · Root / Lucerne] Technopark Luzern — Central Switzerland Startup & AI Pitch Night — Free (RSVP)\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+    "social_post": "This Week Across Switzerland's 26 Cantons (16 Dec – 23 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [GE · Geneva] Quartier des Bains Contemporary Gallery Trail & Hodler Focus — Free (Gallery Walk)\n2. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [TI · Lugano] IDSIA USI-SUPSI — Artificial Intelligence & Robotics Public Seminar — Free Entry\n7. 🤝 [BS · Basel] Impact Hub Basel — Circular Economy & Social Founders Mixer — Free Entry\n8. 🤝 [LU · Root / Lucerne] Technopark Luzern — Central Switzerland Startup & AI Pitch Night — Free (RSVP)\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
   },
   "cantons": [
     {
@@ -1224,8 +1224,8 @@
       "title": "ALPS",
       "venue": "ALPS, Bern",
       "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-12-14",
-      "end_date": "2027-06-12",
+      "start_date": "2026-12-16",
+      "end_date": "2027-06-14",
       "closed_weekdays": [
         1
       ],
@@ -2023,72 +2023,6 @@
       "url": "https://basel.impacthub.ch/events/"
     },
     {
-      "id": "bs-dayone-showcase",
-      "canton": "BS",
-      "city": "Basel",
-      "lat": 47.5734,
-      "lng": 7.5801,
-      "category": "networking",
-      "title": "DayOne Healthtech & Life Sciences Innovation Showcase",
-      "venue": "Gehry Auditorium, Novartis Campus Basel",
-      "date_label": "Dec 15, 2026 · 13:30–19:00 CET",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Flagship digital health and biotech networking gathering linking clinicians, pharma R&D leaders, and European healthtech startups.",
-      "price": "Free (Registration)",
-      "is_free": true,
-      "tags": [
-        "Healthtech",
-        "Life Sciences",
-        "Novartis Campus"
-      ],
-      "url": "https://www.dayone.swiss/"
-    },
-    {
-      "id": "fr-religions-fribourg-3-dec-from-aberratio-732187",
-      "canton": "FR",
-      "city": "Fribourg",
-      "lat": 46.8037,
-      "lng": 7.1529,
-      "category": "academic",
-      "title": "Religions Fribourg - 3 Dec From Aberration to Reanimation: How Does Polish Poetry after 1989 Transform Religious Tradition? University of Fribourg Domaine de slavistique Prof. Dr. Jens Herlth jens.herlth@unifr.ch Rue du Criblet 13 1700 Fribourg 026 300 7912",
-      "venue": "University of Fribourg, Fribourg",
-      "date_label": "2026-12-14 · University of Fribourg",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Upcoming Swiss academic session hosted at University of Fribourg (Fribourg), indexed via myScience Switzerland.",
-      "price": "Free / Open Academic Registration",
-      "is_free": true,
-      "tags": [
-        "myscience.ch",
-        "University of Fribourg",
-        "Free"
-      ],
-      "url": "https://www.myscience.ch/events/id145296-from_aberration_to_reanimation_how_does_polish_poetry_after_1989_transform_religious_tradition-university_of_fribourg"
-    },
-    {
-      "id": "fr-fribourg-3-dec-albanien-wir-berlebten-d-34f147",
-      "canton": "FR",
-      "city": "Fribourg",
-      "lat": 46.805,
-      "lng": 7.1543,
-      "category": "academic",
-      "title": "Fribourg - 3 Dec Albanien, wir �berlebten dank deiner Menschlichkeit University of Fribourg Franziska Zaugg franziska.zaugg@unifr.ch",
-      "venue": "University of Fribourg, Fribourg",
-      "date_label": "2026-12-15 · University of Fribourg",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Upcoming Swiss academic session hosted at University of Fribourg (Fribourg), indexed via myScience Switzerland.",
-      "price": "Free / Open Academic Registration",
-      "is_free": true,
-      "tags": [
-        "myscience.ch",
-        "University of Fribourg",
-        "Free"
-      ],
-      "url": "https://www.myscience.ch/events/id145297-albanien_wir_ueberlebten_dank_deiner_menschlichkeit-university_of_fribourg"
-    },
-    {
       "id": "fr-friart-kunsthalle",
       "canton": "FR",
       "city": "Fribourg",
@@ -2196,28 +2130,6 @@
       "url": "http://agenda.unige.ch/events/view/46695"
     },
     {
-      "id": "ge-semaine-du-climat-l-universit-de-gen-ve-6b2f0c",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2018,
-      "lng": 6.1449,
-      "category": "academic",
-      "title": "Semaine du climat à l'Université de Genève - 4e édition",
-      "venue": "Différentes salles à Uni Mail & Uni Dufour",
-      "date_label": "2026-11-22 – 2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-11-22",
-      "end_date": "2026-12-14",
-      "summary": "À l’UNIGE, la durabilité est une dynamique collective portée depuis plusieurs années, notamment à travers la stratégie SDGs, qui a fait des Objectifs de Développement Durable de l’ONU une boussole pour nos",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47410"
-    },
-    {
       "id": "ge-calendrier-de-l-avent-big-questions-72b6cc",
       "canton": "GE",
       "city": "Geneva",
@@ -2269,8 +2181,8 @@
       "id": "ge-carac-givr-66e4e9",
       "canton": "GE",
       "city": "Geneva",
-      "lat": 46.1966,
-      "lng": 6.1419,
+      "lat": 46.2018,
+      "lng": 6.1449,
       "category": "academic",
       "title": "Carac Givré",
       "venue": "Uni Mail et alentours",
@@ -2310,230 +2222,10 @@
       "url": "http://agenda.unige.ch/events/view/47455"
     },
     {
-      "id": "ge-entrez-en-mati-re-du-grain-de-sable-la--f5e2eb",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1992,
-      "lng": 6.1419,
-      "category": "academic",
-      "title": "entrez en matière! du grain de sable à la ville durable",
-      "venue": "Salle d'exposition de l'UNIGE",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Cette exposition est une invitation à suivre la vie d’un grain de sable. Façonné pendant des milliers d’années, il circule sur les fleuves, les mers et les routes du monde entier. De matière, il devient re",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/46393"
-    },
-    {
-      "id": "ge-leadership-for-postdocs-in-academia-and-3723ad",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1966,
-      "lng": 6.1419,
-      "category": "academic",
-      "title": "Leadership for Postdocs in Academia and Beyond",
-      "venue": "University of Geneva (UNIGE)",
-      "date_label": "2026-12-14 – 2026-12-15 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-15",
-      "summary": "Scientific excellence alone is rarely enough to build a successful research career. Increasingly, postdoctoral researchers are expected to supervise others, create environments in which people can perform ",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47393"
-    },
-    {
-      "id": "ge-revue-syst-matique-biom-dicale-endnote--834817",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1992,
-      "lng": 6.1449,
-      "category": "academic",
-      "title": "Revue Systématique Biomédicale: Endnote ou Zotero - pour quelles étapes?",
-      "venue": "en ligne (zoom)",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Rendez-vous de l'info scientifique",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/46424"
-    },
-    {
-      "id": "ge-vrais-ou-faux-comment-tracer-des-sceaux-03eaf1",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2005,
-      "lng": 6.1464,
-      "category": "academic",
-      "title": "Vrais ou faux : comment tracer des sceaux ? (les lundis aux moulages)",
-      "venue": "Collection des moulages",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Public lecture or symposium hosted at the University of Geneva.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47145"
-    },
-    {
-      "id": "ge-government-redistribution-and-global-po-a94c2f",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2018,
-      "lng": 6.1419,
-      "category": "academic",
-      "title": "\"Government Redistribution and Global Poverty Reduction\"",
-      "venue": "Salle M 4393 (Uni-Mail)",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Lunch seminar - M. Amory Gethin - World Bank - salle M 4393 (Uni-Mail)",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47262"
-    },
-    {
-      "id": "ge-the-european-union-and-its-neighbourhoo-ac1cf8",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1966,
-      "lng": 6.1434,
-      "category": "academic",
-      "title": "The European Union and its neighbourhood: The role of European Union agencies",
-      "venue": "Salle M 6220, 6ème étage.",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "En vue de l'obtention du grade de docteur ès sciences de la société, mention science politique.",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47549"
-    },
-    {
-      "id": "ge-committing-while-we-still-can-marital-r-c7cdc7",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1979,
-      "lng": 6.1449,
-      "category": "academic",
-      "title": "Committing While We Still Can: Marital Regimes, Labor Supply and Household Intertemporal Behavior",
-      "venue": "Boulevard du Pont-d'Arve 40  1205 Geneva Room M 3250, 3rd floor",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "INSTITUTE OF ECONOMICS AND ECONOMETRICS SEMINAR (joint with Andrea Mattia) Abstract: This paper studies how couples use premarital agreements to commit to how marital assets will be divided in case of divo",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47337"
-    },
-    {
-      "id": "ge-colloque-de-physique-prof-david-kaiser--b1eca9",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1992,
-      "lng": 6.1464,
-      "category": "academic",
-      "title": "Colloque de Physique - Prof. David Kaiser (MIT)",
-      "venue": "Auditoire Stueckelberg",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Primordial Black Holes as Dark Matter Candidates: Prospects for Local Detection For more than fifty years, physicists and astronomers have been stymied by the puzzle of dark matter. Many hypothetical new p",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/46972"
-    },
-    {
-      "id": "ge-gsem-soutenance-de-th-se-doctorat-en-fi-193d6e",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2005,
-      "lng": 6.1419,
-      "category": "academic",
-      "title": "GSEM - Soutenance de thèse - Doctorat en Finance- Novdeep SMAG - 14.12.2026",
-      "venue": "M3383",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Thèse intitulée: Essays on Macro Risk in Global Asset Markets // Essais sur les risques macroéconomiques dans les marchés d'actifs mondiaux",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47557"
-    },
-    {
-      "id": "ge-d-coloniser-les-savoirs-approches-f-min-39b193",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.2018,
-      "lng": 6.1434,
-      "category": "academic",
-      "title": "Décoloniser les savoirs. Approches féministes depuis l’Irak",
-      "venue": "MR070",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Les études décoloniales représentent un tournant majeur en sciences sociales. Elles font écho aux mouvements sociaux et politiques contemporains, particulièrement engagés sur les questions raciales, de gen",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Public Lecture",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47291"
-    },
-    {
       "id": "ge-semaine-th-matique-conflits-ignor-s-8a8c73",
       "canton": "GE",
       "city": "Geneva",
-      "lat": 46.1979,
+      "lat": 46.2005,
       "lng": 6.1434,
       "category": "academic",
       "title": "Semaine thématique : Conflits ignorés",
@@ -2552,17 +2244,259 @@
       "url": "http://agenda.unige.ch/events/view/47571"
     },
     {
-      "id": "ge-c-est-pas-faux-vrais-faux-faux-vrais-fa-6e532a",
+      "id": "ge-leadership-for-postdocs-in-academia-and-3723ad",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
+      "lng": 6.1419,
+      "category": "academic",
+      "title": "Leadership for Postdocs in Academia and Beyond",
+      "venue": "University of Geneva (UNIGE)",
+      "date_label": "2026-12-16 – 2026-12-17 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-17",
+      "summary": "Scientific excellence alone is rarely enough to build a successful research career. Increasingly, postdoctoral researchers are expected to supervise others, create environments in which people can perform ",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47394"
+    },
+    {
+      "id": "ge-calcium-dysregulation-in-duchenne-muscu-e20378",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1979,
+      "lng": 6.1434,
+      "category": "academic",
+      "title": "\"Calcium dysregulation in Duchenne Muscular Dystrophy: a predominant role for mechanosensitive channels?\" & \"Beyond CFTR: epithelial determinants of persistent Pseudomonas aeruginosa infection in cystic fibrosis\"",
+      "venue": "Auditorium P. Boymond B02.2226",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Public lecture or symposium hosted at the University of Geneva.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47491"
+    },
+    {
+      "id": "ge-fixed-duration-therapies-for-the-manage-9603fa",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1992,
+      "lng": 6.1449,
+      "category": "academic",
+      "title": "Fixed-duration therapies for the management of patients with CLL",
+      "venue": "En visioconférence (Teams) En présentiel (HUG Auditoire BDL2 Gustave Julliard )",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Public lecture or symposium hosted at the University of Geneva.",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47441"
+    },
+    {
+      "id": "ge-distinguished-lecture-prof-johanna-joyc-4cf1cd",
       "canton": "GE",
       "city": "Geneva",
       "lat": 46.2005,
+      "lng": 6.1464,
+      "category": "academic",
+      "title": "Distinguished Lecture - Prof. Johanna Joyce",
+      "venue": "B04.2222",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Prof. Johanna Joyce: Unraveling the Complexity of Cancer Ecosystems",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47499"
+    },
+    {
+      "id": "ge-dynamed-vs-uptodate-en-15-minutes-c58ac7",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2018,
+      "lng": 6.1419,
+      "category": "academic",
+      "title": "Dynamed vs UpTodate, en 15 minutes",
+      "venue": "en ligne (zoom)",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Rendez-vous de l'info scientifique UpToDate et DynaMed sont deux outils populaires d'aide à la décision clinique utilisés par les professionnels de la santé pour accéder à des informations médicales fondée",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/46486"
+    },
+    {
+      "id": "ge-from-cell-therapy-to-clinical-research--119694",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
       "lng": 6.1434,
       "category": "academic",
-      "title": "C'est (pas) faux! Vrais faux, faux vrais, falsifications et contrefaçons d’Antiquités",
+      "title": "«From cell therapy to clinical research in onco-urology: spanning the bridge»",
+      "venue": "Auditoire Boymond  Possibilité de suivre la leçon via le lien Zoom: https://unige.zoom.us/j/644",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Leçon publique du Professeur Philippe Sebe dans le cadre de sa nomination à la fonction de professeur associé au Département de chirurgie",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47359"
+    },
+    {
+      "id": "ge-dqmp-special-seminar-485980",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1979,
+      "lng": 6.1449,
+      "category": "academic",
+      "title": "DQMP Special Seminar",
+      "venue": "Salle MaNEP",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Control of Quantum Hall Phases with Cavity Vacuum Fields Dr Lorenzo Graziotto, Columbia University, New York A novel idea to modify the phases of matter consists in placing a material inside a cavity. The ",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47574"
+    },
+    {
+      "id": "ge-le-groupe-de-grigorchuk-laurent-barthol-f84c4b",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1992,
+      "lng": 6.1464,
+      "category": "academic",
+      "title": "Le groupe de Grigorchuk (Laurent Bartholdi, UNIGE)",
+      "venue": "Room 8-08, Séminaire \"Groupe de Stokes\"",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "La théorie des groupes a quelques énoncés généraux, mais surtout une foison d’exemples importants. L’un d’entre eux, le groupe de Grigorchuk, est particulièrement remarquable. C’est un groupe à nombre fini",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47559"
+    },
+    {
+      "id": "ge-lecture-by-marl-hammond-zajal-from-al-a-6f348e",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2005,
+      "lng": 6.1419,
+      "category": "academic",
+      "title": "Lecture by Marlé Hammond: \"Zajal from al-Andalus to Palestine\"",
+      "venue": "201 (Grand auditoire)",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "[English below] L'Unité d'arabe de la Faculté des lettres a le plaisir d'accueillir Marlé Hammond, Reader in Arabic Popular Literature and Culture à la SOAS University of London, dans le cadre du cours de ",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47363"
+    },
+    {
+      "id": "ge-concert-du-ch-ur-de-musiques-actuelles-22cc5d",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.2018,
+      "lng": 6.1434,
+      "category": "academic",
+      "title": "Concert du Chœur de musiques actuelles",
+      "venue": "Temple de la Madeleine Place de la Madeleine 1204 Genève",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Au programme, découvrez ou redécouvrez des musiques de films, séries, jeux vidéo et de la culture pop en version chorale : Madonna, ABBA, Billie Eilish, Pirates de Caraïbes, The Witcher, Pitch Perfect, Chr",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/47514"
+    },
+    {
+      "id": "ge-entrez-en-mati-re-du-grain-de-sable-la--f5e2eb",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1966,
+      "lng": 6.1449,
+      "category": "academic",
+      "title": "entrez en matière! du grain de sable à la ville durable",
+      "venue": "Salle d'exposition de l'UNIGE",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "summary": "Cette exposition est une invitation à suivre la vie d’un grain de sable. Façonné pendant des milliers d’années, il circule sur les fleuves, les mers et les routes du monde entier. De matière, il devient re",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "unige.ch",
+        "Public Lecture",
+        "Geneva"
+      ],
+      "url": "http://agenda.unige.ch/events/view/46395"
+    },
+    {
+      "id": "ge-c-est-pas-faux-vrais-faux-faux-vrais-fa-a9d6cd",
+      "canton": "GE",
+      "city": "Geneva",
+      "lat": 46.1979,
+      "lng": 6.1464,
+      "category": "academic",
+      "title": "C’est (pas) faux ! Vrais faux, faux vrais, falsifications et contrefaçons d’Antiquités",
       "venue": "Collection des moulages",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
       "summary": "Comment reconnaître un faux antique ? Et qu’est-ce qui fait qu’un objet est un faux ? Les antiquités ont depuis longtemps fait l’objet de copies, d’imitations et de falsifications. Certaines sont destinées",
       "price": "Free Entry",
       "is_free": true,
@@ -2571,20 +2505,20 @@
         "Public Lecture",
         "Geneva"
       ],
-      "url": "http://agenda.unige.ch/events/view/46874"
+      "url": "http://agenda.unige.ch/events/view/46867"
     },
     {
       "id": "ge-exposition-photo-universit-diversit-202-2700bf",
       "canton": "GE",
       "city": "Geneva",
-      "lat": 46.2018,
-      "lng": 6.1449,
+      "lat": 46.1992,
+      "lng": 6.1419,
       "category": "academic",
       "title": "Exposition photo Université/Diversité 2026: «N’oublie pas d’où tu viens!» Défis et succès pour les “first gen”",
       "venue": "Bains des Pâquis",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
+      "date_label": "2026-12-16 · UNIGE Geneva",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
       "summary": "Les étudiant-es de première génération, souvent désigné-es par l’expression first-generation students ou “first gen”, sont des personnes dont les parents ou tuteur/trices n’ont pas fait d’études supérieure",
       "price": "Free Entry",
       "is_free": true,
@@ -2593,7 +2527,7 @@
         "Public Lecture",
         "Geneva"
       ],
-      "url": "http://agenda.unige.ch/events/view/47036"
+      "url": "http://agenda.unige.ch/events/view/47038"
     },
     {
       "id": "ge-mamco-art-geneve",
@@ -2660,28 +2594,6 @@
         "UNIGE"
       ],
       "url": "https://cineclub.unige.ch/"
-    },
-    {
-      "id": "ge-comment-vivre-ensemble-sur-terre-4d02fb",
-      "canton": "GE",
-      "city": "Geneva",
-      "lat": 46.1979,
-      "lng": 6.1464,
-      "category": "film",
-      "title": "Comment vivre ensemble sur Terre",
-      "venue": "U300",
-      "date_label": "2026-12-14 · UNIGE Geneva",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "PROJECTION DU FILM DOCUMENTAIRE \"HOW TO LIVE ON EARTH\", SUIVI D'ÉCHANGES EXPERTS Comment repenser notre rapport à la nature et construire un avenir plus durable? À travers la projection du film «How to Liv",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "unige.ch",
-        "Free Screening",
-        "Geneva"
-      ],
-      "url": "http://agenda.unige.ch/events/view/47417"
     },
     {
       "id": "ge-fifdh-human-rights-film",
@@ -3282,8 +3194,8 @@
       "title": "MAMCO",
       "venue": "MAMCO, Plainpalais",
       "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-12-14",
-      "end_date": "2027-06-12",
+      "start_date": "2026-12-16",
+      "end_date": "2027-06-14",
       "closed_weekdays": [
         1
       ],
@@ -5832,362 +5744,6 @@
       "url": "https://www.startupticker.ch/en/events/deadline-streamup"
     },
     {
-      "id": "zh-empa-eawag-science-academy",
-      "canton": "ZH",
-      "city": "Dübendorf / Zürich",
-      "lat": 47.4029,
-      "lng": 8.6108,
-      "category": "academic",
-      "title": "Empa & Eawag Academy — Sustainable Materials & Water Science Symposium",
-      "venue": "Überlandstrasse 133, 8600 Dübendorf",
-      "date_label": "Dec 4 – Dec 15, 2026 · Public Sessions",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-15",
-      "closed_weekdays": [
-        0,
-        6
-      ],
-      "summary": "ETH Domain research institute colloquia at NEST & Empa Academy addressing circular materials, clean energy, and aquatic ecosystems.",
-      "price": "Free (Registration)",
-      "is_free": true,
-      "tags": [
-        "ETH Domain",
-        "Empa / Eawag",
-        "Sustainability"
-      ],
-      "url": "https://www.empa.ch/web/s604/events"
-    },
-    {
-      "id": "zh-7-12-2026-16-15-kolloquium-slavistische-1e4afa",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "7.12.2026, 16:15: Kolloquium slavistische Linguistik: Zwischen Resilienz, Verdrängung und Verfolgung. Sprache, Biskriptalität und Musik im gegenwärtigen Belarus",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-14 · UZH Agenda",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Maria Katarzyna Prenner (Graz); Ort: PLG, Institut für Slavistik und Osteuropastudien, Plattenstrasse 43, 8032 Zürich; Raum: 211",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68892"
-    },
-    {
-      "id": "zh-8-12-2026-12-00-from-pixels-to-fair-dat-258d49",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "8.12.2026, 12:00: From Pixels to FAIR data: Challenges, Tools, and Facility Insights on sharing microscopy data",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-14 · UZH Agenda",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Dr. José Maria Mateos Melero & Dr. Flurin Sturzenegger (UZH, Center for Microscopy and Image Analysis); Ort: Zoom meeting",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=65668"
-    },
-    {
-      "id": "zh-8-12-2026-16-15-wie-entzieht-man-sich-k-1f38c6",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "8.12.2026, 16:15: Wie entzieht man sich konfuzianischen Tugenderwartungen in Zeiten der Krise? Buddhistische und daoistische Laster im frühen chinesischen Mittelalter (3.– 5. Jahrhundert n. Chr.)",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-14 · UZH Agenda",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Prof. Dr. Wolfgang Behr; Ort: Rämistrasse 71, 8006 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68451"
-    },
-    {
-      "id": "zh-10-12-2026-13-00-zh3d-academy-gmp-compa-deb5b2",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3771,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "10.12.2026, 13:00: ZH3D Academy - GMP Compact Seminar",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-14 · UZH Agenda",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Course Lead Dr. Michael Nägeli, Wyss Zurich Dr. Jenny Prange, Wyss Zurich Guest Lecturer Stefan Gärtner, Labor LS SE & Co. KG; Ort: KOL, Rämistrasse 71, 8006 Zürich, Switzerland; Raum: G-212",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69082"
-    },
-    {
-      "id": "zh-11-12-2026-09-00-projekttag-religi-se-o-724963",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "11.12.2026, 09:00: Projekttag: Religiöse Orte im Spannungsfeld von Ritual, Kommerz und touristischer Bedeutung",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-14 · UZH Agenda",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Ort: KIR, Kirchgasse 9, 8001 Zürich; Raum: 1-103",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69438"
-    },
-    {
-      "id": "zh-12-12-2026-08-45-intelligent-competence-8908c7",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "12.12.2026, 08:45: Intelligent Competences: Concepts, Understanding and Expertise",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-14 · UZH Agenda",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "12.12.2026: Hans-Johann Glock, Sara Sawyer, Elisabeth Schellekens (online), Carlotta Pavese, Giacomo Melis, Haridimos Tsoukas, Duncan Pritchard (online) 13.12.2026: Drishtti Rawat, Christopher Peacocke, Michael",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69376"
-    },
-    {
-      "id": "zh-13-12-2026-14-00-making-order-from-diso-b898c9",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "13.12.2026, 14:00: Making Order from Disorder: Mutational Analysis as a Tool for Studying Energy Landscape of α-Synuclein self-assembly",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-14 · UZH Agenda",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Dr. Antonin Kunka DTU Copenhagen; Ort: Y17, Winterthurerstrasse 190, 8057 Zürich; Raum: H05",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
-    },
-    {
-      "id": "zh-7-12-2026-16-15-pedagogical-performativ-efec78",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3759,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "7.12.2026, 16:15: Pedagogical, Performative, Persuasive. A Closer Look at Hebrew Illuminated Manuscripts",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Reed O’Mara (Cleveland/München); Ort: RAK, Rämistrasse 73, 8006 Zürich; Raum: E 7",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69473"
-    },
-    {
-      "id": "zh-8-12-2026-12-30-er-ffnung-fokusausstell-271ee2",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "8.12.2026, 12:30: Eröffnung Fokusausstellung: Durian, Rambutan & Co: Früchte aus Borneo",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Alexander Kocyan; Ort: Botanischer Garten der UZH, Zollikerstrasse 107, 8008 Zürich - Treffpunkt auf der Terrasse vor Cafeteria",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68883"
-    },
-    {
-      "id": "zh-8-12-2026-18-15-chazon-talks-middle-eas-142bbc",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "8.12.2026, 18:15: Chazon Talks: Middle East, Jewish History & Israel",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Prof. Dr. Elham Manea, University of Zurich Prof. Dr. Daniel Jositsch, University of Zurich; Ort: RAA, Rämistrasse 59, 8001 Zürich; Raum: E-27",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69344"
-    },
-    {
-      "id": "zh-10-12-2026-13-15-coffee-lectures-resear-4213a2",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "10.12.2026, 13:15: Coffee Lectures: Research Data Management 101",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Melanie Röthlisberger; Ort: https://uzh.zoom.us/s/64962951106?pwd=hixaoVnel9mJ1BQO01Tpsw9sJsaOIv.1 (Meeting-ID: 649 6295 1106, Kenncode: 220821)",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68786"
-    },
-    {
-      "id": "zh-11-12-2026-10-45-finance-research-semin-fd5452",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3771,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "11.12.2026, 10:45: Finance Research Seminar - Speaker: Janis Skrastins, University of Utah",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Janis Skrastins, University of Utah; Ort: PLM, Plattenstrasse 14, 8032 Zürich; Raum: F-103/4",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=67924"
-    },
-    {
-      "id": "zh-13-12-2026-11-30-guided-tour-hopping-wa-575a92",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3747,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "13.12.2026, 11:30: Guided tour: Hopping, waddling, walking (9+, in English)",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68919"
-    },
-    {
-      "id": "zh-14-12-2026-15-00-simposio-ecolox-as-lin-bfd743",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "14.12.2026, 15:00: SIMPOSIO: Ecoloxías lingüísticas galegas en Suiza (e máis alá)",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Profa. Dra. Ma. del Carmen Parafita Couto (Universidade de Santiago de Compostela), Clara García Vila (Berna), Cristina Negreira Barcia (Ames), Nicole Saucy (Zürich), Melanie González da Costa (Zürich), Vanesa ",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69227"
-    },
-    {
-      "id": "zh-14-12-2026-14-00-making-order-from-diso-488273",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5469,
-      "category": "academic",
-      "title": "14.12.2026, 14:00: Making Order from Disorder: Mutational Analysis as a Tool for Studying Energy Landscape of α-Synuclein self-assembly",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-15 · UZH Agenda",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "Dr. Antonin Kunka DTU Copenhagen; Ort: Y17, Winterthurerstrasse 190, 8057 Zürich; Raum: H05",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
-    },
-    {
       "id": "zh-8-12-2026-13-15-coffee-lectures-literat-9ad62a",
       "canton": "ZH",
       "city": "Zürich",
@@ -6452,6 +6008,28 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=68512"
     },
     {
+      "id": "zh-16-12-2026-14-00-making-order-from-diso-735265",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3723,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "16.12.2026, 14:00: Making Order from Disorder: Mutational Analysis as a Tool for Studying Energy Landscape of α-Synuclein self-assembly",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-17 · UZH Agenda",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "summary": "Dr. Antonin Kunka DTU Copenhagen; Ort: Y17, Winterthurerstrasse 190, 8057 Zürich; Raum: H05",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=67927"
+    },
+    {
       "id": "zh-11-12-2026-16-00-imaging-bacterial-path-272cd0",
       "canton": "ZH",
       "city": "Zürich",
@@ -6518,6 +6096,28 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=68787"
     },
     {
+      "id": "zh-16-12-2026-12-00-multiomic-profiling-of-a8826e",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3735,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "16.12.2026, 12:00: Multiomic profiling of human dorsal root ganglia in type 2 diabetes",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-18 · UZH Agenda",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "summary": "Dr. Elkhan Yusifov, Postdoctoral Researcher, Institute for Digital and Precision Laboratory Diagnostics, USZ ; Ort: Online via Zoom | One-site: Wagistrasse 12, CH-8952 Schlieren",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69686"
+    },
+    {
       "id": "zh-14-12-2026-18-15-not-your-bubble-j-disc-9525e8",
       "canton": "ZH",
       "city": "Zürich",
@@ -6562,6 +6162,28 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69269"
     },
     {
+      "id": "zh-16-12-2026-16-15-on-the-limits-of-human-8833bf",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3747,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "16.12.2026, 16:15: On the Limits of Human Time. Toward A Temporal Analytic",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-19 · UZH Agenda",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "summary": "Khatijah Rahmat, Max Planck Institute for the History of Science; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 123",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69071"
+    },
+    {
       "id": "zh-15-12-2026-16-15-understanding-people-a-c24413",
       "canton": "ZH",
       "city": "Zürich",
@@ -6582,6 +6204,28 @@
         "Free"
       ],
       "url": "https://www.uzh.ch/de/events/agenda.html?event=69389"
+    },
+    {
+      "id": "zh-16-12-2026-16-15-the-multiple-effects-o-4306fb",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3759,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "16.12.2026, 16:15: The multiple effects of fire on soil: findings from the European Alps to the Savannah",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-20 · UZH Agenda",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "summary": "Dr. Sara Negri; Ort: Y25, Winterthurerstrasse 190, 8057 Zürich; Raum: H-38",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69141"
     },
     {
       "id": "zh-15-12-2026-18-15-understanding-internal-744094",
@@ -6606,18 +6250,84 @@
       "url": "https://www.uzh.ch/de/events/agenda.html?event=68318"
     },
     {
-      "id": "zh-16-12-2026-12-00-multiomic-profiling-of-a8826e",
+      "id": "zh-16-12-2026-18-00-evensong-zum-semestere-e9a043",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3771,
+      "lng": 8.5483,
+      "category": "academic",
+      "title": "16.12.2026, 18:00: Evensong zum Semesterende",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-21 · UZH Agenda",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "summary": "Prof. Dr. Matthias Wüthrich; Ort: Kirche Fraumünster, Münsterhof 2, 8001 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68834"
+    },
+    {
+      "id": "zh-16-12-2026-18-00-f-hrung-was-macht-uns--e4e78d",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3723,
+      "lng": 8.5497,
+      "category": "academic",
+      "title": "16.12.2026, 18:00: Führung: Was macht uns zu Menschen?",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-22 · UZH Agenda",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "summary": "Ort: Y10, Science Pavilion UZH, Winterthurerstrasse 190, 8057 Zürich",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68990"
+    },
+    {
+      "id": "zh-16-12-2026-18-15-microwear-research-in--da1ded",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3735,
+      "lng": 8.5469,
+      "category": "academic",
+      "title": "16.12.2026, 18:15: Microwear research in dinosaurs",
+      "venue": "University of Zurich (UZH), Zürich",
+      "date_label": "2026-12-23 · UZH Agenda",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "summary": "Dr. Daniela Winkler (University of Bonn, Germany); Ort: KO2, Karl-Schmid-Strasse 4, 8006 Zürich; Raum: E-72a/b",
+      "price": "Free Entry",
+      "is_free": true,
+      "tags": [
+        "uzh.ch",
+        "Academic Lecture",
+        "Free"
+      ],
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68380"
+    },
+    {
+      "id": "zh-16-12-2026-18-15-podium-wahrheit-und-l--0aa18d",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3747,
       "lng": 8.5483,
       "category": "academic",
-      "title": "16.12.2026, 12:00: Multiomic profiling of human dorsal root ganglia in type 2 diabetes",
+      "title": "16.12.2026, 18:15: Podium: Wahrheit und Lüge",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-22 · UZH Agenda",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "summary": "Dr. Elkhan Yusifov, Postdoctoral Researcher, Institute for Digital and Precision Laboratory Diagnostics, USZ ; Ort: Online via Zoom | One-site: Wagistrasse 12, CH-8952 Schlieren",
+      "date_label": "2026-12-24 · UZH Agenda",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "summary": "PD Dr. Barbara von Orelli-Messerli, Nanina Graf & Jonas Peter Borer Dr. Jawad Alzeer & Chirag Chittar; Ort: KOL, Rämistrasse 71; Raum: F 121",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6625,21 +6335,21 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69686"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68732"
     },
     {
-      "id": "zh-16-12-2026-16-15-on-the-limits-of-human-8833bf",
+      "id": "zh-16-12-2026-18-15-sovereignty-in-solidar-365ff1",
       "canton": "ZH",
       "city": "Zürich",
       "lat": 47.3759,
       "lng": 8.5497,
       "category": "academic",
-      "title": "16.12.2026, 16:15: On the Limits of Human Time. Toward A Temporal Analytic",
+      "title": "16.12.2026, 18:15: Sovereignty in Solidarity: National Struggles for Independence and the End of the Soviet Union",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-23 · UZH Agenda",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "summary": "Khatijah Rahmat, Max Planck Institute for the History of Science; Ort: KOL, Rämistrasse 71, 8006 Zürich; Raum: F 123",
+      "date_label": "2026-12-25 · UZH Agenda",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "summary": "Madeleine Reeves (University of Oxford) Una Bergmane (University of Helsinki) Franziska Davies (ZZF Potsdam); Ort: KOL, Universität Zürich, Rämistrasse 71, 8006 Zürich; Raum: F 104",
       "price": "Free Entry",
       "is_free": true,
       "tags": [
@@ -6647,7 +6357,7 @@
         "Academic Lecture",
         "Free"
       ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69071"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69433"
     },
     {
       "id": "zh-kulturzueri-kunsthalle-winter",
@@ -7483,69 +7193,6 @@
       }
     },
     {
-      "id": "zh-venture-challenge-at-eth-zurich-3a09a3",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3748,
-      "lng": 8.5417,
-      "category": "networking",
-      "title": "Venture Challenge at ETH Zurich",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-14 · Zürich",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Accelerate your startup project with the support of successful founders and industry leaders!",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/venture-challenge-at-eth-zurich-%2810%29"
-    },
-    {
-      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3748,
-      "lng": 8.5403,
-      "category": "networking",
-      "title": "Startup Camp India – Healthtech 2027",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-15 · Zürich",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
-    },
-    {
-      "id": "zh-energy-environment-accelerator-a1a731",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3762,
-      "lng": 8.5417,
-      "category": "networking",
-      "title": "Energy & Environment Accelerator",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-16 · Zürich",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "summary": "Your startup investment-ready in six months The Energy &amp;amp; Environment Accelerator connects ambitious founders with the investors, industry leaders, talents and infrastructure they need to scale.Six ",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/energy-environment-accelerator-%281%29"
-    },
-    {
       "id": "zh-swiss-pavilion-gitex-global-2026-49f696",
       "canton": "ZH",
       "city": "Zürich",
@@ -7567,6 +7214,48 @@
       "url": "https://www.startupticker.ch/en/events/swiss-pavilion-gitex-global-2026"
     },
     {
+      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3748,
+      "lng": 8.5403,
+      "category": "networking",
+      "title": "Startup Camp India – Healthtech 2027",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-17 · Zürich",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
+    },
+    {
+      "id": "zh-energy-environment-accelerator-a1a731",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3762,
+      "lng": 8.5417,
+      "category": "networking",
+      "title": "Energy & Environment Accelerator",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-18 · Zürich",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "summary": "Your startup investment-ready in six months The Energy &amp;amp; Environment Accelerator connects ambitious founders with the investors, industry leaders, talents and infrastructure they need to scale.Six ",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/energy-environment-accelerator-%281%29"
+    },
+    {
       "id": "zh-business-concept-b1bc4f",
       "canton": "ZH",
       "city": "Zürich",
@@ -7575,9 +7264,9 @@
       "category": "networking",
       "title": "Business Concept",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-17 · Zürich",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
+      "date_label": "2026-12-19 · Zürich",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
       "summary": "Build a startup concept in one semester: from idea to validated concept. Form a team, test your idea with real users, and pitch in front of investors.",
       "price": "See Registration",
       "is_free": false,
@@ -7591,14 +7280,14 @@
       "id": "zh-swiss-sportstech-report-2026-c1f725",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3748,
-      "lng": 8.5417,
+      "lat": 47.379,
+      "lng": 8.5403,
       "category": "networking",
       "title": "Swiss SportsTech Report 2026",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-19 · Zürich",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
+      "date_label": "2026-12-20 · Zürich",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
       "summary": "Mike Kurt presents the first systematic map of Swiss SportsTech, made with Swiss Olympic, and what it would take for Switzerland to lead Europe in the field.",
       "price": "See Registration",
       "is_free": false,
@@ -7612,14 +7301,14 @@
       "id": "zh-think-global-earlier-why-most-startups--42bfb8",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3762,
-      "lng": 8.5431,
+      "lat": 47.3748,
+      "lng": 8.5417,
       "category": "networking",
       "title": "Think Global Earlier: Why Most Startups Expand Too Late - or Too Fast",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-20 · Zürich",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
+      "date_label": "2026-12-21 · Zürich",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
       "summary": "Think globally before everyone else does! Caroline Roch shows you how to make your business fit for the whole world from day one! Because most startups expand internationally far too late - or far too chao",
       "price": "See Registration",
       "is_free": false,
@@ -7649,6 +7338,69 @@
         "Networking"
       ],
       "url": "https://www.startupticker.ch/en/events/dayone-innovation-showcase"
+    },
+    {
+      "id": "zh-einf-hrung-buchhaltung-53e73e",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3762,
+      "lng": 8.5431,
+      "category": "networking",
+      "title": "Einführung Buchhaltung",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-22 · Zürich",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "summary": "Du hast dein Unternehmen gegründet und möchtest wissen, was es im Bereich Buchhaltung zu tun gibt? Dann melde dich gleich für diesen Kurs an und lerne das 1x1 der Buchhaltung von einem erfahrenen Treuhände",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/einfuehrung-buchhaltung-%2853%29"
+    },
+    {
+      "id": "zh-ip-workshop-sind-softwarel-sungen-paten-b0049a",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3776,
+      "lng": 8.5403,
+      "category": "networking",
+      "title": "IP-Workshop: Sind Softwarelösungen patentierbar?",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-23 · Zürich",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "summary": "In diesem Workshop werden Grundlagen zum Schutz des Geistigen Eigentums für Erfindungen im Bereich der Softwarelösungen vermittelt, also betreffend Technizität, Neuheit etc.",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/ip-workshop-sind-softwareloesungen-patentierbar-%286%29"
+    },
+    {
+      "id": "zh-medkap-pitchevent-at-at-orbiz-josef-44c5c3",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.379,
+      "lng": 8.5417,
+      "category": "networking",
+      "title": "MEDKAP Pitchevent at at ORBIZ Josef",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-24 · Zürich",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "summary": "Join us for an exciting evening featuring courageous HealthTech founders and network with like-minded investors.",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/medkap-pitchevent-at-at-orbiz-josef-%281%29"
     }
   ]
 }
