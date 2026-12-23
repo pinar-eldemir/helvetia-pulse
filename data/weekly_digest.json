@@ -1,7 +1,7 @@
 {
-  "window_label": "22 Dec – 29 Dec 2026",
-  "generated_at": "2026-12-22T13:47:39+01:00",
-  "total_active_this_week": 190,
+  "window_label": "23 Dec – 30 Dec 2026",
+  "generated_at": "2026-12-23T13:25:13+01:00",
+  "total_active_this_week": 181,
   "highlights": [
     {
       "id": "vd-bo-noel-light-art",
@@ -59,37 +59,37 @@
       "url": "http://agenda.unige.ch/events/view/46695"
     },
     {
-      "id": "zh-16-12-2026-18-15-microwear-research-in--da1ded",
+      "id": "zh-16-12-2026-18-15-podium-wahrheit-und-l--0aa18d",
       "canton": "ZH",
       "city": "Zürich",
       "category": "academic",
-      "title": "16.12.2026, 18:15: Microwear research in dinosaurs",
+      "title": "16.12.2026, 18:15: Podium: Wahrheit und Lüge",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-22 · UZH Agenda",
+      "date_label": "2026-12-23 · UZH Agenda",
       "price": "Free Entry",
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68380"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=68732"
     },
     {
-      "id": "be-horizon-europe-swiss-implementation-day-944dcb",
-      "canton": "BE",
-      "city": "Bern",
-      "category": "networking",
-      "title": "Horizon Europe Swiss Implementation Day",
-      "venue": "Bern, Switzerland",
-      "date_label": "2026-12-22 · Bern",
-      "price": "See Registration",
-      "url": "https://www.startupticker.ch/en/events/horizon-europe-swiss-implementation-day"
-    },
-    {
-      "id": "zh-think-global-earlier-why-most-startups--42bfb8",
+      "id": "zh-ip-workshop-sind-softwarel-sungen-paten-b0049a",
       "canton": "ZH",
       "city": "Zürich",
       "category": "networking",
-      "title": "Think Global Earlier: Why Most Startups Expand Too Late - or Too Fast",
+      "title": "IP-Workshop: Sind Softwarelösungen patentierbar?",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-22 · Zürich",
+      "date_label": "2026-12-23 · Zürich",
       "price": "See Registration",
-      "url": "https://www.startupticker.ch/en/events/think-global-earlier-why-most-startups-expand-too-late-or-too-fast"
+      "url": "https://www.startupticker.ch/en/events/ip-workshop-sind-softwareloesungen-patentierbar-%286%29"
+    },
+    {
+      "id": "vs-founder-webinar-hardware-development-ap-6e26e1",
+      "canton": "VS",
+      "city": "Sion",
+      "category": "networking",
+      "title": "Founder Webinar: Hardware Development, Applied AI & Grant Funding",
+      "venue": "Sion, Switzerland",
+      "date_label": "2026-12-27 · Sion",
+      "price": "See Registration",
+      "url": "https://www.startupticker.ch/index.php/en/events/founder-webinar-hardware-development-applied-ai-grant-funding"
     },
     {
       "id": "be-zentrum-paul-klee",
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (22 Dec – 29 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 16.12.2026, 18:15: Microwear research in dinosaurs — Free Entry\n7. 🤝 [BE · Bern] Horizon Europe Swiss Implementation Day — See Registration\n8. 🤝 [ZH · Zürich] Think Global Earlier: Why Most Startups Expand Too Late - or Too Fast — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (23 Dec – 30 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 16.12.2026, 18:15: Podium: Wahrheit und Lüge — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Sind Softwarelösungen patentierbar? — See Registration\n8. 🤝 [VS · Sion] Founder Webinar: Hardware Development, Applied AI & Grant Funding — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }
