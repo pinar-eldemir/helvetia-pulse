@@ -1,7 +1,7 @@
 {
-  "window_label": "23 Dec – 30 Dec 2026",
-  "generated_at": "2026-12-23T13:25:13+01:00",
-  "total_active_this_week": 181,
+  "window_label": "24 Dec – 31 Dec 2026",
+  "generated_at": "2026-12-24T13:34:39+01:00",
+  "total_active_this_week": 177,
   "highlights": [
     {
       "id": "vd-bo-noel-light-art",
@@ -59,26 +59,26 @@
       "url": "http://agenda.unige.ch/events/view/46695"
     },
     {
-      "id": "zh-16-12-2026-18-15-podium-wahrheit-und-l--0aa18d",
+      "id": "zh-23-12-2026-18-00-guided-tour-radiotrace-8b2b89",
       "canton": "ZH",
       "city": "Zürich",
       "category": "academic",
-      "title": "16.12.2026, 18:15: Podium: Wahrheit und Lüge",
+      "title": "23.12.2026, 18:00: Guided Tour: Radiotracer - on the heels of cancer",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-23 · UZH Agenda",
+      "date_label": "2026-12-24 · UZH Agenda",
       "price": "Free Entry",
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=68732"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69001"
     },
     {
-      "id": "zh-ip-workshop-sind-softwarel-sungen-paten-b0049a",
+      "id": "zh-deadline-eic-accelerator-ebbecf",
       "canton": "ZH",
       "city": "Zürich",
       "category": "networking",
-      "title": "IP-Workshop: Sind Softwarelösungen patentierbar?",
+      "title": "Deadline EIC Accelerator",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-23 · Zürich",
+      "date_label": "2026-12-24 · Zürich",
       "price": "See Registration",
-      "url": "https://www.startupticker.ch/en/events/ip-workshop-sind-softwareloesungen-patentierbar-%286%29"
+      "url": "https://www.startupticker.ch/en/events/deadline-eic-accelerator"
     },
     {
       "id": "vs-founder-webinar-hardware-development-ap-6e26e1",
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (23 Dec – 30 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 16.12.2026, 18:15: Podium: Wahrheit und Lüge — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Sind Softwarelösungen patentierbar? — See Registration\n8. 🤝 [VS · Sion] Founder Webinar: Hardware Development, Applied AI & Grant Funding — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (24 Dec – 31 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 23.12.2026, 18:00: Guided Tour: Radiotracer - on the heels of cancer — Free Entry\n7. 🤝 [ZH · Zürich] Deadline EIC Accelerator — See Registration\n8. 🤝 [VS · Sion] Founder Webinar: Hardware Development, Applied AI & Grant Funding — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }
