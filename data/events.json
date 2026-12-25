@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2026-12-24T13:34:39+01:00",
+    "last_updated": "2026-12-25T13:20:17+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
     "total_cantons": 26,
-    "total_items": 188,
+    "total_items": 184,
     "sources_checked": [
       "kunstbulletin.ch",
       "agenda.ch",
@@ -52,9 +52,9 @@
     ]
   },
   "weekly_digest": {
-    "window_label": "24 Dec – 31 Dec 2026",
-    "generated_at": "2026-12-24T13:34:39+01:00",
-    "total_active_this_week": 177,
+    "window_label": "25 Dec – 01 Jan 2027",
+    "generated_at": "2026-12-25T13:20:17+01:00",
+    "total_active_this_week": 173,
     "highlights": [
       {
         "id": "vd-bo-noel-light-art",
@@ -112,26 +112,26 @@
         "url": "http://agenda.unige.ch/events/view/46695"
       },
       {
-        "id": "zh-23-12-2026-18-00-guided-tour-radiotrace-8b2b89",
+        "id": "zh-27-12-2026-11-30-sonntagsf-hrung-vom-la-baee8d",
         "canton": "ZH",
         "city": "Zürich",
         "category": "academic",
-        "title": "23.12.2026, 18:00: Guided Tour: Radiotracer - on the heels of cancer",
+        "title": "27.12.2026, 11:30: Sonntagsführung:  Vom Land zurück ins Meer: Evolution der Wirbeltiere (für Erw.)",
         "venue": "University of Zurich (UZH), Zürich",
-        "date_label": "2026-12-24 · UZH Agenda",
+        "date_label": "2026-12-25 · UZH Agenda",
         "price": "Free Entry",
-        "url": "https://www.uzh.ch/de/events/agenda.html?event=69001"
+        "url": "https://www.uzh.ch/de/events/agenda.html?event=69353"
       },
       {
-        "id": "zh-deadline-eic-accelerator-ebbecf",
+        "id": "zh-ip-workshop-patenting-in-life-science-aa28b2",
         "canton": "ZH",
         "city": "Zürich",
         "category": "networking",
-        "title": "Deadline EIC Accelerator",
+        "title": "IP Workshop: Patenting in Life Science",
         "venue": "Zürich, Switzerland",
-        "date_label": "2026-12-24 · Zürich",
+        "date_label": "2026-12-25 · Zürich",
         "price": "See Registration",
-        "url": "https://www.startupticker.ch/en/events/deadline-eic-accelerator"
+        "url": "https://www.startupticker.ch/en/events/ip-workshop-patenting-in-life-science-%2816%29"
       },
       {
         "id": "vs-founder-webinar-hardware-development-ap-6e26e1",
@@ -167,7 +167,7 @@
         "url": "https://www.fondationbeyeler.ch/en/"
       }
     ],
-    "social_post": "This Week Across Switzerland's 26 Cantons (24 Dec – 31 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 23.12.2026, 18:00: Guided Tour: Radiotracer - on the heels of cancer — Free Entry\n7. 🤝 [ZH · Zürich] Deadline EIC Accelerator — See Registration\n8. 🤝 [VS · Sion] Founder Webinar: Hardware Development, Applied AI & Grant Funding — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+    "social_post": "This Week Across Switzerland's 26 Cantons (25 Dec – 01 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 27.12.2026, 11:30: Sonntagsführung:  Vom Land zurück ins Meer: Evolution der Wirbeltiere (für Erw.) — Free Entry\n7. 🤝 [ZH · Zürich] IP Workshop: Patenting in Life Science — See Registration\n8. 🤝 [VS · Sion] Founder Webinar: Hardware Development, Applied AI & Grant Funding — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
   },
   "cantons": [
     {
@@ -1198,8 +1198,8 @@
       "title": "ALPS",
       "venue": "ALPS, Bern",
       "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-12-24",
-      "end_date": "2027-06-22",
+      "start_date": "2026-12-25",
+      "end_date": "2027-06-23",
       "closed_weekdays": [
         1
       ],
@@ -1975,9 +1975,9 @@
       "category": "networking",
       "title": "Deadline BaseLaunch",
       "venue": "Basel, Switzerland",
-      "date_label": "2027-01-01 · Basel",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
+      "date_label": "2027-01-02 · Basel",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
       "summary": "BaseLaunch partners with scientists and entrepreneurs to help launch and grow exceptional biotech ventures developing cutting-edge therapeutics. Unlike most incubators or accelerators, BaseLaunch does not ",
       "price": "See Registration",
       "is_free": false,
@@ -2759,8 +2759,8 @@
       "title": "MAMCO",
       "venue": "MAMCO, Plainpalais",
       "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2026-12-24",
-      "end_date": "2027-06-22",
+      "start_date": "2026-12-25",
+      "end_date": "2027-06-23",
       "closed_weekdays": [
         1
       ],
@@ -5103,50 +5103,6 @@
       }
     },
     {
-      "id": "zh-23-12-2026-18-00-guided-tour-radiotrace-8b2b89",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3735,
-      "lng": 8.5483,
-      "category": "academic",
-      "title": "23.12.2026, 18:00: Guided Tour: Radiotracer - on the heels of cancer",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-24 · UZH Agenda",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "summary": "Ort: Y10, Science Pavilion UZH, Winterthurerstrasse 190, 8057 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69001"
-    },
-    {
-      "id": "zh-20-12-2026-10-00-predigtgottesdienst-mi-98d038",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3723,
-      "lng": 8.5497,
-      "category": "academic",
-      "title": "20.12.2026, 10:00: Predigtgottesdienst. Mit Tobias Jammerthal",
-      "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-24 · UZH Agenda",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "summary": "Ort: Münsterhof 2, 8001 Zürich",
-      "price": "Free Entry",
-      "is_free": true,
-      "tags": [
-        "uzh.ch",
-        "Academic Lecture",
-        "Free"
-      ],
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=65658"
-    },
-    {
       "id": "zh-27-12-2026-11-30-sonntagsf-hrung-vom-la-baee8d",
       "canton": "ZH",
       "city": "Zürich",
@@ -6105,69 +6061,6 @@
       }
     },
     {
-      "id": "zh-deadline-eic-accelerator-ebbecf",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.379,
-      "lng": 8.5417,
-      "category": "networking",
-      "title": "Deadline EIC Accelerator",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-24 · Zürich",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "summary": "The EIC (European Innovation Council) Accelerator is a funding instrument/tool for empowering individual start-ups and SMEs to develop and scale up breakthrough innovations with high risk and high impact. ",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/deadline-eic-accelerator"
-    },
-    {
-      "id": "zh-ip-basisworkshop-6b3809",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3776,
-      "lng": 8.5403,
-      "category": "networking",
-      "title": "IP-Basisworkshop",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-24 · Zürich",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "summary": "In diesem kompakten Workshop machen wir Sie mit dem Geistigen Eigentum und seinen Schutzrechten bekannt. In einer kleinen Gruppe klären Sie grundsätzliche Fragen zu Marken, Patenten, Designs und dem Urhebe",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/ip-basisworkshop-%2822%29"
-    },
-    {
-      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3748,
-      "lng": 8.5403,
-      "category": "networking",
-      "title": "Startup Camp India – Healthtech 2027",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-25 · Zürich",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
-    },
-    {
       "id": "zh-ip-workshop-patenting-in-life-science-aa28b2",
       "canton": "ZH",
       "city": "Zürich",
@@ -6210,6 +6103,27 @@
       "url": "https://www.startupticker.ch/en/events/deadline-swiss-logistics-award"
     },
     {
+      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3748,
+      "lng": 8.5403,
+      "category": "networking",
+      "title": "Startup Camp India – Healthtech 2027",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-26 · Zürich",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
+    },
+    {
       "id": "zh-energy-environment-accelerator-a1a731",
       "canton": "ZH",
       "city": "Zürich",
@@ -6218,9 +6132,9 @@
       "category": "networking",
       "title": "Energy & Environment Accelerator",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-26 · Zürich",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
+      "date_label": "2026-12-27 · Zürich",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
       "summary": "Your startup investment-ready in six months The Energy &amp;amp; Environment Accelerator connects ambitious founders with the investors, industry leaders, talents and infrastructure they need to scale.Six ",
       "price": "See Registration",
       "is_free": false,
@@ -6229,27 +6143,6 @@
         "Networking"
       ],
       "url": "https://www.startupticker.ch/en/events/energy-environment-accelerator-%281%29"
-    },
-    {
-      "id": "zh-swiss-sportstech-report-2026-c1f725",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3776,
-      "lng": 8.5431,
-      "category": "networking",
-      "title": "Swiss SportsTech Report 2026",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-27 · Zürich",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "summary": "Mike Kurt presents the first systematic map of Swiss SportsTech, made with Swiss Olympic, and what it would take for Switzerland to lead Europe in the field.",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/swiss-sportstech-report-2026"
     },
     {
       "id": "zh-ip-workshop-searching-with-the-lens-bc8607",
@@ -6273,6 +6166,27 @@
       "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29"
     },
     {
+      "id": "zh-swiss-sportstech-report-2026-c1f725",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3776,
+      "lng": 8.5431,
+      "category": "networking",
+      "title": "Swiss SportsTech Report 2026",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2026-12-28 · Zürich",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "summary": "Mike Kurt presents the first systematic map of Swiss SportsTech, made with Swiss Olympic, and what it would take for Switzerland to lead Europe in the field.",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/swiss-sportstech-report-2026"
+    },
+    {
       "id": "zh-deadline-ernst-g-hner-stiftung-556b74",
       "canton": "ZH",
       "city": "Zürich",
@@ -6281,9 +6195,9 @@
       "category": "networking",
       "title": "Deadline Ernst Göhner Stiftung",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-28 · Zürich",
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "date_label": "2026-12-29 · Zürich",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
       "summary": "Die Ernst Göhner Stiftung ist eine gemeinnützig tätige Förderstiftung, die im Rahmen ihrer Zielsetzungen in erster Linie Projekte Dritter unterstützt. Sie unterstützt Projekte in den Bereichen Kultur, Umwe",
       "price": "See Registration",
       "is_free": false,
@@ -6302,9 +6216,9 @@
       "category": "networking",
       "title": "Deadline W A de Vigier Foundation Startup Award",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-29 · Zürich",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
+      "date_label": "2026-12-30 · Zürich",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "summary": "Since the foundation’s establishment in 1987, the goal of the W.A. de Vigier Foundation has been to actively invigorate business development and further provide direct financial support (à fonds perdu) to ",
       "price": "See Registration",
       "is_free": false,
@@ -6323,9 +6237,9 @@
       "category": "networking",
       "title": "SWISS Pavilion CES 2027",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-30 · Zürich",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
+      "date_label": "2026-12-31 · Zürich",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
       "summary": "CES 2027 in Las Vegas gives a global audience access to major brands and start-ups as well as the industry&#039;s most influential leaders and advocates. Deadline for Swiss startups is 31 August 2026. Dead",
       "price": "See Registration",
       "is_free": false,
@@ -6344,9 +6258,9 @@
       "category": "networking",
       "title": "Deadline AIT South Africa",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-31 · Zürich",
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
+      "date_label": "2027-01-01 · Zürich",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
       "summary": "The Academia Industry Training (AIT) South Africa connects research-based startups and impact-focused researchers in Switzerland with South Africa’s innovation community and, through SWEAT Africa, with inn",
       "price": "See Registration",
       "is_free": false,

@@ -1,7 +1,7 @@
 {
-  "window_label": "24 Dec – 31 Dec 2026",
-  "generated_at": "2026-12-24T13:34:39+01:00",
-  "total_active_this_week": 177,
+  "window_label": "25 Dec – 01 Jan 2027",
+  "generated_at": "2026-12-25T13:20:17+01:00",
+  "total_active_this_week": 173,
   "highlights": [
     {
       "id": "vd-bo-noel-light-art",
@@ -59,26 +59,26 @@
       "url": "http://agenda.unige.ch/events/view/46695"
     },
     {
-      "id": "zh-23-12-2026-18-00-guided-tour-radiotrace-8b2b89",
+      "id": "zh-27-12-2026-11-30-sonntagsf-hrung-vom-la-baee8d",
       "canton": "ZH",
       "city": "Zürich",
       "category": "academic",
-      "title": "23.12.2026, 18:00: Guided Tour: Radiotracer - on the heels of cancer",
+      "title": "27.12.2026, 11:30: Sonntagsführung:  Vom Land zurück ins Meer: Evolution der Wirbeltiere (für Erw.)",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-24 · UZH Agenda",
+      "date_label": "2026-12-25 · UZH Agenda",
       "price": "Free Entry",
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69001"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69353"
     },
     {
-      "id": "zh-deadline-eic-accelerator-ebbecf",
+      "id": "zh-ip-workshop-patenting-in-life-science-aa28b2",
       "canton": "ZH",
       "city": "Zürich",
       "category": "networking",
-      "title": "Deadline EIC Accelerator",
+      "title": "IP Workshop: Patenting in Life Science",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-24 · Zürich",
+      "date_label": "2026-12-25 · Zürich",
       "price": "See Registration",
-      "url": "https://www.startupticker.ch/en/events/deadline-eic-accelerator"
+      "url": "https://www.startupticker.ch/en/events/ip-workshop-patenting-in-life-science-%2816%29"
     },
     {
       "id": "vs-founder-webinar-hardware-development-ap-6e26e1",
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (24 Dec – 31 Dec 2026) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 23.12.2026, 18:00: Guided Tour: Radiotracer - on the heels of cancer — Free Entry\n7. 🤝 [ZH · Zürich] Deadline EIC Accelerator — See Registration\n8. 🤝 [VS · Sion] Founder Webinar: Hardware Development, Applied AI & Grant Funding — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (25 Dec – 01 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 27.12.2026, 11:30: Sonntagsführung:  Vom Land zurück ins Meer: Evolution der Wirbeltiere (für Erw.) — Free Entry\n7. 🤝 [ZH · Zürich] IP Workshop: Patenting in Life Science — See Registration\n8. 🤝 [VS · Sion] Founder Webinar: Hardware Development, Applied AI & Grant Funding — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }
