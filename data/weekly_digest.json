@@ -1,7 +1,7 @@
 {
-  "window_label": "29 Dec – 05 Jan 2027",
-  "generated_at": "2026-12-29T14:38:23+01:00",
-  "total_active_this_week": 167,
+  "window_label": "30 Dec – 06 Jan 2027",
+  "generated_at": "2026-12-30T13:56:56+01:00",
+  "total_active_this_week": 166,
   "highlights": [
     {
       "id": "vd-bo-noel-light-art",
@@ -59,15 +59,15 @@
       "url": "http://agenda.unige.ch/events/view/46695"
     },
     {
-      "id": "zh-3-1-2027-11-30-sonntagsf-hrung-eintauch-880080",
+      "id": "zh-3-1-2027-14-00-familien-workshops-jahre-c0e6ca",
       "canton": "ZH",
       "city": "Zürich",
       "category": "academic",
-      "title": "3.1.2027, 11:30: Sonntagsführung:  Eintauchen in die Meereswelt des  Monte San Giorgio (für Erw.)",
+      "title": "3.1.2027, 14:00: Familien-Workshops: Jahreszeiten aus tierischer Sicht",
       "venue": "University of Zurich (UZH), Zürich",
-      "date_label": "2026-12-29 · UZH Agenda",
+      "date_label": "2026-12-30 · UZH Agenda",
       "price": "Free Entry",
-      "url": "https://www.uzh.ch/de/events/agenda.html?event=69675"
+      "url": "https://www.uzh.ch/de/events/agenda.html?event=69670"
     },
     {
       "id": "zh-ip-workshop-marken-mein-dein-was-ist-zu-59753f",
@@ -76,7 +76,7 @@
       "category": "networking",
       "title": "IP-Workshop: Marken, Mein & Dein – was ist zu beachten?",
       "venue": "Zürich, Switzerland",
-      "date_label": "2026-12-30 · Zürich",
+      "date_label": "2026-12-31 · Zürich",
       "price": "See Registration",
       "url": "https://www.startupticker.ch/en/events/ip-workshop-marken-mein-dein-was-ist-zu-beachten-%2811%29"
     },
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (29 Dec – 05 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 3.1.2027, 11:30: Sonntagsführung:  Eintauchen in die Meereswelt des  Monte San Giorgio (für Erw.) — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Marken, Mein & Dein – was ist zu beachten? — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (30 Dec – 06 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [ZH · Zürich] 3.1.2027, 14:00: Familien-Workshops: Jahreszeiten aus tierischer Sicht — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Marken, Mein & Dein – was ist zu beachten? — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }
