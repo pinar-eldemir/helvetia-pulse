@@ -1,19 +1,8 @@
 {
-  "window_label": "31 Dec – 07 Jan 2027",
-  "generated_at": "2026-12-31T14:13:38+01:00",
-  "total_active_this_week": 165,
+  "window_label": "01 Jan – 08 Jan 2027",
+  "generated_at": "2027-01-01T14:45:55+01:00",
+  "total_active_this_week": 163,
   "highlights": [
-    {
-      "id": "vd-bo-noel-light-art",
-      "canton": "VD",
-      "city": "Lausanne",
-      "category": "artistic",
-      "title": "Bô Noël Architectural Light Projections & Designer Trail",
-      "venue": "Lausanne Cathedral & Quartier du Flon",
-      "date_label": "Daily · Nov 27 – Dec 31, 2026 · 17:30–22:30",
-      "price": "Free Outdoor Trail",
-      "url": "https://www.bo-noel.ch/"
-    },
     {
       "id": "bs-kunsthalle-basel",
       "canton": "BS",
@@ -24,6 +13,17 @@
       "date_label": "Tue–Sun · 11:00–18:00 (Thu Free Evening to 20:30)",
       "price": "CHF 16 / Free Thu 18:00–20:30",
       "url": "https://www.kunsthallebasel.ch/en/"
+    },
+    {
+      "id": "ge-centre-art-contemporain",
+      "canton": "GE",
+      "city": "Geneva",
+      "category": "artistic",
+      "title": "Centre d'Art Contemporain Genève & Biennale de l'Image en Mouvement",
+      "venue": "Rue des Vieux-Grenadiers 10, 1205 Genève",
+      "date_label": "Tue–Sun · 11:00–18:00",
+      "price": "Pay What You Can / Free Sundays",
+      "url": "https://centre.ch/en/"
     },
     {
       "id": "lu-stattkino-bourbaki",
@@ -76,7 +76,7 @@
       "category": "networking",
       "title": "IP-Workshop: Marken, Mein & Dein – was ist zu beachten?",
       "venue": "Zürich, Switzerland",
-      "date_label": "2027-01-01 · Zürich",
+      "date_label": "2027-01-02 · Zürich",
       "price": "See Registration",
       "url": "https://www.startupticker.ch/en/events/ip-workshop-marken-mein-dein-was-ist-zu-beachten-%2811%29"
     },
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (31 Dec – 07 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [VD · Lausanne] Bô Noël Architectural Light Projections & Designer Trail — Free Outdoor Trail\n2. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [GE · Geneva] Loi sur la laïcité : quel impact sur l'UNIGE ? — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Marken, Mein & Dein – was ist zu beachten? — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (01 Jan – 08 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n2. 🎨 [GE · Geneva] Centre d'Art Contemporain Genève & Biennale de l'Image en Mouvement — Pay What You Can / Free Sundays\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [GE · Geneva] Loi sur la laïcité : quel impact sur l'UNIGE ? — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Marken, Mein & Dein – was ist zu beachten? — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }
