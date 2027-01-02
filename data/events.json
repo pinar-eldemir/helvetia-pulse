@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "Helvetia Pulse",
-    "last_updated": "2027-01-01T14:45:55+01:00",
+    "last_updated": "2027-01-02T13:20:27+01:00",
     "agent_name": "Helvetia Pulse Daily Web Agent",
     "agent_mode": "Daily GitHub Actions · Wikidata + EPFL + UNIGE + UZH + myScience + StartupTicker",
     "schedule": "Daily at 06:15 CET",
@@ -52,8 +52,8 @@
     ]
   },
   "weekly_digest": {
-    "window_label": "01 Jan – 08 Jan 2027",
-    "generated_at": "2027-01-01T14:45:55+01:00",
+    "window_label": "02 Jan – 09 Jan 2027",
+    "generated_at": "2027-01-02T13:20:27+01:00",
     "total_active_this_week": 163,
     "highlights": [
       {
@@ -123,15 +123,15 @@
         "url": "http://agenda.unige.ch/events/view/47455"
       },
       {
-        "id": "zh-ip-workshop-marken-mein-dein-was-ist-zu-59753f",
+        "id": "zh-swiss-pavilion-ces-2027-507f02",
         "canton": "ZH",
         "city": "Zürich",
         "category": "networking",
-        "title": "IP-Workshop: Marken, Mein & Dein – was ist zu beachten?",
+        "title": "SWISS Pavilion CES 2027",
         "venue": "Zürich, Switzerland",
         "date_label": "2027-01-02 · Zürich",
         "price": "See Registration",
-        "url": "https://www.startupticker.ch/en/events/ip-workshop-marken-mein-dein-was-ist-zu-beachten-%2811%29"
+        "url": "https://www.startupticker.ch/en/events/swiss-pavilion-ces-2027"
       },
       {
         "id": "bs-deadline-baselaunch-6a7d39",
@@ -167,7 +167,7 @@
         "url": "https://www.fondationbeyeler.ch/en/"
       }
     ],
-    "social_post": "This Week Across Switzerland's 26 Cantons (01 Jan – 08 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n2. 🎨 [GE · Geneva] Centre d'Art Contemporain Genève & Biennale de l'Image en Mouvement — Pay What You Can / Free Sundays\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [GE · Geneva] Loi sur la laïcité : quel impact sur l'UNIGE ? — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Marken, Mein & Dein – was ist zu beachten? — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+    "social_post": "This Week Across Switzerland's 26 Cantons (02 Jan – 09 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n2. 🎨 [GE · Geneva] Centre d'Art Contemporain Genève & Biennale de l'Image en Mouvement — Pay What You Can / Free Sundays\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [GE · Geneva] Loi sur la laïcité : quel impact sur l'UNIGE ? — Free Entry\n7. 🤝 [ZH · Zürich] SWISS Pavilion CES 2027 — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
   },
   "cantons": [
     {
@@ -1198,8 +1198,8 @@
       "title": "ALPS",
       "venue": "ALPS, Bern",
       "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2027-01-01",
-      "end_date": "2027-06-30",
+      "start_date": "2027-01-02",
+      "end_date": "2027-07-01",
       "closed_weekdays": [
         1
       ],
@@ -2737,8 +2737,8 @@
       "title": "MAMCO",
       "venue": "MAMCO, Plainpalais",
       "date_label": "Tue–Sun · Check Seasonal Hours",
-      "start_date": "2027-01-01",
-      "end_date": "2027-06-30",
+      "start_date": "2027-01-02",
+      "end_date": "2027-07-01",
       "closed_weekdays": [
         1
       ],
@@ -5820,27 +5820,6 @@
       }
     },
     {
-      "id": "zh-ip-workshop-marken-mein-dein-was-ist-zu-59753f",
-      "canton": "ZH",
-      "city": "Zürich",
-      "lat": 47.3748,
-      "lng": 8.5403,
-      "category": "networking",
-      "title": "IP-Workshop: Marken, Mein & Dein – was ist zu beachten?",
-      "venue": "Zürich, Switzerland",
-      "date_label": "2027-01-02 · Zürich",
-      "start_date": "2027-01-02",
-      "end_date": "2027-01-02",
-      "summary": "Wer eine Marke entwickelt, hat die Rechte Dritter zu beachten. Ebenso sollten sich Markeninhaber über die Grenzen ihres Markenschutzes bewusst sein, um unnötige und teure Widerspruchsverfahren zu vermeiden",
-      "price": "See Registration",
-      "is_free": false,
-      "tags": [
-        "startupticker.ch",
-        "Networking"
-      ],
-      "url": "https://www.startupticker.ch/en/events/ip-workshop-marken-mein-dein-was-ist-zu-beachten-%2811%29"
-    },
-    {
       "id": "zh-swiss-pavilion-ces-2027-507f02",
       "canton": "ZH",
       "city": "Zürich",
@@ -5862,25 +5841,25 @@
       "url": "https://www.startupticker.ch/en/events/swiss-pavilion-ces-2027"
     },
     {
-      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
+      "id": "zh-ip-workshop-marken-mein-dein-was-ist-zu-59753f",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3762,
-      "lng": 8.5417,
+      "lat": 47.3748,
+      "lng": 8.5403,
       "category": "networking",
-      "title": "Startup Camp India – Healthtech 2027",
+      "title": "IP-Workshop: Marken, Mein & Dein – was ist zu beachten?",
       "venue": "Zürich, Switzerland",
       "date_label": "2027-01-03 · Zürich",
       "start_date": "2027-01-03",
       "end_date": "2027-01-03",
-      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
+      "summary": "Wer eine Marke entwickelt, hat die Rechte Dritter zu beachten. Ebenso sollten sich Markeninhaber über die Grenzen ihres Markenschutzes bewusst sein, um unnötige und teure Widerspruchsverfahren zu vermeiden",
       "price": "See Registration",
       "is_free": false,
       "tags": [
         "startupticker.ch",
         "Networking"
       ],
-      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
+      "url": "https://www.startupticker.ch/en/events/ip-workshop-marken-mein-dein-was-ist-zu-beachten-%2811%29"
     },
     {
       "id": "zh-deadline-ait-south-africa-5a63e2",
@@ -5904,25 +5883,25 @@
       "url": "https://www.startupticker.ch/en/events/deadline-ait-south-africa"
     },
     {
-      "id": "zh-energy-environment-accelerator-a1a731",
+      "id": "zh-startup-camp-india-healthtech-2027-126cbd",
       "canton": "ZH",
       "city": "Zürich",
-      "lat": 47.3776,
-      "lng": 8.5431,
+      "lat": 47.3762,
+      "lng": 8.5417,
       "category": "networking",
-      "title": "Energy & Environment Accelerator",
+      "title": "Startup Camp India – Healthtech 2027",
       "venue": "Zürich, Switzerland",
       "date_label": "2027-01-04 · Zürich",
       "start_date": "2027-01-04",
       "end_date": "2027-01-04",
-      "summary": "Your startup investment-ready in six months The Energy &amp;amp; Environment Accelerator connects ambitious founders with the investors, industry leaders, talents and infrastructure they need to scale.Six ",
+      "summary": "HealthTech India 2027 aims to connect Swiss startups in lifesciences, medtech and digital health with India’s rapidly growing healthcare ecosystem. This programme offers a unique opportunity to validate pr",
       "price": "See Registration",
       "is_free": false,
       "tags": [
         "startupticker.ch",
         "Networking"
       ],
-      "url": "https://www.startupticker.ch/en/events/energy-environment-accelerator-%281%29"
+      "url": "https://www.startupticker.ch/en/events/startup-camp-india-healthtech-2027"
     },
     {
       "id": "zh-deadline-ernst-g-hner-stiftung-556b74",
@@ -5946,6 +5925,27 @@
       "url": "https://www.startupticker.ch/en/events/deadline-i4n-award"
     },
     {
+      "id": "zh-energy-environment-accelerator-a1a731",
+      "canton": "ZH",
+      "city": "Zürich",
+      "lat": 47.3776,
+      "lng": 8.5431,
+      "category": "networking",
+      "title": "Energy & Environment Accelerator",
+      "venue": "Zürich, Switzerland",
+      "date_label": "2027-01-05 · Zürich",
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "summary": "Your startup investment-ready in six months The Energy &amp;amp; Environment Accelerator connects ambitious founders with the investors, industry leaders, talents and infrastructure they need to scale.Six ",
+      "price": "See Registration",
+      "is_free": false,
+      "tags": [
+        "startupticker.ch",
+        "Networking"
+      ],
+      "url": "https://www.startupticker.ch/en/events/energy-environment-accelerator-%281%29"
+    },
+    {
       "id": "zh-swiss-sportstech-report-2026-c1f725",
       "canton": "ZH",
       "city": "Zürich",
@@ -5954,9 +5954,9 @@
       "category": "networking",
       "title": "Swiss SportsTech Report 2026",
       "venue": "Zürich, Switzerland",
-      "date_label": "2027-01-05 · Zürich",
-      "start_date": "2027-01-05",
-      "end_date": "2027-01-05",
+      "date_label": "2027-01-06 · Zürich",
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
       "summary": "Mike Kurt presents the first systematic map of Swiss SportsTech, made with Swiss Olympic, and what it would take for Switzerland to lead Europe in the field.",
       "price": "See Registration",
       "is_free": false,
@@ -5975,9 +5975,9 @@
       "category": "networking",
       "title": "Deadline W A de Vigier Foundation Startup Award",
       "venue": "Zürich, Switzerland",
-      "date_label": "2027-01-06 · Zürich",
-      "start_date": "2027-01-06",
-      "end_date": "2027-01-06",
+      "date_label": "2027-01-07 · Zürich",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
       "summary": "Since the foundation’s establishment in 1987, the goal of the W.A. de Vigier Foundation has been to actively invigorate business development and further provide direct financial support (à fonds perdu) to ",
       "price": "See Registration",
       "is_free": false,
@@ -5996,9 +5996,9 @@
       "category": "networking",
       "title": "IP Workshop: Trade marks, Registration procedure",
       "venue": "Zürich, Switzerland",
-      "date_label": "2027-01-07 · Zürich",
-      "start_date": "2027-01-07",
-      "end_date": "2027-01-07",
+      "date_label": "2027-01-08 · Zürich",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
       "summary": "In this workshop, you’ll learn about the various legal requirements you need to fulfil in the trade mark registration procedure. We’ll examine the various grounds for refusal using examples from case law.",
       "price": "See Registration",
       "is_free": false,
@@ -6017,9 +6017,9 @@
       "category": "networking",
       "title": "IP-Workshop: Marken, Eintragungsverfahren",
       "venue": "Zürich, Switzerland",
-      "date_label": "2027-01-08 · Zürich",
-      "start_date": "2027-01-08",
-      "end_date": "2027-01-08",
+      "date_label": "2027-01-09 · Zürich",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
       "summary": "In diesem Workshop lernen Sie die unterschiedlichen rechtlichen Hindernisse kennen, die im Markeneintragungsverfahren geprüft werden. Anhand von Beispielen aus der Rechtssprechung werden die verschiedenen ",
       "price": "See Registration",
       "is_free": false,
@@ -6038,9 +6038,9 @@
       "category": "networking",
       "title": "IP Workshop : le droit des designs, reine secrète des titres de protection",
       "venue": "Zürich, Switzerland",
-      "date_label": "2027-01-09 · Zürich",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-09",
+      "date_label": "2027-01-10 · Zürich",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
       "summary": "Au cours de cet atelier, vous apprendrez quelles sont les deux conditions de la protection d’un design et quelles sont les exigences formelles auxquelles doit satisfaire une demande d’enregistrement. La th",
       "price": "See Registration",
       "is_free": false,

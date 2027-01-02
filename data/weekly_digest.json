@@ -1,6 +1,6 @@
 {
-  "window_label": "01 Jan – 08 Jan 2027",
-  "generated_at": "2027-01-01T14:45:55+01:00",
+  "window_label": "02 Jan – 09 Jan 2027",
+  "generated_at": "2027-01-02T13:20:27+01:00",
   "total_active_this_week": 163,
   "highlights": [
     {
@@ -70,15 +70,15 @@
       "url": "http://agenda.unige.ch/events/view/47455"
     },
     {
-      "id": "zh-ip-workshop-marken-mein-dein-was-ist-zu-59753f",
+      "id": "zh-swiss-pavilion-ces-2027-507f02",
       "canton": "ZH",
       "city": "Zürich",
       "category": "networking",
-      "title": "IP-Workshop: Marken, Mein & Dein – was ist zu beachten?",
+      "title": "SWISS Pavilion CES 2027",
       "venue": "Zürich, Switzerland",
       "date_label": "2027-01-02 · Zürich",
       "price": "See Registration",
-      "url": "https://www.startupticker.ch/en/events/ip-workshop-marken-mein-dein-was-ist-zu-beachten-%2811%29"
+      "url": "https://www.startupticker.ch/en/events/swiss-pavilion-ces-2027"
     },
     {
       "id": "bs-deadline-baselaunch-6a7d39",
@@ -114,5 +114,5 @@
       "url": "https://www.fondationbeyeler.ch/en/"
     }
   ],
-  "social_post": "This Week Across Switzerland's 26 Cantons (01 Jan – 08 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n2. 🎨 [GE · Geneva] Centre d'Art Contemporain Genève & Biennale de l'Image en Mouvement — Pay What You Can / Free Sundays\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [GE · Geneva] Loi sur la laïcité : quel impact sur l'UNIGE ? — Free Entry\n7. 🤝 [ZH · Zürich] IP-Workshop: Marken, Mein & Dein – was ist zu beachten? — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
+  "social_post": "This Week Across Switzerland's 26 Cantons (02 Jan – 09 Jan 2027) 🇨🇭✨\n\n10 curated highlights from Helvetia Pulse across Art, Cinema, Research, Networking & Museums:\n\n1. 🎨 [BS · Basel] Kunsthalle Basel — Emerging Contemporary Commissions — CHF 16 / Free Thu 18:00–20:30\n2. 🎨 [GE · Geneva] Centre d'Art Contemporain Genève & Biennale de l'Image en Mouvement — Pay What You Can / Free Sundays\n3. 🎬 [LU · Lucerne] stattkino @ Bourbaki Panorama Luzern — Documentary & World Cinema — Reduced Student & Under-26 Rates\n4. 🎬 [SG · St. Gallen] Kinok — Cinema in der Lokremise St. Gallen — CHF 12–17 (Student Discount)\n5. 🎓 [GE · Geneva] Enquêter sur la violence aux frontières, favoriser la «justice de la mobilité» — Free Entry\n6. 🎓 [GE · Geneva] Loi sur la laïcité : quel impact sur l'UNIGE ? — Free Entry\n7. 🤝 [ZH · Zürich] SWISS Pavilion CES 2027 — See Registration\n8. 🤝 [BS · Basel] Deadline BaseLaunch — See Registration\n9. 🏛️ [BE · Bern] Zentrum Paul Klee — CHF 14–22 / Swiss Museum Pass Free\n10. 🏛️ [BS · Riehen / Basel] Fondation Beyeler — CHF 30 / Under 25 Free\n\nExplore all 300+ live pins, SBB train times & build your own QR PDF itinerary:\n👉 https://pinar-eldemir.github.io/helvetia-pulse/\n\n#HelvetiaPulse #Switzerland #SwissCulture #ArtAndResearch #FilmFestivals #OpenData"
 }
